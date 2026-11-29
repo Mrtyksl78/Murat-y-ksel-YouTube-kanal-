@@ -26,12 +26,11 @@ DEFAULT_VOICE = {"stability": 0.28, "similarity_boost": 0.9, "style": 0.65,
                  "use_speaker_boost": True, "speed": 1.05}
 
 
-def tts(text, voice_id, out_mp3, settings=None, model="eleven_multilingual_v2"):
-    body = json.dumps({
-        "text": text,
-        "model_id": model,
-        "voice_settings": settings or DEFAULT_VOICE,
-    }).encode()
+def tts(text, voice_id, out_mp3, settings=None, model="eleven_v3"):
+    body = {"text": text, "model_id": model}
+    if model != "eleven_v3":  # v3 tonu metindeki [excited] gibi etiketlerden alır
+        body["voice_settings"] = settings or DEFAULT_VOICE
+    body = json.dumps(body).encode()
     req = urllib.request.Request(
         EL_URL.format(voice=voice_id), data=body, method="POST",
         headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"},
@@ -139,19 +138,23 @@ def main(spec_path):
     work.mkdir(exist_ok=True)
 
     # 1) Seslendirme: tüm sahneler tek seferde, karakter zaman damgalarıyla
+    model = spec.get("model_id", "eleven_v3")
+    tag = spec.get("tone_tag", "[excited]") if model == "eleven_v3" else ""
     offsets, parts, pos = [], [], 0
     for sc in spec["scenes"]:
+        say = f"{tag} {sc['say']}".strip() if tag else sc["say"]
         offsets.append(pos)
-        parts.append(sc["say"])
-        pos += len(sc["say"]) + 1
+        parts.append(say)
+        pos += len(say) + 1
     text = " ".join(parts)
     mp3 = work / "voice.mp3"
     cache = work / "alignment.json"
     if mp3.exists() and cache.exists() and json.loads(cache.read_text())["text"] == text:
         align = json.loads(cache.read_text())["alignment"]  # metin değişmediyse tekrar ödeme yok
     else:
-        align = tts(text, spec["voice_id"], mp3, spec.get("voice_settings"),
-                    spec.get("model_id", "eleven_multilingual_v2"))
+        align = tts(text, spec["voice_id"], mp3, spec.get("voice_settings"), model)
+        if len(align["characters"]) != len(text):
+            print(f"UYARI: zamanlama {len(align['characters'])} karakter, metin {len(text)}")
         cache.write_text(json.dumps({"text": text, "alignment": align}))
     starts = align["character_start_times_seconds"]
     dur = float(subprocess.check_output(
