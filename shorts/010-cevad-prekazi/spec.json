@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN HANGİ FUTBOLCUYUM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "010-cevad-prekazi.mp4",
+  "title": "Ben hangi futbolcuyum? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Cevad Prekazi 🟡🔴 Huzur içinde uyu, efsane. Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Kosova doğumluyum.",
+      "label": "İPUCU 1",
+      "big": "Kosova doğumluyum",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "İkinci ipucu: Galatasaray'da sol kanatta oynadım ve frikiklerimle ünlüydüm.",
+      "label": "İPUCU 2",
+      "big": "Galatasaray'da sol kanattım, frikiklerimle ünlüydüm",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Üçüncü ipucu: Şampiyonlar Kupası'nda Monaco'ya yaklaşık kırk metreden frikik golü attım.",
+      "label": "İPUCU 3",
+      "big": "Monaco'ya ~40 metreden frikik golü attım",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "Bildiysen yoruma yaz. Efsaneyi saygıyla anıyoruz.",
+      "big": "Efsaneyi saygıyla anıyoruz",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}

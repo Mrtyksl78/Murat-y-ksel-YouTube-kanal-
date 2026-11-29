@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN KİMİM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "009-suleyman-seba.mp4",
+  "title": "Ben kimim? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Süleyman Seba ⚫⚪ Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Önce Beşiktaş'ta futbolcuydum ve takımın kaptanlığını yaptım.",
+      "label": "İPUCU 1",
+      "big": "Beşiktaş'ta futbolcuydum, kaptanlık yaptım",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "İkinci ipucu: Bin dokuz yüz seksen dörtte başkan oldum ve on altı yıl kesintisiz görev yaptım.",
+      "label": "İPUCU 2",
+      "big": "1984'te başkan oldum, 16 yıl kesintisiz görev yaptım",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Üçüncü ipucu: Kulübe Nevzat Demir Tesisleri'ni kazandırdım. Beşiktaş'ın onursal başkanıyım.",
+      "label": "İPUCU 3",
+      "big": "Nevzat Demir Tesisleri'ni kazandırdım, onursal başkanım",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}

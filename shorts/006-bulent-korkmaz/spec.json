@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN HANGİ FUTBOLCUYUM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "006-bulent-korkmaz.mp4",
+  "title": "Ben hangi futbolcuyum? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Bülent Korkmaz 🟡🔴 Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Bütün futbol kariyerimi tek bir kulüpte geçirdim.",
+      "label": "İPUCU 1",
+      "big": "Bütün kariyerimi tek kulüpte geçirdim",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "İkinci ipucu: İki binde UEFA Kupası finalinde omzum sakatken oynadım ve kupayı kaptan olarak kaldırdım.",
+      "label": "İPUCU 2",
+      "big": "2000 UEFA Kupası finalinde sakat omzumla oynadım, kupayı kaptan olarak kaldırdım",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Üçüncü ipucu: Milli takımda yüzden fazla maça çıktım. Lakabım Büyük Kaptan.",
+      "label": "İPUCU 3",
+      "big": "Lakabım: \"Büyük Kaptan\"",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}

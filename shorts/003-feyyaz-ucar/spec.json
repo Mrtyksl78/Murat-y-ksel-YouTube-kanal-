@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN HANGİ FUTBOLCUYUM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "003-feyyaz-ucar.mp4",
+  "title": "Ben hangi futbolcuyum? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Feyyaz Uçar ⚫⚪ Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Golcüydüm. Formamı giydiğim kulüpte yıllar sonra yöneticilik de yaptım.",
+      "label": "İPUCU 1",
+      "big": "Golcüydüm, sonra kulübümde yöneticilik yaptım",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "İkinci ipucu: Bin dokuz yüz seksen dokuz, doksan sezonunda ligin gol kralı oldum.",
+      "label": "İPUCU 2",
+      "big": "1989-90 sezonunda ligin gol kralı oldum",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "Üçüncü ipucu: Metin ve Ali ile kurduğumuz efsane üçlünün son harfi benim.",
+      "label": "İPUCU 3",
+      "big": "Metin ve Ali ile efsane üçlünün son harfiyim",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}

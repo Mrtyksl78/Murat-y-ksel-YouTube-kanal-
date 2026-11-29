@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN HANGİ FUTBOLCUYUM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "005-ali-gultiken.mp4",
+  "title": "Ben hangi futbolcuyum? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Ali Gültiken ⚫⚪ Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: İstanbul doğumluyum. Bin dokuz yüz seksen üçte Beşiktaş altyapısına katıldım.",
+      "label": "İPUCU 1",
+      "big": "İstanbul doğumluyum, 1983'te Beşiktaş altyapısına katıldım",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "İkinci ipucu: Adana Demirspor'u on sıfır yendiğimiz maçta dört gol attım.",
+      "label": "İPUCU 2",
+      "big": "Adana Demirspor'u 10-0 yendiğimiz maçta 4 gol attım",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Üçüncü ipucu: Metin ve Feyyaz ile kurduğumuz efsane üçlünün ortadaki harfi benim.",
+      "label": "İPUCU 3",
+      "big": "Metin ve Feyyaz ile efsane üçlünün ortadaki harfiyim",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN KİMİM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "008-hakki-yeten.mp4",
+  "title": "Ben kimim? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Hakkı Yeten — Baba Hakkı ⚫⚪ Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Bin dokuz yüz otuz bir ile bin dokuz yüz kırk sekiz arasında Beşiktaş forması giydim.",
+      "label": "İPUCU 1",
+      "big": "1931-1948 arasında Beşiktaş forması giydim",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "İkinci ipucu: Futbolu bıraktıktan sonra Beşiktaş'ta üç dönem başkanlık yaptım.",
+      "label": "İPUCU 2",
+      "big": "Beşiktaş'ta 3 dönem başkanlık yaptım",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "Üçüncü ipucu: Stadyumun doğu tribününde benim adım yazıyor. Taraftar bana Baba der.",
+      "label": "İPUCU 3",
+      "big": "Doğu tribününde adım yazıyor, bana \"Baba\" derler",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}

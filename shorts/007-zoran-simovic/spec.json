@@ -1,0 +1,47 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "[excited]",
+  "banner": "BEN HANGİ FUTBOLCUYUM?",
+  "handle": "@mrtyksl",
+  "music": "../_assets/music.mp3",
+  "music_volume": 0.16,
+  "output": "007-zoran-simovic.mp4",
+  "title": "Ben hangi futbolcuyum? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
+  "pinned_comment": "Cevap: Zoran Simović 🧤 Kaçıncı ipucunda bildin?",
+  "scenes": [
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Yugoslavya'da Hajduk Split forması giydim.",
+      "label": "İPUCU 1",
+      "big": "Yugoslavya'da Hajduk Split'te oynadım",
+      "size": 92,
+      "wrap": 16
+    },
+    {
+      "say": "İkinci ipucu: Bin dokuz yüz seksen dörtte, Jupp Derwall döneminde İstanbul'a transfer oldum.",
+      "label": "İPUCU 2",
+      "big": "1984'te Jupp Derwall döneminde İstanbul'a geldim",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Üçüncü ipucu: Kaleciydim. Galatasaray'la üst üste iki kez şampiyon oldum.",
+      "label": "İPUCU 3",
+      "big": "Kaleciydim, Galatasaray'la üst üste 2 şampiyonluk",
+      "size": 86,
+      "wrap": 18
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 104,
+      "wrap": 13
+    }
+  ]
+}
