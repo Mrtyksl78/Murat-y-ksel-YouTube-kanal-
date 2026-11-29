@@ -1,0 +1,157 @@
+"""Bir Shorts videosunu spec.json dosyasından üretir.
+
+Akış: metin -> ElevenLabs (klonlanmış ses, zaman damgalı) -> sahne kartları (PIL)
+-> ffmpeg ile 1080x1920 dikey MP4.
+
+Kullanım:  python3 tools/make_short.py shorts/001-hagi/spec.json
+ElevenLabs anahtarı ağ proxy'si tarafından eklenir; koda anahtar yazılmaz.
+"""
+import base64
+import json
+import subprocess
+import sys
+import textwrap
+import urllib.request
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+W, H, FPS = 1080, 1920, 30
+FONT_BLACK = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
+FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+EL_URL = "https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps"
+
+
+def tts(text, voice_id, out_mp3):
+    body = json.dumps({
+        "text": text,
+        "model_id": "eleven_multilingual_v2",
+        "voice_settings": {"stability": 0.45, "similarity_boost": 0.85, "style": 0.35},
+    }).encode()
+    req = urllib.request.Request(
+        EL_URL.format(voice=voice_id), data=body, method="POST",
+        headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"},
+    )
+    with urllib.request.urlopen(req, timeout=180) as r:
+        data = json.load(r)
+    out_mp3.write_bytes(base64.b64decode(data["audio_base64"]))
+    return data["alignment"]
+
+
+def font(path, size):
+    return ImageFont.truetype(path, size)
+
+
+def pitch_background():
+    img = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(img)
+    stripe = H // 10
+    for i in range(10):
+        d.rectangle([0, i * stripe, W, (i + 1) * stripe],
+                    fill=(22, 92, 48) if i % 2 == 0 else (27, 104, 55))
+    line = (255, 255, 255, 70)
+    over = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    o = ImageDraw.Draw(over)
+    o.rectangle([60, 60, W - 60, H - 60], outline=line, width=8)
+    o.line([60, H // 2, W - 60, H // 2], fill=line, width=8)
+    o.ellipse([W // 2 - 220, H // 2 - 220, W // 2 + 220, H // 2 + 220], outline=line, width=8)
+    o.rectangle([W // 2 - 300, 60, W // 2 + 300, 380], outline=line, width=8)
+    o.rectangle([W // 2 - 300, H - 380, W // 2 + 300, H - 60], outline=line, width=8)
+    img = Image.alpha_composite(img.convert("RGBA"), over)
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 110))
+    return Image.alpha_composite(img, shade)
+
+
+def centered(d, y, text, fnt, fill, stroke=0):
+    w = d.textlength(text, font=fnt)
+    d.text(((W - w) / 2, y), text, font=fnt, fill=fill,
+           stroke_width=stroke, stroke_fill=(0, 0, 0))
+
+
+def card(spec, scene, out_png):
+    img = pitch_background()
+    d = ImageDraw.Draw(img)
+    # Üst bant
+    d.rounded_rectangle([70, 150, W - 70, 330], radius=36, fill=(255, 204, 0))
+    bsize = 76
+    while d.textlength(spec["banner"], font=font(FONT_BLACK, bsize)) > W - 220:
+        bsize -= 2
+    centered(d, 240 - bsize * 0.6, spec["banner"], font(FONT_BLACK, bsize), (20, 20, 20))
+    # Etiket
+    if scene.get("label"):
+        lf = font(FONT_BLACK, 64)
+        lw = d.textlength(scene["label"], font=lf)
+        d.rounded_rectangle([(W - lw) / 2 - 40, 620, (W + lw) / 2 + 40, 730],
+                            radius=55, fill=(255, 255, 255))
+        centered(d, 635, scene["label"], lf, (22, 92, 48))
+    # Ana metin
+    big = scene.get("big", "")
+    size = scene.get("size", 92)
+    lines = textwrap.wrap(big, width=scene.get("wrap", 16))
+    fnt = font(FONT_BLACK, size)
+    total = len(lines) * int(size * 1.2)
+    y = 1000 - total / 2 + 80
+    for ln in lines:
+        centered(d, y, ln, fnt, (255, 255, 255), stroke=6)
+        y += int(size * 1.2)
+    # Alt imza
+    centered(d, H - 260, spec["handle"], font(FONT_BOLD, 54), (255, 255, 255))
+    img.convert("RGB").save(out_png)
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def main(spec_path):
+    spec_path = Path(spec_path)
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    work = spec_path.parent / "build"
+    work.mkdir(exist_ok=True)
+
+    # 1) Seslendirme: tüm sahneler tek seferde, karakter zaman damgalarıyla
+    offsets, parts, pos = [], [], 0
+    for sc in spec["scenes"]:
+        offsets.append(pos)
+        parts.append(sc["say"])
+        pos += len(sc["say"]) + 1
+    text = " ".join(parts)
+    mp3 = work / "voice.mp3"
+    cache = work / "alignment.json"
+    if mp3.exists() and cache.exists() and json.loads(cache.read_text())["text"] == text:
+        align = json.loads(cache.read_text())["alignment"]  # metin değişmediyse tekrar ödeme yok
+    else:
+        align = tts(text, spec["voice_id"], mp3)
+        cache.write_text(json.dumps({"text": text, "alignment": align}))
+    starts = align["character_start_times_seconds"]
+    dur = float(subprocess.check_output(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp3)]))
+
+    # 2) Sahne süreleri
+    times = [0.0] + [starts[o] for o in offsets[1:]] + [dur + 0.8]
+    segs = []
+    for i, sc in enumerate(spec["scenes"]):
+        png = work / f"scene{i:02d}.png"
+        card(spec, sc, png)
+        length = times[i + 1] - times[i]
+        frames = max(1, round(length * FPS))
+        mp4 = work / f"scene{i:02d}.mp4"
+        run(["ffmpeg", "-y", "-loop", "1", "-i", str(png), "-vf",
+             f"scale=1188:2112,zoompan=z='min(zoom+0.0007,1.08)':d={frames}"
+             f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS},format=yuv420p",
+             "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", str(mp4)])
+        segs.append(mp4)
+
+    # 3) Birleştir + ses
+    lst = work / "list.txt"
+    lst.write_text("".join(f"file '{p.name}'\n" for p in segs))
+    silent = work / "video.mp4"
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)])
+    out = spec_path.parent / spec["output"]
+    run(["ffmpeg", "-y", "-i", str(silent), "-i", str(mp3), "-c:v", "copy", "-c:a", "aac",
+         "-b:a", "192k", "-af", "apad", "-shortest", str(out)])
+    print(f"OK {out}  süre={dur + 0.8:.1f} sn  karakter={len(text)}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
