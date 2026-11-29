@@ -22,11 +22,15 @@ FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 EL_URL = "https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps"
 
 
-def tts(text, voice_id, out_mp3):
+DEFAULT_VOICE = {"stability": 0.28, "similarity_boost": 0.9, "style": 0.65,
+                 "use_speaker_boost": True, "speed": 1.05}
+
+
+def tts(text, voice_id, out_mp3, settings=None, model="eleven_multilingual_v2"):
     body = json.dumps({
         "text": text,
-        "model_id": "eleven_multilingual_v2",
-        "voice_settings": {"stability": 0.45, "similarity_boost": 0.85, "style": 0.35},
+        "model_id": model,
+        "voice_settings": settings or DEFAULT_VOICE,
     }).encode()
     req = urllib.request.Request(
         EL_URL.format(voice=voice_id), data=body, method="POST",
@@ -62,14 +66,31 @@ def pitch_background():
     return Image.alpha_composite(img, shade)
 
 
+def photo_background(path, block):
+    """Fotoğrafı 9:16 doldurur; block>1 ise mozaik (piksel) uygular, sonra karartır."""
+    src = Image.open(path).convert("RGB")
+    scale = max(W / src.width, H / src.height)
+    src = src.resize((round(src.width * scale), round(src.height * scale)), Image.LANCZOS)
+    left, top = (src.width - W) // 2, (src.height - H) // 2
+    img = src.crop((left, top, left + W, top + H))
+    if block > 1:
+        small = img.resize((max(1, W // block), max(1, H // block)), Image.BILINEAR)
+        img = small.resize((W, H), Image.NEAREST)
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 120))
+    return Image.alpha_composite(img.convert("RGBA"), shade)
+
+
 def centered(d, y, text, fnt, fill, stroke=0):
     w = d.textlength(text, font=fnt)
     d.text(((W - w) / 2, y), text, font=fnt, fill=fill,
            stroke_width=stroke, stroke_fill=(0, 0, 0))
 
 
-def card(spec, scene, out_png):
-    img = pitch_background()
+def card(spec, scene, out_png, base_dir):
+    if spec.get("photo"):
+        img = photo_background(base_dir / spec["photo"], scene.get("mosaic", 1))
+    else:
+        img = pitch_background()
     d = ImageDraw.Draw(img)
     # Üst bant
     d.rounded_rectangle([70, 150, W - 70, 330], radius=36, fill=(255, 204, 0))
@@ -121,7 +142,8 @@ def main(spec_path):
     if mp3.exists() and cache.exists() and json.loads(cache.read_text())["text"] == text:
         align = json.loads(cache.read_text())["alignment"]  # metin değişmediyse tekrar ödeme yok
     else:
-        align = tts(text, spec["voice_id"], mp3)
+        align = tts(text, spec["voice_id"], mp3, spec.get("voice_settings"),
+                    spec.get("model_id", "eleven_multilingual_v2"))
         cache.write_text(json.dumps({"text": text, "alignment": align}))
     starts = align["character_start_times_seconds"]
     dur = float(subprocess.check_output(
@@ -132,7 +154,7 @@ def main(spec_path):
     segs = []
     for i, sc in enumerate(spec["scenes"]):
         png = work / f"scene{i:02d}.png"
-        card(spec, sc, png)
+        card(spec, sc, png, spec_path.parent)
         length = times[i + 1] - times[i]
         frames = max(1, round(length * FPS))
         mp4 = work / f"scene{i:02d}.mp4"
@@ -148,8 +170,20 @@ def main(spec_path):
     silent = work / "video.mp4"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)])
     out = spec_path.parent / spec["output"]
-    run(["ffmpeg", "-y", "-i", str(silent), "-i", str(mp3), "-c:v", "copy", "-c:a", "aac",
-         "-b:a", "192k", "-af", "apad", "-shortest", str(out)])
+    total = dur + 0.8
+    if spec.get("music"):
+        mvol = spec.get("music_volume", 0.14)
+        run(["ffmpeg", "-y", "-i", str(silent), "-i", str(mp3),
+             "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
+             "-filter_complex",
+             f"[1:a]apad,volume=1.0[v];[2:a]volume={mvol},"
+             f"afade=t=out:st={total - 1.2:.2f}:d=1.2[m];"
+             "[v][m]amix=inputs=2:duration=first:normalize=0[a]",
+             "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+             "-t", f"{total:.2f}", str(out)])
+    else:
+        run(["ffmpeg", "-y", "-i", str(silent), "-i", str(mp3), "-c:v", "copy", "-c:a", "aac",
+             "-b:a", "192k", "-af", "apad", "-shortest", str(out)])
     print(f"OK {out}  süre={dur + 0.8:.1f} sn  karakter={len(text)}")
 
 
