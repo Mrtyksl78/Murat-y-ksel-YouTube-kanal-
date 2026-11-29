@@ -66,13 +66,20 @@ def pitch_background():
     return Image.alpha_composite(img, shade)
 
 
-def photo_background(path, block):
-    """Fotoğrafı 9:16 doldurur; block>1 ise mozaik (piksel) uygular, sonra karartır."""
+def photo_background(path, block, fit_top=None):
+    """Fotoğrafı 9:16 doldurur; block>1 ise mozaik (piksel) uygular, sonra karartır.
+    fit_top verilirse fotoğraf tam genişlikte o yüksekliğe yerleşir, boşluk bulanık dolguyla kapanır."""
+    from PIL import ImageFilter
     src = Image.open(path).convert("RGB")
     scale = max(W / src.width, H / src.height)
-    src = src.resize((round(src.width * scale), round(src.height * scale)), Image.LANCZOS)
-    left, top = (src.width - W) // 2, (src.height - H) // 2
-    img = src.crop((left, top, left + W, top + H))
+    big = src.resize((round(src.width * scale), round(src.height * scale)), Image.LANCZOS)
+    left, top = (big.width - W) // 2, (big.height - H) // 2
+    img = big.crop((left, top, left + W, top + H))
+    if fit_top is not None:
+        img = img.filter(ImageFilter.GaussianBlur(40))
+        fw = W
+        fitted = src.resize((fw, round(src.height * fw / src.width)), Image.LANCZOS)
+        img.paste(fitted, (0, fit_top))
     if block > 1:
         small = img.resize((max(1, W // block), max(1, H // block)), Image.BILINEAR)
         img = small.resize((W, H), Image.NEAREST)
@@ -88,7 +95,8 @@ def centered(d, y, text, fnt, fill, stroke=0):
 
 def card(spec, scene, out_png, base_dir):
     if spec.get("photo"):
-        img = photo_background(base_dir / spec["photo"], scene.get("mosaic", 1))
+        img = photo_background(base_dir / spec["photo"], scene.get("mosaic", 1),
+                               spec.get("photo_top"))
     else:
         img = pitch_background()
     d = ImageDraw.Draw(img)
