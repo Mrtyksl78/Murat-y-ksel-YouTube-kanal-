@@ -2,19 +2,47 @@
   "voice_id": "9gYfEMYBNU1zZmt0mJuS",
   "banner": "BEN HANGİ FUTBOLCUYUM?",
   "handle": "@mrtyksl",
-  "output": "001-ben-hangi-futbolcuyum-hagi.mp4",
+  "output": "001-ben-hangi-futbolcuyum-hagi-v2.mp4",
   "title": "Ben hangi futbolcuyum? 3 ipucu, sadece gerçek taraftarlar bilir #shorts",
   "pinned_comment": "Cevap: Gheorghe Hagi 👑 Kaçıncı ipucunda bildin?",
   "scenes": [
-    {"say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
-     "big": "Sadece gerçek taraftarlar bilir!", "size": 100, "wrap": 14},
-    {"say": "Birinci ipucu: Türk değilim, ama Türkiye'de efsane oldum.",
-     "label": "İPUCU 1", "big": "Türk değilim ama Türkiye'de efsane oldum"},
-    {"say": "İkinci ipucu: İki binde Galatasaray'la UEFA Kupası'nı kazandım. Finalde kırmızı kart gördüm, ama kupayı yine de kaldırdık.",
-     "label": "İPUCU 2", "big": "2000'de UEFA Kupası'nı kazandım. Finalde kırmızı kart gördüm!", "size": 84, "wrap": 18},
-    {"say": "Üçüncü ipucu: Bana Karpatların Maradona'sı derler.",
-     "label": "İPUCU 3", "big": "Bana \"Karpatların Maradona'sı\" derler"},
-    {"say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
-     "big": "Bildiysen yoruma yaz!", "size": 110, "wrap": 12}
-  ]
+    {
+      "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+      "big": "Sadece gerçek taraftarlar bilir!",
+      "size": 100,
+      "wrap": 14
+    },
+    {
+      "say": "Birinci ipucu: Türk değilim, ama Türkiye'de efsane oldum.",
+      "label": "İPUCU 1",
+      "big": "Türk değilim ama Türkiye'de efsane oldum"
+    },
+    {
+      "say": "İkinci ipucu: İki binde Galatasaray'la UEFA Kupası'nı kazandım. Finalde kırmızı kart gördüm, ama kupayı yine de kaldırdık.",
+      "label": "İPUCU 2",
+      "big": "2000'de UEFA Kupası'nı kazandım. Finalde kırmızı kart gördüm!",
+      "size": 84,
+      "wrap": 18
+    },
+    {
+      "say": "Üçüncü ipucu: Bana Karpatların Maradona'sı derler.",
+      "label": "İPUCU 3",
+      "big": "Bana \"Karpatların Maradona'sı\" derler"
+    },
+    {
+      "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+      "big": "Bildiysen yoruma yaz!",
+      "size": 110,
+      "wrap": 12
+    }
+  ],
+  "music": "music.mp3",
+  "music_volume": 0.16,
+  "voice_settings": {
+    "stability": 0.28,
+    "similarity_boost": 0.9,
+    "style": 0.65,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  }
 }
