@@ -79,7 +79,7 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     d.rounded_rectangle([80, 80, 80 + lw + 60, 150], radius=35, fill=YELLOW)
     d.text((110, 92), chapter["label"], font=lf, fill=(20, 20, 20))
     hf = font(FONT_BOLD, 36)
-    d.text((W - 80 - d.textlength(spec["handle"], font=hf), H - 120), spec["handle"], font=hf, fill=(255, 255, 255))
+    d.text((80, H - 110), spec["handle"], font=hf, fill=(255, 255, 255))
     lab.save(label_png)
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(txt)
