@@ -1,16 +1,56 @@
 # @mrtyksl kanal kurulum paketi
 
-YouTube Studio (studio.youtube.com) → **Özelleştirme** ve **Ayarlar** menülerinden uygulanır.
+**Son güncelleme:** 30 Kasım 2026
+**Kanal:** murat Yüksel (@mrtyksl) · Google hesabı: karmu1978
 
-## 1. Profil ve banner (Özelleştirme → Profil)
-- Resim: `profil-800x800.png`
-- Banner: `banner-2560x1440.png` (yazılar tüm cihazlarda görünen güvenli alanın içinde)
+---
 
-## 2. Ad ve kullanıcı adı (Özelleştirme → Profil)
-- Ad: **Murat Yüksel | Futbol**
-- Herkese açık kullanıcı adı: **@mrtyksl** (değiştirmeyin)
+## ✅ Tamamlananlar (Claude yaptı)
 
-## 3. Kanal açıklaması (Özelleştirme → Profil → Açıklama)
+| İş | Durum |
+|---|---|
+| "SİZİN İÇİN" (2010) | Gizli yapıldı |
+| "bunca diyar gezdim...." (2022) | Gizli yapıldı |
+| "#alratlardantunaya" (2026) | Sizin isteğinizle açık bırakıldı |
+| 10 quiz Shorts üretildi | Sizin klonlanmış sesinizle, fon müziğiyle |
+| İlk 3 Shorts YouTube'a yüklendi | Programlandı (aşağıdaki takvim) |
+| Kalan 7 Shorts | vidIQ günlük limiti nedeniyle Claude 30 Kasım, 1 ve 2 Aralık'ta otomatik yükleyecek |
+
+## ⏳ Karar bekleyen
+
+- **"@Besiktas" (Eylül 2026):** Beşiktaş'ın resmî Vlahović tanıtım klibi. Telif riski taşıyor, **gizlenmesi önerilir.** Onay verirseniz Claude gizler.
+
+---
+
+## 📅 Yayın takvimi (her gün 19:00, Türkiye saati)
+
+| Tarih | Video | Durum | Link |
+|---|---|---|---|
+| 30 Kasım | Hagi | Yüklendi | https://www.youtube.com/watch?v=n2kAg0qLhxw |
+| 1 Aralık | Sergen Yalçın | Yüklendi | https://www.youtube.com/watch?v=tlSgL0ecGKA |
+| 2 Aralık | Metin Tekin | Yüklendi | https://www.youtube.com/watch?v=eaYnyXb9DAc |
+| 3 Aralık | Ali Gültiken | 30 Kasım 11:10'da yüklenecek | – |
+| 4 Aralık | Feyyaz Uçar | 30 Kasım 11:10'da yüklenecek | – |
+| 5 Aralık | Bülent Korkmaz | 30 Kasım 11:10'da yüklenecek | – |
+| 6 Aralık | Zoran Simović | 1 Aralık 11:10'da yüklenecek | – |
+| 7 Aralık | Hakkı Yeten | 1 Aralık 11:10'da yüklenecek | – |
+| 8 Aralık | Süleyman Seba | 1 Aralık 11:10'da yüklenecek | – |
+| 9 Aralık | Cevad Prekazi | 2 Aralık 11:10'da yüklenecek | – |
+
+Videolar yayın saatine kadar **gizli** durur, saat gelince YouTube otomatik açar.
+
+---
+
+## 👤 Sizin yapmanız gerekenler (YouTube Studio)
+
+YouTube kanal adı, resim, banner ve açıklamanın **sadece Studio'dan** değiştirilmesine izin veriyor. Bu adımları siz ya da tarayıcınızda çalışan Claude eklentisi yapabilir.
+
+### 1. Profil (Özelleştirme → Profil) — en önemlisi
+- **Resim:** `profil-800x800.png`
+- **Banner:** `banner-2560x1440.png`
+- **Ad:** `Murat Yüksel | Futbol`
+- **Kullanıcı adı:** `@mrtyksl` (değiştirmeyin)
+- **Açıklama:**
 
 ```
 Futbolu biraz farklı konuşuyoruz! ⚽
@@ -21,24 +61,20 @@ Futbolu biraz farklı konuşuyoruz! ⚽
 
 📅 Her gün yeni Shorts, her pazartesi uzun video.
 Bildiğin cevabı yorumlara yaz, abone ol, bildirimleri aç!
-
-İş birliği: [e-posta adresiniz]
 ```
 
-## 4. Bağlantılar (Özelleştirme → Profil → Bağlantılar)
-- Instagram / TikTok hesabınız varsa ekleyin.
-- İletişim e-postası: iş birliği için kullanacağınız adres.
+- Sağ üstten **Yayınla**.
 
-## 5. Temel ayarlar (Ayarlar → Kanal → Temel bilgiler)
+### 2. Temel ayarlar (Ayarlar → Kanal → Temel bilgiler)
 - Ülke: **Türkiye**
-- Anahtar kelimeler: `futbol, futbol quiz, ben hangi futbolcuyum, süper lig, türk futbolu, futbol efsaneleri, beşiktaş, galatasaray, fenerbahçe, futbol bilgi yarışması`
+- Anahtar kelimeler:
+  `futbol, futbol quiz, ben hangi futbolcuyum, süper lig, türk futbolu, futbol efsaneleri, beşiktaş, galatasaray, fenerbahçe, futbol bilgi yarışması`
 
-## 6. Özellik uygunluğu (Ayarlar → Kanal → Özellik uygunluğu)
-- **Telefon doğrulaması yapın.** 15 dakikadan uzun video ve özel küçük resim için şart.
+### 3. Telefon doğrulaması (Ayarlar → Kanal → Özellik uygunluğu)
+- 15 dakikadan uzun video ve özel küçük resim için **şart**. Uzun videolara başlamadan önce yapın.
 
-## 7. Yükleme varsayılanları (Ayarlar → Yükleme varsayılanları)
-- Kategori: **Spor**
-- Dil: **Türkçe**
+### 4. Yükleme varsayılanları (Ayarlar → Yükleme varsayılanları)
+- Kategori: **Spor** · Dil: **Türkçe**
 - Açıklama:
 
 ```
@@ -48,13 +84,37 @@ Bildiğin cevabı yorumlara yaz, abone ol, bildirimleri aç!
 #futbol #shorts #benhangifutbolcuyum #süperlig
 ```
 
-- Etiketler: `futbol, futbol quiz, ben hangi futbolcuyum, süper lig, türk futbolu`
-
-## 8. Oynatma listeleri (İçerik → Oynatma listeleri → Yeni)
+### 5. Oynatma listeleri (İçerik → Oynatma listeleri → Yeni)
 - **Ben Hangi Futbolcuyum?** → bütün quiz Shorts'ları
-- **Beşiktaş Efsaneleri** → 003, 004, 005, 008, 009 (+002)
-- **Galatasaray Efsaneleri** → 001, 006, 007, 010
+- **Beşiktaş Efsaneleri** → Sergen Yalçın, Metin Tekin, Ali Gültiken, Feyyaz Uçar, Hakkı Yeten, Süleyman Seba
+- **Galatasaray Efsaneleri** → Hagi, Bülent Korkmaz, Zoran Simović, Cevad Prekazi
 
-## 9. Eski videolar
-- "SİZİN İÇİN" (2010), "bunca diyar gezdim...." (2022), "#alratlardantunaya" (2026) ve görünmeyen 4. video:
-  **İçerik** → video → **Görünürlük: Gizli**. Silinmez, sadece kanalda görünmez.
+### 6. Her video yayınlanınca (10 saniye)
+Videoların sonunda "Cevap sabitlenmiş yorumda" deniyor. Video yayına girince yoruma cevabı yazıp **Sabitle**'ye basın:
+
+| Video | Sabitlenecek yorum |
+|---|---|
+| Hagi | Cevap: Gheorghe Hagi 👑 Kaçıncı ipucunda bildin? |
+| Sergen Yalçın | Cevap: Sergen Yalçın ✨ Kaçıncı ipucunda bildin? |
+| Metin Tekin | Cevap: Metin Tekin ⚫⚪ Kaçıncı ipucunda bildin? |
+| Ali Gültiken | Cevap: Ali Gültiken ⚫⚪ Kaçıncı ipucunda bildin? |
+| Feyyaz Uçar | Cevap: Feyyaz Uçar ⚫⚪ Kaçıncı ipucunda bildin? |
+| Bülent Korkmaz | Cevap: Bülent Korkmaz 🟡🔴 Kaçıncı ipucunda bildin? |
+| Zoran Simović | Cevap: Zoran Simović 🧤 Kaçıncı ipucunda bildin? |
+| Hakkı Yeten | Cevap: Hakkı Yeten — Baba Hakkı ⚫⚪ Kaçıncı ipucunda bildin? |
+| Süleyman Seba | Cevap: Süleyman Seba ⚫⚪ Kaçıncı ipucunda bildin? |
+| Cevad Prekazi | Cevap: Cevad Prekazi 🟡🔴 Huzur içinde uyu, efsane. |
+
+(Cevap ayrıca her videonun açıklamasının en altında da yazılı.)
+
+---
+
+## 🔧 Kullanılan hesaplar ve araçlar
+
+| Araç | Ne için | Not |
+|---|---|---|
+| vidIQ (karmu1978) | Video yükleme, video düzenleme | Ücretsiz paket: günde 3 YouTube yüklemesi |
+| ElevenLabs (Starter) | Klonlanmış sesinizle seslendirme | Ayda 40.000 karakter |
+| Bu proje deposu | Videolar, metinler, üretim aracı | `shorts/`, `uzun-videolar/`, `tools/` |
+
+**Güvenlik:** Sohbete yazılan eski ElevenLabs anahtarını ElevenLabs'tan silin. Şu an çalışan anahtar güvenli formdan girildi.
