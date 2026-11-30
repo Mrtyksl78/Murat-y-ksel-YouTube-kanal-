@@ -20,7 +20,8 @@
         {
           "say": "Metin. Ali. Feyyaz.",
           "big": "M · A · F",
-          "size": 220
+          "size": 220,
+          "image": "gorseller/uclu.png"
         },
         {
           "say": "Seksenlerin sonu, doksanların başı. Beşiktaş taraftarı bu üç ismi tek nefeste söylüyordu.",
@@ -45,15 +46,18 @@
       "scenes": [
         {
           "say": "Önce Metin. Metin Tekin. Gençlik yıllarında Kocaelispor'da top koşturdu. Bin dokuz yüz seksen ikide Beşiktaş'a geldi ve tam on beş yıl siyah beyaz forma giydi.",
-          "big": "Metin Tekin: 1982'de Beşiktaş'a geldi, 15 yıl kaldı"
+          "big": "Metin Tekin: 1982'de Beşiktaş'a geldi, 15 yıl kaldı",
+          "image": "gorseller/metin.png"
         },
         {
           "say": "Metin'in en büyük silahı hızıydı. Topu alıp kanattan depara kalktığında, savunmacılar arkasından bakakalırdı. Taraftar ona boşuna Sarı Fırtına dememişti.",
-          "big": "Lakabı: \"Sarı Fırtına\""
+          "big": "Lakabı: \"Sarı Fırtına\"",
+          "image": "gorseller/metin.png"
         },
         {
           "say": "Sonra Ali. Ali Gültiken. İstanbul'un çocuğu. Bin dokuz yüz seksen üçte Beşiktaş altyapısına katıldı, bir yıl sonra A takımdaydı.",
-          "big": "Ali Gültiken: 1983 altyapı, 1984 A takım"
+          "big": "Ali Gültiken: 1983 altyapı, 1984 A takım",
+          "image": "gorseller/ali.png"
         },
         {
           "say": "Kulübün resmî kayıtlarına göre ligde iki yüz altmış iki maçta doksan bir gol attı. Ali, ceza sahasında doğru yerde olmayı bilen, soğukkanlı bir golcüydü.",
@@ -62,11 +66,13 @@
         },
         {
           "say": "Ve Feyyaz. Feyyaz Uçar. Üçlünün en golcüsü. Ceza sahası onun eviydi. Kafa, sağ ayak, sol ayak. Feyyaz için önemli olan tek şey, topun ağlarla buluşmasıydı.",
-          "big": "Feyyaz Uçar: üçlünün en golcüsü"
+          "big": "Feyyaz Uçar: üçlünün en golcüsü",
+          "image": "gorseller/feyyaz.png"
         },
         {
           "say": "Üç farklı karakter. Biri hız, biri zekâ, biri bitiricilik. Ama asıl sihir, bu üçü aynı sahaya çıktığında başladı.",
-          "big": "Hız · Zekâ · Bitiricilik"
+          "big": "Hız · Zekâ · Bitiricilik",
+          "image": "gorseller/uclu.png"
         }
       ]
     },
@@ -76,19 +82,23 @@
       "scenes": [
         {
           "say": "Bu üçlüyü bir takıma dönüştüren isim, İngiliz teknik direktör Gordon Milne'di.",
-          "big": "Gordon Milne"
+          "big": "Gordon Milne",
+          "image": "gorseller/milne.png"
         },
         {
           "say": "Milne sıradan bir hoca değildi. Futbolculuk yıllarında efsane teknik direktör Bill Shankly'nin Liverpool'unda iki lig şampiyonluğu yaşamış, İngiltere milli takımında on dört kez forma giymişti.",
-          "big": "Liverpool'la 2 lig şampiyonluğu, İngiltere'de 14 maç"
+          "big": "Liverpool'la 2 lig şampiyonluğu, İngiltere'de 14 maç",
+          "image": "gorseller/milne.png"
         },
         {
           "say": "Teknik direktörlükte önce Coventry City'yi, ardından Leicester City'yi çalıştırdı. Ve bin dokuz yüz seksen yedide İstanbul'a, Beşiktaş'a geldi.",
-          "big": "Coventry → Leicester → 1987'de Beşiktaş"
+          "big": "Coventry → Leicester → 1987'de Beşiktaş",
+          "image": "gorseller/milne.png"
         },
         {
           "say": "Milne, Beşiktaş'a disiplin ve düzen getirdi. Ama en önemlisi, bu üç oyuncuya güvendi. Metin kanattan, Ali ve Feyyaz ortadan. Rakip savunmalar hangisini tutacağını şaşırıyordu.",
-          "big": "Disiplin, düzen ve üç oyuncuya güven"
+          "big": "Disiplin, düzen ve üç oyuncuya güven",
+          "image": "gorseller/milne.png"
         },
         {
           "say": "Sonuç? Beşiktaş, bin dokuz yüz seksen dokuz doksan, doksan doksan bir ve doksan bir doksan iki sezonlarında, üst üste üç kez şampiyon oldu.",
@@ -140,7 +150,8 @@
         },
         {
           "say": "Beşiktaş şampiyon, Feyyaz gol kralı, üçlü ise artık bir efsane.",
-          "big": "Şampiyonluk + gol krallığı"
+          "big": "Şampiyonluk + gol krallığı",
+          "image": "gorseller/feyyaz.png"
         }
       ]
     },
@@ -207,7 +218,8 @@
         },
         {
           "say": "Birincisi, birbirlerini tamamlıyorlardı. Bir takımda üç golcü olunca genelde birbirlerinin alanına girerler. Ama Metin kanatta hızıyla savunmayı açıyor, Ali araya girip pozisyon buluyor, Feyyaz da ceza sahasında işi bitiriyordu.",
-          "big": "1) Birbirlerini tamamlıyorlardı"
+          "big": "1) Birbirlerini tamamlıyorlardı",
+          "image": "gorseller/uclu.png"
         },
         {
           "say": "İkincisi, uzun yıllar aynı formayı birlikte giydiler. Bugünün futbolunda bir oyuncu iki üç yılda takım değiştiriyor. Onlar ise yıllarca aynı sahada, aynı hocayla oynadılar. Birbirlerini gözü kapalı bulmaları bu yüzden.",
@@ -235,21 +247,23 @@
         },
         {
           "say": "Metin Tekin, Beşiktaş'ta on beş yıl geçirdi ve kulübün en sadık isimlerinden biri olarak hatırlandı.",
-          "big": "Metin: 15 yıllık sadakat"
+          "big": "Metin: 15 yıllık sadakat",
+          "image": "gorseller/metin.png"
         },
         {
           "say": "Ali Gültiken, futbolu bıraktıktan sonra da Beşiktaş'tan kopmadı. İki bin yedide kulübe futbol şube sorumlusu olarak geri döndü.",
-          "big": "Ali: 2007'de futbol şube sorumlusu"
+          "big": "Ali: 2007'de futbol şube sorumlusu",
+          "image": "gorseller/ali.png"
         },
         {
           "say": "Feyyaz Uçar ise yıllar sonra Beşiktaş'ın yönetiminde ve basın sözcülüğünde görev aldı.",
-          "big": "Feyyaz: yönetim ve basın sözcülüğü"
+          "big": "Feyyaz: yönetim ve basın sözcülüğü",
+          "image": "gorseller/feyyaz.png"
         },
         {
           "say": "Ama ne yaparlarsa yapsınlar, onlar hep birlikte anıldı. Çünkü Türk futbolunda bazı isimler tek başına değil, üçü bir arada efsanedir.",
           "big": "Üçü bir arada efsane",
-          "broll": "fan_35002181.mp4",
-          "broll_start": 0.0
+          "image": "gorseller/uclu.png"
         }
       ]
     },
@@ -330,8 +344,7 @@
         {
           "say": "İşte Metin, Ali, Feyyaz'ın hikâyesi. Bir maçta on gol, üst üste üç şampiyonluk ve yenilmez bir sezon.",
           "big": "10 gol · 3 şampiyonluk · 0 mağlubiyet",
-          "broll": "fan_40059252.mp4",
-          "broll_start": 4.0
+          "image": "gorseller/uclu.png"
         },
         {
           "say": "Sizce Türk futbol tarihinin en iyi hücum üçlüsü hangisi? Metin, Ali, Feyyaz mı, yoksa aklınızda başka bir üçlü mü var? Yorumlarda tartışalım.",

@@ -34,15 +34,43 @@ def background():
     return Image.alpha_composite(img, Image.new("RGBA", (W, H), (0, 0, 0, 120)))
 
 
-def ctext(d, y, text, fnt, fill, stroke=0):
+def ctext(d, y, text, fnt, fill, stroke=0, cx=None):
     w = d.textlength(text, font=fnt)
-    d.text(((W - w) / 2, y), text, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
+    cx = W / 2 if cx is None else cx
+    d.text((cx - w / 2, y), text, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
+
+
+def image_base(path):
+    """Görsel arka planı: aynı görselin bulanık, karartılmış hali + sağda net kart."""
+    from PIL import ImageFilter
+    src = Image.open(path).convert("RGB")
+    sc = max(W / src.width, H / src.height)
+    bg = src.resize((round(src.width * sc), round(src.height * sc)), Image.LANCZOS)
+    l, t = (bg.width - W) // 2, (bg.height - H) // 2
+    bg = bg.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(30))
+    bg = Image.alpha_composite(bg.convert("RGBA"), Image.new("RGBA", (W, H), (0, 0, 0, 140)))
+    ch = 820
+    cw = round(src.width * ch / src.height)
+    if cw > 860:
+        cw = 860
+        ch = round(src.height * cw / src.width)
+    card = src.resize((cw, ch), Image.LANCZOS)
+    x, y = W - 100 - cw, (H - ch) // 2
+    d = ImageDraw.Draw(bg)
+    d.rounded_rectangle([x - 8, y - 8, x + cw + 8, y + ch + 8], radius=24, fill=YELLOW)
+    mask = Image.new("L", (cw, ch), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, cw, ch], radius=18, fill=255)
+    bg.paste(card, (x, y), mask)
+    return bg, x
 
 
 def layers(spec, chapter, scene, base_png, label_png, text_png):
     """Üç katman: zemin (+imza), bölüm etiketi, ana yazı. Animasyon ffmpeg'de yapılır."""
-    img = background()
-    d = ImageDraw.Draw(img)
+    img_path = scene.get("_image_path")
+    if img_path:
+        img, card_x = image_base(img_path)
+    else:
+        img, card_x = background(), None
     img.convert("RGB").save(base_png)
     lab = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lab)
@@ -61,6 +89,13 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
         for ln in textwrap.wrap(scene.get("big", ""), 34):
             ctext(d, y, ln, font(FONT_BLACK, 64), (255, 255, 255), 5)
             y += 80
+    elif card_x is not None:
+        size = min(scene.get("size", 74), 74)
+        lines = textwrap.wrap(scene["big"], 19)
+        y = H / 2 - len(lines) * size * 0.6 + 20
+        for ln in lines:
+            ctext(d, y, ln, font(FONT_BLACK, size), (255, 255, 255), 6, cx=card_x / 2 + 20)
+            y += int(size * 1.2)
     else:
         size = scene.get("size", 92)
         lines = textwrap.wrap(scene["big"], scene.get("wrap", 26))
@@ -163,6 +198,8 @@ def main(spec_path):
         chapters_out.append((fmt(clock), ch["title"]))
         for si, sc in enumerate(ch["scenes"]):
             base, lab, txt = (work / f"c{ci:02d}s{si:02d}_{k}.png" for k in ("bg", "lab", "txt"))
+            if sc.get("image"):
+                sc["_image_path"] = str(spec_path.parent / sc["image"])
             layers(spec, ch, sc, base, lab, txt)
             frames = max(1, round((times[si + 1] - times[si]) * FPS))
             mp4 = work / f"c{ci:02d}s{si:02d}.mp4"
