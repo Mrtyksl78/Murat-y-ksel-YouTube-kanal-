@@ -4,7 +4,7 @@
   "tone_tag": "",
   "handle": "@mrtyksl",
   "music": "../../shorts/_assets/music.mp3",
-  "music_volume": 0.22,
+  "music_volume": 0.3,
   "output": "metin-ali-feyyaz.mp4",
   "chapters": [
     {
@@ -13,7 +13,9 @@
       "scenes": [
         {
           "say": "Türk futbol tarihinde bazı isimler tek başına anılır. Ama bazıları vardır ki, sadece birlikte söylendiğinde anlam kazanır.",
-          "big": "Bazı isimler sadece birlikte anlam kazanır"
+          "big": "Bazı isimler sadece birlikte anlam kazanır",
+          "broll": "fan_40059252.mp4",
+          "broll_start": 0.0
         },
         {
           "say": "Metin. Ali. Feyyaz.",
@@ -22,7 +24,9 @@
         },
         {
           "say": "Seksenlerin sonu, doksanların başı. Beşiktaş taraftarı bu üç ismi tek nefeste söylüyordu.",
-          "big": "Seksenlerin sonu, doksanların başı"
+          "big": "Seksenlerin sonu, doksanların başı",
+          "broll": "fan_39711248.mp4",
+          "broll_start": 0.0
         },
         {
           "say": "Bu üçlü, bir maçta takımının attığı on golün onunu da attı. Üst üste üç şampiyonluk yaşadı. Ve Türkiye liginde yenilmeden şampiyon olan ilk takımın hücum hattı oldu.",
@@ -164,7 +168,9 @@
         },
         {
           "say": "Ne yazık ki aynı dönemde ağır bir sakatlık yaşadı. Ama Beşiktaş taraftarı için o sezon, bu üçlünün ortak eseri olarak hafızalara kazındı.",
-          "big": "Hafızalara kazınan sezon"
+          "big": "Hafızalara kazınan sezon",
+          "broll": "fan_34605094.mp4",
+          "broll_start": 0.0
         }
       ]
     },
@@ -174,7 +180,9 @@
       "scenes": [
         {
           "say": "Bu üçlünün yıldızı sadece Beşiktaş'ta parlamadı. Milli takım da kapısını çaldı.",
-          "big": "Ay-yıldızlı forma"
+          "big": "Ay-yıldızlı forma",
+          "broll": "fan_39239777.mp4",
+          "broll_start": 0.0
         },
         {
           "say": "Metin Tekin, bin dokuz yüz seksen üç ile doksan beş arasında A milli takımda otuz dört maça çıktı.",
@@ -211,7 +219,9 @@
         },
         {
           "say": "Bence bu üç şeyin bir araya gelmesi, Türk futbolunda kolay kolay tekrarlanmayacak bir hikâye yazdı.",
-          "big": "Kolay kolay tekrarlanmayacak bir hikâye"
+          "big": "Kolay kolay tekrarlanmayacak bir hikâye",
+          "broll": "fan_34514107.mp4",
+          "broll_start": 0.0
         }
       ]
     },
@@ -237,7 +247,9 @@
         },
         {
           "say": "Ama ne yaparlarsa yapsınlar, onlar hep birlikte anıldı. Çünkü Türk futbolunda bazı isimler tek başına değil, üçü bir arada efsanedir.",
-          "big": "Üçü bir arada efsane"
+          "big": "Üçü bir arada efsane",
+          "broll": "fan_35002181.mp4",
+          "broll_start": 0.0
         }
       ]
     },
@@ -289,7 +301,9 @@
       "scenes": [
         {
           "say": "Şimdi söz verdiğim gibi, üç soru. Cevabı aklınızda tutun.",
-          "big": "3 soru, cevaplar birazdan!"
+          "big": "3 soru, cevaplar birazdan!",
+          "broll": "fan_37342407.mp4",
+          "broll_start": 0.0
         },
         {
           "say": "Birinci soru. On sıfırlık Adana Demirspor maçında dört gol atan oyuncu kimdi?",
@@ -315,7 +329,9 @@
       "scenes": [
         {
           "say": "İşte Metin, Ali, Feyyaz'ın hikâyesi. Bir maçta on gol, üst üste üç şampiyonluk ve yenilmez bir sezon.",
-          "big": "10 gol · 3 şampiyonluk · 0 mağlubiyet"
+          "big": "10 gol · 3 şampiyonluk · 0 mağlubiyet",
+          "broll": "fan_40059252.mp4",
+          "broll_start": 4.0
         },
         {
           "say": "Sizce Türk futbol tarihinin en iyi hücum üçlüsü hangisi? Metin, Ali, Feyyaz mı, yoksa aklınızda başka bir üçlü mü var? Yorumlarda tartışalım.",
@@ -323,10 +339,13 @@
         },
         {
           "say": "Videoyu beğendiyseniz abone olmayı ve bildirimleri açmayı unutmayın. Her gün yeni futbol quizleri, her pazartesi yeni bir futbol hikâyesi. Görüşmek üzere!",
-          "big": "Abone ol · Bildirimleri aç"
+          "big": "Abone ol · Bildirimleri aç",
+          "broll": "fan_39711248.mp4",
+          "broll_start": 4.0
         }
       ]
     }
   ],
-  "voice_volume": 0.85
+  "voice_volume": 0.75,
+  "broll_dir": "../_assets/broll"
 }

@@ -43,8 +43,6 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     """Üç katman: zemin (+imza), bölüm etiketi, ana yazı. Animasyon ffmpeg'de yapılır."""
     img = background()
     d = ImageDraw.Draw(img)
-    hf = font(FONT_BOLD, 36)
-    d.text((W - 80 - d.textlength(spec["handle"], font=hf), H - 120), spec["handle"], font=hf, fill=(255, 255, 255))
     img.convert("RGB").save(base_png)
     lab = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lab)
@@ -52,6 +50,8 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     lw = d.textlength(chapter["label"], font=lf)
     d.rounded_rectangle([80, 80, 80 + lw + 60, 150], radius=35, fill=YELLOW)
     d.text((110, 92), chapter["label"], font=lf, fill=(20, 20, 20))
+    hf = font(FONT_BOLD, 36)
+    d.text((W - 80 - d.textlength(spec["handle"], font=hf), H - 120), spec["handle"], font=hf, fill=(255, 255, 255))
     lab.save(label_png)
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(txt)
@@ -71,7 +71,7 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     txt.save(text_png)
 
 
-def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, out):
+def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, out, broll=None, broll_start=0.0):
     """Zemin: yavaş yakınlaşma. Etiket: soldan kayarak girer. Yazı: aşağıdan kayıp belirir;
     rakam kartı: büyüyerek belirir."""
     dur = frames / FPS
@@ -83,12 +83,20 @@ def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, 
     else:
         txt = "[2:v]format=rgba,fade=t=in:st=0.1:d=0.4:alpha=1[t];"
         place = "x=0:y='if(lt(t,0.5),70*(1-t/0.5),0)'"
-    fc = (f"[0:v]scale=2112:1188,zoompan=z='min(zoom+0.0004,1.06)':d={frames}"
-          f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS}[bg];"
+    if broll:
+        bg = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,"
+              "eq=brightness=-0.12:saturation=0.85,"
+              f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.35:t=fill[bg];")
+    else:
+        bg = (f"[0:v]scale=2112:1188,zoompan=z='min(zoom+0.0004,1.06)':d={frames}"
+              f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS}[bg];")
+    fc = (bg +
           f"[1:v]format=rgba[l];{txt}"
           f"[bg][l]overlay=x='{lab_x}':y=0:eval=frame[b2];"
           f"[b2][t]overlay={place}:eval=frame,format=yuv420p[v]")
-    run(["ffmpeg", "-y", "-loop", "1", "-i", str(base_png), "-loop", "1", "-framerate", str(FPS), "-i", str(label_png),
+    src = (["-stream_loop", "-1", "-ss", f"{broll_start:.2f}", "-an", "-i", str(broll)] if broll
+           else ["-loop", "1", "-i", str(base_png)])
+    run(["ffmpeg", "-y", *src, "-loop", "1", "-framerate", str(FPS), "-i", str(label_png),
          "-loop", "1", "-framerate", str(FPS), "-i", str(text_png), "-filter_complex", fc, "-map", "[v]",
          "-frames:v", str(frames), "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", str(out)])
 
@@ -130,7 +138,10 @@ def main(spec_path):
             layers(spec, ch, sc, base, lab, txt)
             frames = max(1, round((times[si + 1] - times[si]) * FPS))
             mp4 = work / f"c{ci:02d}s{si:02d}.mp4"
-            render_scene(base, lab, txt, frames, bool(sc.get("stat")), si == 0, mp4)
+            br = sc.get("broll")
+            render_scene(base, lab, txt, frames, bool(sc.get("stat")), si == 0, mp4,
+                         (spec_path.parent / spec.get("broll_dir", ".") / br) if br else None,
+                         sc.get("broll_start", 0.0))
             segs.append(mp4)
         # bölüm sesi + sondaki kısa sessizlik
         padded = work / f"ch{ci:02d}_pad.wav"
@@ -148,7 +159,8 @@ def main(spec_path):
     run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
          "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
          "-filter_complex",
-         f"[1:a]volume={vvol}[v];[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
+         f"[1:a]highpass=f=90,acompressor=threshold=0.1:ratio=3:attack=10:release=200,"
+         f"aecho=0.8:0.55:45|95:0.22|0.12,volume={vvol}[v];[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
          "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-t", f"{clock:.2f}", str(out)])
