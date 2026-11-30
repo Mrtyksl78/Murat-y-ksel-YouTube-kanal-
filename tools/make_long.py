@@ -39,22 +39,26 @@ def ctext(d, y, text, fnt, fill, stroke=0):
     d.text(((W - w) / 2, y), text, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
 
 
-def card(spec, chapter, scene, out):
+def layers(spec, chapter, scene, base_png, label_png, text_png):
+    """Üç katman: zemin (+imza), bölüm etiketi, ana yazı. Animasyon ffmpeg'de yapılır."""
     img = background()
     d = ImageDraw.Draw(img)
-    # Bölüm etiketi (sol üst)
+    hf = font(FONT_BOLD, 36)
+    d.text((W - 80 - d.textlength(spec["handle"], font=hf), H - 120), spec["handle"], font=hf, fill=(255, 255, 255))
+    img.convert("RGB").save(base_png)
+    lab = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lab)
     lf = font(FONT_BLACK, 40)
     lw = d.textlength(chapter["label"], font=lf)
     d.rounded_rectangle([80, 80, 80 + lw + 60, 150], radius=35, fill=YELLOW)
     d.text((110, 92), chapter["label"], font=lf, fill=(20, 20, 20))
-    # İmza (sağ alt)
-    hf = font(FONT_BOLD, 36)
-    d.text((W - 80 - d.textlength(spec["handle"], font=hf), H - 120), spec["handle"], font=hf, fill=(255, 255, 255))
+    lab.save(label_png)
+    txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(txt)
     if scene.get("stat"):
         ctext(d, 300, scene["stat"], font(FONT_BLACK, scene.get("stat_size", 260)), YELLOW, 8)
-        lines = textwrap.wrap(scene.get("big", ""), 34)
         y = 640
-        for ln in lines:
+        for ln in textwrap.wrap(scene.get("big", ""), 34):
             ctext(d, y, ln, font(FONT_BLACK, 64), (255, 255, 255), 5)
             y += 80
     else:
@@ -64,7 +68,29 @@ def card(spec, chapter, scene, out):
         for ln in lines:
             ctext(d, y, ln, font(FONT_BLACK, size), (255, 255, 255), 6)
             y += int(size * 1.2)
-    img.convert("RGB").save(out)
+    txt.save(text_png)
+
+
+def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, out):
+    """Zemin: yavaş yakınlaşma. Etiket: soldan kayarak girer. Yazı: aşağıdan kayıp belirir;
+    rakam kartı: büyüyerek belirir."""
+    dur = frames / FPS
+    lab_x = "if(lt(t,0.4),-600*(1-t/0.4),0)" if animate_label else "0"
+    if is_stat:
+        txt = (f"[2:v]format=rgba,scale=w='trunc(iw*(0.6+0.4*min(1,t/0.35))/2)*2':h=-2:eval=frame,"
+               "fade=t=in:st=0:d=0.3:alpha=1[t];")
+        place = "x='(W-w)/2':y='(H-h)/2'"
+    else:
+        txt = "[2:v]format=rgba,fade=t=in:st=0.1:d=0.4:alpha=1[t];"
+        place = "x=0:y='if(lt(t,0.5),70*(1-t/0.5),0)'"
+    fc = (f"[0:v]scale=2112:1188,zoompan=z='min(zoom+0.0004,1.06)':d={frames}"
+          f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS}[bg];"
+          f"[1:v]format=rgba[l];{txt}"
+          f"[bg][l]overlay=x='{lab_x}':y=0:eval=frame[b2];"
+          f"[b2][t]overlay={place}:eval=frame,format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-loop", "1", "-i", str(base_png), "-loop", "1", "-framerate", str(FPS), "-i", str(label_png),
+         "-loop", "1", "-framerate", str(FPS), "-i", str(text_png), "-filter_complex", fc, "-map", "[v]",
+         "-frames:v", str(frames), "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", str(out)])
 
 
 def fmt(t):
@@ -100,14 +126,11 @@ def main(spec_path):
         times = [0.0] + [starts[o] for o in offsets[1:]] + [dur + pad]
         chapters_out.append((fmt(clock), ch["title"]))
         for si, sc in enumerate(ch["scenes"]):
-            png = work / f"c{ci:02d}s{si:02d}.png"
-            card(spec, ch, sc, png)
+            base, lab, txt = (work / f"c{ci:02d}s{si:02d}_{k}.png" for k in ("bg", "lab", "txt"))
+            layers(spec, ch, sc, base, lab, txt)
             frames = max(1, round((times[si + 1] - times[si]) * FPS))
             mp4 = work / f"c{ci:02d}s{si:02d}.mp4"
-            run(["ffmpeg", "-y", "-loop", "1", "-i", str(png), "-vf",
-                 f"scale=2112:1188,zoompan=z='min(zoom+0.0004,1.06)':d={frames}"
-                 f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS},format=yuv420p",
-                 "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", str(mp4)])
+            render_scene(base, lab, txt, frames, bool(sc.get("stat")), si == 0, mp4)
             segs.append(mp4)
         # bölüm sesi + sondaki kısa sessizlik
         padded = work / f"ch{ci:02d}_pad.wav"
@@ -120,13 +143,14 @@ def main(spec_path):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "v.txt"), "-c", "copy", str(work / "video.mp4")])
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "a.txt"), "-c", "pcm_s16le", str(work / "voice.wav")])
     out = spec_path.parent / spec["output"]
-    mvol = spec.get("music_volume", 0.10)
+    mvol = spec.get("music_volume", 0.22)
+    vvol = spec.get("voice_volume", 0.85)
     run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
          "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
          "-filter_complex",
-         f"[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
-         "[1:a][m]amix=inputs=2:duration=first:normalize=0[a]",
-         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+         f"[1:a]volume={vvol}[v];[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
+         "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-t", f"{clock:.2f}", str(out)])
     chap = "\n".join(f"{t} {title}" for t, title in chapters_out)
     (spec_path.parent / "bolumler.txt").write_text(chap + "\n", encoding="utf-8")
