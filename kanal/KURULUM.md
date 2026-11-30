@@ -13,7 +13,7 @@
 | "bunca diyar gezdim...." (2022) | Gizli yapıldı |
 | "#alratlardantunaya" (2026) | Sizin isteğinizle açık bırakıldı |
 | 10 quiz Shorts üretildi | Sizin klonlanmış sesinizle, fon müziğiyle |
-| İlk 3 Shorts YouTube'a yüklendi | Programlandı (aşağıdaki takvim) |
+| 6 Shorts YouTube'a yüklendi | Programlandı (aşağıdaki takvim) |
 | Kalan 7 Shorts | vidIQ günlük limiti nedeniyle Claude 30 Kasım, 1 ve 2 Aralık'ta otomatik yükleyecek |
 
 ## ⏳ Karar bekleyen
@@ -29,9 +29,9 @@
 | 30 Kasım | Hagi | Yüklendi | https://www.youtube.com/watch?v=n2kAg0qLhxw |
 | 1 Aralık | Sergen Yalçın | Yüklendi | https://www.youtube.com/watch?v=tlSgL0ecGKA |
 | 2 Aralık | Metin Tekin | Yüklendi | https://www.youtube.com/watch?v=eaYnyXb9DAc |
-| 3 Aralık | Ali Gültiken | 30 Kasım 11:10'da yüklenecek | – |
-| 4 Aralık | Feyyaz Uçar | 30 Kasım 11:10'da yüklenecek | – |
-| 5 Aralık | Bülent Korkmaz | 30 Kasım 11:10'da yüklenecek | – |
+| 3 Aralık | Ali Gültiken | Yüklendi | https://www.youtube.com/watch?v=cMEpVxfyaVk |
+| 4 Aralık | Feyyaz Uçar | Yüklendi | https://www.youtube.com/watch?v=a6A6XD6KJz0 |
+| 5 Aralık | Bülent Korkmaz | Yüklendi | https://www.youtube.com/watch?v=1uPqIn7ytec |
 | 6 Aralık | Zoran Simović | 1 Aralık 11:10'da yüklenecek | – |
 | 7 Aralık | Hakkı Yeten | 1 Aralık 11:10'da yüklenecek | – |
 | 8 Aralık | Süleyman Seba | 1 Aralık 11:10'da yüklenecek | – |
