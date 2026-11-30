@@ -1,0 +1,331 @@
+{
+  "voice_id": "9gYfEMYBNU1zZmt0mJuS",
+  "model_id": "eleven_v3",
+  "tone_tag": "",
+  "handle": "@mrtyksl",
+  "music": "../../shorts/_assets/music.mp3",
+  "music_volume": 0.08,
+  "output": "metin-ali-feyyaz.mp4",
+  "chapters": [
+    {
+      "title": "Giriş",
+      "label": "METİN · ALİ · FEYYAZ",
+      "scenes": [
+        {
+          "say": "Türk futbol tarihinde bazı isimler tek başına anılır. Ama bazıları vardır ki, sadece birlikte söylendiğinde anlam kazanır.",
+          "big": "Bazı isimler sadece birlikte anlam kazanır"
+        },
+        {
+          "say": "Metin. Ali. Feyyaz.",
+          "big": "M · A · F",
+          "size": 220
+        },
+        {
+          "say": "Seksenlerin sonu, doksanların başı. Beşiktaş taraftarı bu üç ismi tek nefeste söylüyordu.",
+          "big": "Seksenlerin sonu, doksanların başı"
+        },
+        {
+          "say": "Bu üçlü, bir maçta takımının attığı on golün onunu da attı. Üst üste üç şampiyonluk yaşadı. Ve Türkiye liginde yenilmeden şampiyon olan ilk takımın hücum hattı oldu.",
+          "stat": "10 / 10",
+          "big": "Bir maçta takımın attığı 10 golün 10'u"
+        },
+        {
+          "say": "Bugün size Metin, Ali, Feyyaz'ın hikâyesini anlatacağım. Videonun sonunda bu üçlüyle ilgili üç sorum var. Bakalım kaçını bileceksiniz.",
+          "big": "Videonun sonunda 3 soru seni bekliyor!"
+        }
+      ]
+    },
+    {
+      "title": "Üç isim, üç farklı yol",
+      "label": "ÜÇ İSİM, ÜÇ YOL",
+      "scenes": [
+        {
+          "say": "Önce Metin. Metin Tekin. Gençlik yıllarında Kocaelispor'da top koşturdu. Bin dokuz yüz seksen ikide Beşiktaş'a geldi ve tam on beş yıl siyah beyaz forma giydi.",
+          "big": "Metin Tekin: 1982'de Beşiktaş'a geldi, 15 yıl kaldı"
+        },
+        {
+          "say": "Metin'in en büyük silahı hızıydı. Topu alıp kanattan depara kalktığında, savunmacılar arkasından bakakalırdı. Taraftar ona boşuna Sarı Fırtına dememişti.",
+          "big": "Lakabı: \"Sarı Fırtına\""
+        },
+        {
+          "say": "Sonra Ali. Ali Gültiken. İstanbul'un çocuğu. Bin dokuz yüz seksen üçte Beşiktaş altyapısına katıldı, bir yıl sonra A takımdaydı.",
+          "big": "Ali Gültiken: 1983 altyapı, 1984 A takım"
+        },
+        {
+          "say": "Kulübün resmî kayıtlarına göre ligde iki yüz altmış iki maçta doksan bir gol attı. Ali, ceza sahasında doğru yerde olmayı bilen, soğukkanlı bir golcüydü.",
+          "stat": "91 GOL",
+          "big": "262 lig maçında (bjk.com.tr)"
+        },
+        {
+          "say": "Ve Feyyaz. Feyyaz Uçar. Üçlünün en golcüsü. Ceza sahası onun eviydi. Kafa, sağ ayak, sol ayak. Feyyaz için önemli olan tek şey, topun ağlarla buluşmasıydı.",
+          "big": "Feyyaz Uçar: üçlünün en golcüsü"
+        },
+        {
+          "say": "Üç farklı karakter. Biri hız, biri zekâ, biri bitiricilik. Ama asıl sihir, bu üçü aynı sahaya çıktığında başladı.",
+          "big": "Hız · Zekâ · Bitiricilik"
+        }
+      ]
+    },
+    {
+      "title": "İngiliz hoca Gordon Milne",
+      "label": "GORDON MILNE",
+      "scenes": [
+        {
+          "say": "Bu üçlüyü bir takıma dönüştüren isim, İngiliz teknik direktör Gordon Milne'di.",
+          "big": "Gordon Milne"
+        },
+        {
+          "say": "Milne sıradan bir hoca değildi. Futbolculuk yıllarında efsane teknik direktör Bill Shankly'nin Liverpool'unda iki lig şampiyonluğu yaşamış, İngiltere milli takımında on dört kez forma giymişti.",
+          "big": "Liverpool'la 2 lig şampiyonluğu, İngiltere'de 14 maç"
+        },
+        {
+          "say": "Teknik direktörlükte önce Coventry City'yi, ardından Leicester City'yi çalıştırdı. Ve bin dokuz yüz seksen yedide İstanbul'a, Beşiktaş'a geldi.",
+          "big": "Coventry → Leicester → 1987'de Beşiktaş"
+        },
+        {
+          "say": "Milne, Beşiktaş'a disiplin ve düzen getirdi. Ama en önemlisi, bu üç oyuncuya güvendi. Metin kanattan, Ali ve Feyyaz ortadan. Rakip savunmalar hangisini tutacağını şaşırıyordu.",
+          "big": "Disiplin, düzen ve üç oyuncuya güven"
+        },
+        {
+          "say": "Sonuç? Beşiktaş, bin dokuz yüz seksen dokuz doksan, doksan doksan bir ve doksan bir doksan iki sezonlarında, üst üste üç kez şampiyon oldu.",
+          "stat": "3",
+          "big": "üst üste şampiyonluk (1990, 1991, 1992)"
+        }
+      ]
+    },
+    {
+      "title": "15 Ekim 1989: 10-0",
+      "label": "15 EKİM 1989",
+      "scenes": [
+        {
+          "say": "Şimdi gelelim bu üçlünün imzası olan o maça.",
+          "big": "O maç…"
+        },
+        {
+          "say": "On beş Ekim, bin dokuz yüz seksen dokuz. Rakip Adana Demirspor. Maç, Ali Sami Yen Stadı'nda oynanıyor.",
+          "big": "Beşiktaş – Adana Demirspor · Ali Sami Yen Stadı"
+        },
+        {
+          "say": "Daha ikinci dakikada Ali Gültiken ağları sarsıyor. Ardından Feyyaz. Ardından Metin. Goller birbirini kovalıyor.",
+          "big": "2. dakika: Ali Gültiken!"
+        },
+        {
+          "say": "Ve hakem son düdüğü çaldığında, skor tabelası inanılmaz bir sonucu gösteriyor. On, sıfır!",
+          "stat": "10 – 0",
+          "stat_size": 300,
+          "big": "BEŞİKTAŞ – ADANA DEMİRSPOR"
+        },
+        {
+          "say": "Ama asıl inanılmaz olan, bu on golün hepsini aynı üç oyuncunun atmış olması. Ali dört gol, Metin üç gol, Feyyaz üç gol.",
+          "big": "Ali 4 · Metin 3 · Feyyaz 3"
+        },
+        {
+          "say": "Bu skor, aradan geçen onca yıla rağmen, Türkiye liginin en farklı galibiyeti olarak hâlâ yerinde duruyor.",
+          "big": "Lig tarihinin en farklı galibiyeti"
+        }
+      ]
+    },
+    {
+      "title": "Gol kralı Feyyaz",
+      "label": "GOL KRALI",
+      "scenes": [
+        {
+          "say": "Aynı sezon, yani bin dokuz yüz seksen dokuz doksanda, Feyyaz Uçar tam yirmi sekiz gol attı ve ligin gol kralı oldu.",
+          "stat": "28 GOL",
+          "big": "Feyyaz Uçar · 1989-90 gol kralı"
+        },
+        {
+          "say": "Beşiktaş şampiyon, Feyyaz gol kralı, üçlü ise artık bir efsane.",
+          "big": "Şampiyonluk + gol krallığı"
+        }
+      ]
+    },
+    {
+      "title": "Yenilmez sezon 1991-92",
+      "label": "YENİLMEZ SEZON",
+      "scenes": [
+        {
+          "say": "Ama bu hikâyenin zirvesi, bin dokuz yüz doksan bir doksan iki sezonu.",
+          "big": "1991-92"
+        },
+        {
+          "say": "Beşiktaş o sezon otuz maça çıktı. Yirmi üç galibiyet, yedi beraberlik ve sıfır mağlubiyet.",
+          "stat": "23G · 7B · 0M",
+          "stat_size": 170,
+          "big": "30 maç"
+        },
+        {
+          "say": "Evet, yanlış duymadınız. Sıfır. Beşiktaş, Türkiye liginde sezonu yenilgisiz tamamlayan ilk takım oldu.",
+          "big": "Türkiye liginin ilk yenilgisiz şampiyonu"
+        },
+        {
+          "say": "O sezonun en kritik anlarından biri, dokuz Mayıs bin dokuz yüz doksan ikide Galatasaray karşısında yaşandı. Ali Gültiken o derbide çok önemli bir gol attı.",
+          "big": "9 Mayıs 1992 · Galatasaray derbisi · Ali'nin golü"
+        },
+        {
+          "say": "Ne yazık ki aynı dönemde ağır bir sakatlık yaşadı. Ama Beşiktaş taraftarı için o sezon, bu üçlünün ortak eseri olarak hafızalara kazındı.",
+          "big": "Hafızalara kazınan sezon"
+        }
+      ]
+    },
+    {
+      "title": "Milli takımda MAF",
+      "label": "MİLLİ TAKIM",
+      "scenes": [
+        {
+          "say": "Bu üçlünün yıldızı sadece Beşiktaş'ta parlamadı. Milli takım da kapısını çaldı.",
+          "big": "Ay-yıldızlı forma"
+        },
+        {
+          "say": "Metin Tekin, bin dokuz yüz seksen üç ile doksan beş arasında A milli takımda otuz dört maça çıktı.",
+          "stat": "34 MAÇ",
+          "big": "Metin Tekin · A Milli Takım (1983-1995)"
+        },
+        {
+          "say": "Feyyaz Uçar ise bin dokuz yüz seksen yedi ile doksan üç arasında yirmi beş kez milli formayı giydi ve yedi gol attı.",
+          "stat": "25 MAÇ · 7 GOL",
+          "stat_size": 170,
+          "big": "Feyyaz Uçar · A Milli Takım (1987-1993)"
+        }
+      ]
+    },
+    {
+      "title": "Neden bu kadar iyiydiler?",
+      "label": "BENCE…",
+      "scenes": [
+        {
+          "say": "Peki bu üçlüyü bu kadar özel yapan neydi? Bu kısım benim yorumum, siz de katılıp katılmadığınızı yorumlarda yazın.",
+          "big": "Benim yorumum: neden bu kadar iyiydiler?"
+        },
+        {
+          "say": "Birincisi, birbirlerini tamamlıyorlardı. Bir takımda üç golcü olunca genelde birbirlerinin alanına girerler. Ama Metin kanatta hızıyla savunmayı açıyor, Ali araya girip pozisyon buluyor, Feyyaz da ceza sahasında işi bitiriyordu.",
+          "big": "1) Birbirlerini tamamlıyorlardı"
+        },
+        {
+          "say": "İkincisi, uzun yıllar aynı formayı birlikte giydiler. Bugünün futbolunda bir oyuncu iki üç yılda takım değiştiriyor. Onlar ise yıllarca aynı sahada, aynı hocayla oynadılar. Birbirlerini gözü kapalı bulmaları bu yüzden.",
+          "big": "2) Yıllarca aynı formayı birlikte giydiler"
+        },
+        {
+          "say": "Üçüncüsü, arkalarında onlara güvenen bir teknik direktör vardı. Gordon Milne, bu üç ismi her maç sahaya sürdü ve sistemini onların üzerine kurdu.",
+          "big": "3) Onlara güvenen bir hoca: Gordon Milne"
+        },
+        {
+          "say": "Bence bu üç şeyin bir araya gelmesi, Türk futbolunda kolay kolay tekrarlanmayacak bir hikâye yazdı.",
+          "big": "Kolay kolay tekrarlanmayacak bir hikâye"
+        }
+      ]
+    },
+    {
+      "title": "Üçlüden geriye kalan",
+      "label": "SONRASI",
+      "scenes": [
+        {
+          "say": "Peki sonra ne oldu?",
+          "big": "Peki sonra?"
+        },
+        {
+          "say": "Metin Tekin, Beşiktaş'ta on beş yıl geçirdi ve kulübün en sadık isimlerinden biri olarak hatırlandı.",
+          "big": "Metin: 15 yıllık sadakat"
+        },
+        {
+          "say": "Ali Gültiken, futbolu bıraktıktan sonra da Beşiktaş'tan kopmadı. İki bin yedide kulübe futbol şube sorumlusu olarak geri döndü.",
+          "big": "Ali: 2007'de futbol şube sorumlusu"
+        },
+        {
+          "say": "Feyyaz Uçar ise yıllar sonra Beşiktaş'ın yönetiminde ve basın sözcülüğünde görev aldı.",
+          "big": "Feyyaz: yönetim ve basın sözcülüğü"
+        },
+        {
+          "say": "Ama ne yaparlarsa yapsınlar, onlar hep birlikte anıldı. Çünkü Türk futbolunda bazı isimler tek başına değil, üçü bir arada efsanedir.",
+          "big": "Üçü bir arada efsane"
+        }
+      ]
+    },
+    {
+      "title": "Rakamlarla MAF",
+      "label": "RAKAMLARLA",
+      "scenes": [
+        {
+          "say": "Hikâyeyi bir de rakamlarla özetleyelim.",
+          "big": "Rakamlarla Metin-Ali-Feyyaz"
+        },
+        {
+          "say": "Üst üste üç lig şampiyonluğu.",
+          "stat": "3",
+          "big": "üst üste şampiyonluk"
+        },
+        {
+          "say": "Tek maçta on gol, hepsi bu üçlüden.",
+          "stat": "10 – 0",
+          "stat_size": 300,
+          "big": "Adana Demirspor · 15 Ekim 1989"
+        },
+        {
+          "say": "Feyyaz Uçar'dan bir sezonda yirmi sekiz gol ve gol krallığı.",
+          "stat": "28",
+          "big": "gol · 1989-90 gol krallığı"
+        },
+        {
+          "say": "Ali Gültiken'den resmî kayıtlara göre ligde doksan bir gol.",
+          "stat": "91",
+          "big": "lig golü · Ali Gültiken"
+        },
+        {
+          "say": "Metin Tekin'den on beş yıllık Beşiktaş sadakati ve otuz dört milli maç.",
+          "stat": "15 YIL",
+          "big": "Metin Tekin · 34 milli maç"
+        },
+        {
+          "say": "Ve hepsinin üzerinde tek bir rakam. Yenilmez sezonda sıfır mağlubiyet.",
+          "stat": "0",
+          "stat_size": 320,
+          "big": "mağlubiyet · 1991-92"
+        }
+      ]
+    },
+    {
+      "title": "Quiz: 3 soru",
+      "label": "QUIZ",
+      "scenes": [
+        {
+          "say": "Şimdi söz verdiğim gibi, üç soru. Cevabı aklınızda tutun.",
+          "big": "3 soru, cevaplar birazdan!"
+        },
+        {
+          "say": "Birinci soru. On sıfırlık Adana Demirspor maçında dört gol atan oyuncu kimdi?",
+          "big": "1) 10-0'lık maçta 4 gol atan kim?"
+        },
+        {
+          "say": "İkinci soru. Feyyaz Uçar, bin dokuz yüz seksen dokuz doksan sezonunda kaç golle gol kralı oldu?",
+          "big": "2) Feyyaz kaç golle gol kralı oldu?"
+        },
+        {
+          "say": "Üçüncü soru. Yenilmez sezonda Beşiktaş kaç beraberlik aldı?",
+          "big": "3) Yenilmez sezonda kaç beraberlik?"
+        },
+        {
+          "say": "Cevaplar: Ali Gültiken, yirmi sekiz gol ve yedi beraberlik. Kaç tanesini bildiniz? Hemen yorumlara yazın.",
+          "big": "Ali Gültiken · 28 gol · 7 beraberlik"
+        }
+      ]
+    },
+    {
+      "title": "Kapanış",
+      "label": "@mrtyksl",
+      "scenes": [
+        {
+          "say": "İşte Metin, Ali, Feyyaz'ın hikâyesi. Bir maçta on gol, üst üste üç şampiyonluk ve yenilmez bir sezon.",
+          "big": "10 gol · 3 şampiyonluk · 0 mağlubiyet"
+        },
+        {
+          "say": "Sizce Türk futbol tarihinin en iyi hücum üçlüsü hangisi? Metin, Ali, Feyyaz mı, yoksa aklınızda başka bir üçlü mü var? Yorumlarda tartışalım.",
+          "big": "Sence en iyi hücum üçlüsü hangisi?"
+        },
+        {
+          "say": "Videoyu beğendiyseniz abone olmayı ve bildirimleri açmayı unutmayın. Her gün yeni futbol quizleri, her pazartesi yeni bir futbol hikâyesi. Görüşmek üzere!",
+          "big": "Abone ol · Bildirimleri aç"
+        }
+      ]
+    }
+  ]
+}
