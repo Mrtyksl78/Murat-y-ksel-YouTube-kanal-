@@ -105,6 +105,34 @@ def fmt(t):
     return f"{int(t // 60):02d}:{int(t % 60):02d}"
 
 
+def mix(spec, spec_path, work, clock):
+    """Anlatım net ve önde; müzik konuşurken otomatik kısılır (sidechain ducking)."""
+    out = spec_path.parent / spec["output"]
+    mvol = spec.get("music_volume", 0.3)
+    vvol = spec.get("voice_volume", 1.0)
+    echo = spec.get("voice_echo", "aecho=0.9:0.9:35|70:0.12|0.06,")  # out_gain 0.9: ses kısılmasın
+    run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
+         "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
+         "-filter_complex",
+         f"[1:a]highpass=f=90,acompressor=threshold=0.1:ratio=3:attack=10:release=200:makeup=2,{echo}"
+         f"volume={vvol},asplit=2[v][key];"
+         f"[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
+         "[m][key]sidechaincompress=threshold=0.03:ratio=10:attack=20:release=400[md];"
+         "[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+         "-t", f"{clock:.2f}", str(out)])
+
+
+def mix_only(spec_path):
+    spec_path = Path(spec_path)
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    work = spec_path.parent / "build"
+    clock = float(subprocess.check_output(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(work / "voice.wav")]))
+    mix(spec, spec_path, work, clock)
+    print("OK mix", spec["output"])
+
+
 def main(spec_path):
     spec_path = Path(spec_path)
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
@@ -154,20 +182,14 @@ def main(spec_path):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "v.txt"), "-c", "copy", str(work / "video.mp4")])
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "a.txt"), "-c", "pcm_s16le", str(work / "voice.wav")])
     out = spec_path.parent / spec["output"]
-    mvol = spec.get("music_volume", 0.22)
-    vvol = spec.get("voice_volume", 0.85)
-    run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
-         "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
-         "-filter_complex",
-         f"[1:a]highpass=f=90,acompressor=threshold=0.1:ratio=3:attack=10:release=200,"
-         f"aecho=0.8:0.55:45|95:0.22|0.12,volume={vvol}[v];[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
-         "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-         "-t", f"{clock:.2f}", str(out)])
+    mix(spec, spec_path, work, clock)
     chap = "\n".join(f"{t} {title}" for t, title in chapters_out)
     (spec_path.parent / "bolumler.txt").write_text(chap + "\n", encoding="utf-8")
     print(f"OK {out} süre={fmt(clock)}\n{chap}")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if "--mix-only" in sys.argv:
+        mix_only(sys.argv[1])
+    else:
+        main(sys.argv[1])
