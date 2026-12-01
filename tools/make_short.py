@@ -20,6 +20,7 @@ W, H, FPS = 1080, 1920, 30
 FONT_BLACK = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 EL_URL = "https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps"
+SETTINGS = json.loads((Path(__file__).parent / "ayarlar.json").read_text(encoding="utf-8"))
 
 
 DEFAULT_VOICE = {"stability": 0.28, "similarity_boost": 0.9, "style": 0.65,
@@ -152,7 +153,7 @@ def main(spec_path):
     if mp3.exists() and cache.exists() and json.loads(cache.read_text())["text"] == text:
         align = json.loads(cache.read_text())["alignment"]  # metin değişmediyse tekrar ödeme yok
     else:
-        align = tts(text, spec["voice_id"], mp3, spec.get("voice_settings"), model)
+        align = tts(text, spec.get("voice_id", SETTINGS["voice_id"]), mp3, spec.get("voice_settings"), model)
         if len(align["characters"]) != len(text):
             print(f"UYARI: zamanlama {len(align['characters'])} karakter, metin {len(text)}")
         cache.write_text(json.dumps({"text": text, "alignment": align}))
@@ -187,14 +188,14 @@ def main(spec_path):
         run(["ffmpeg", "-y", "-i", str(silent), "-i", str(mp3),
              "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
              "-filter_complex",
-             f"[1:a]apad,volume=1.0[v];[2:a]volume={mvol},"
+             f"[1:a]{spec.get('voice_fx', SETTINGS['voice_fx'])},apad,volume=1.0[v];[2:a]volume={mvol},"
              f"afade=t=out:st={total - 1.2:.2f}:d=1.2[m];"
              "[v][m]amix=inputs=2:duration=first:normalize=0[a]",
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
              "-t", f"{total:.2f}", str(out)])
     else:
         run(["ffmpeg", "-y", "-i", str(silent), "-i", str(mp3), "-c:v", "copy", "-c:a", "aac",
-             "-b:a", "192k", "-af", "apad", "-shortest", str(out)])
+             "-b:a", "192k", "-af", spec.get("voice_fx", SETTINGS["voice_fx"]) + ",apad", "-shortest", str(out)])
     print(f"OK {out}  süre={dur + 0.8:.1f} sn  karakter={len(text)}")
 
 

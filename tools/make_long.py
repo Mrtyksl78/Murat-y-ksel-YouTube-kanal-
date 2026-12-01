@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).parent))
-from make_short import FONT_BLACK, FONT_BOLD, font, run, tts  # noqa: E402
+from make_short import FONT_BLACK, FONT_BOLD, SETTINGS, font, run, tts  # noqa: E402
 
 W, H, FPS = 1920, 1080, 30
 YELLOW, GREEN1, GREEN2 = (255, 204, 0), (22, 92, 48), (27, 104, 55)
@@ -145,11 +145,12 @@ def mix(spec, spec_path, work, clock):
     out = spec_path.parent / spec["output"]
     mvol = spec.get("music_volume", 0.3)
     vvol = spec.get("voice_volume", 1.0)
-    echo = spec.get("voice_echo", "aecho=0.9:0.9:35|70:0.12|0.06,")  # out_gain 0.9: ses kısılmasın
+    echo = spec.get("voice_echo", "")  # örn. "aecho=0.9:0.9:35|70:0.12|0.06," (out_gain 0.9: ses kısılmasın)
+    fx = spec.get("voice_fx", SETTINGS["voice_fx"])
     run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
          "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
          "-filter_complex",
-         f"[1:a]highpass=f=90,acompressor=threshold=0.1:ratio=3:attack=10:release=200:makeup=2,{echo}"
+         f"[1:a]{fx},acompressor=threshold=0.1:ratio=3:attack=10:release=200:makeup=2,{echo}"
          f"volume={vvol},asplit=2[v][key];"
          f"[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
          "[m][key]sidechaincompress=threshold=0.03:ratio=10:attack=20:release=400[md];"
@@ -188,7 +189,7 @@ def main(spec_path):
         if mp3.exists() and cache.exists() and json.loads(cache.read_text())["text"] == text:
             align = json.loads(cache.read_text())["alignment"]
         else:
-            align = tts(text, spec["voice_id"], mp3, None, spec.get("model_id", "eleven_v3"))
+            align = tts(text, spec.get("voice_id", SETTINGS["voice_id"]), mp3, None, spec.get("model_id", "eleven_v3"))
             cache.write_text(json.dumps({"text": text, "alignment": align}))
         starts = align["character_start_times_seconds"]
         dur = float(subprocess.check_output(
