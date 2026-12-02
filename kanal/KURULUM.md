@@ -35,6 +35,7 @@
 | 6 Aralık | Zoran Simović | Yüklendi | https://www.youtube.com/watch?v=nVsJaP3Mw-s |
 | 7 Aralık | Hakkı Yeten | Yüklendi | https://www.youtube.com/watch?v=lRB5DCgF6rE |
 | 8 Aralık | Süleyman Seba | Yüklendi | https://www.youtube.com/watch?v=EJHPXPpQBhM |
+| 7 Aralık | **Uzun video: Metin-Ali-Feyyaz** | Yüklendi | https://www.youtube.com/watch?v=Qmxd367KRyM |
 | 9 Aralık | Cevad Prekazi | 2 Aralık 11:10'da yüklenecek | – |
 
 Videolar yayın saatine kadar **gizli** durur, saat gelince YouTube otomatik açar.
