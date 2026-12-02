@@ -1,0 +1,233 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .kr { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .kr-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .kr-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; }
+  .kr-lead { font-size: var(--cds-font-size-heading); margin: var(--cds-gap-md) 0 0; max-width: 62ch; line-height: 1.45; }
+  .kr-lead b { font-variant-numeric: tabular-nums; }
+  .kr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+  .kr-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .kr-card h3 { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); letter-spacing: .02em; }
+  .kr-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
+  .kr-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+  .kr-good { color: var(--color-ok); } .kr-warn { color: var(--color-warn); }
+  .kr-sec h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); text-wrap: balance; }
+  .kr-sec > p { margin: 0 0 var(--cds-gap-md); color: var(--color-fg-muted); max-width: 70ch; }
+  .kr-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); }
+  .kr-chart { position: relative; min-height: 220px; }
+  .kr-chart svg { display: block; width: 100%; height: auto; }
+  .kr-chart text { fill: var(--cds-text-secondary); font-size: 12px; }
+  .kr-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); white-space: nowrap; }
+  .kr-prog { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .kr-prow { display: grid; gap: 6px; }
+  .kr-prow-top { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-body); flex-wrap: wrap; }
+  .kr-prow-top span:last-child { font-variant-numeric: tabular-nums; color: var(--color-fg-muted); }
+  .kr-bar { height: 10px; border-radius: 99px; background: var(--color-border-line); overflow: hidden; }
+  .kr-bar > i { display: block; height: 100%; min-width: 3px; border-radius: 99px; }
+  .kr-tblwrap { overflow-x: auto; }
+  .kr-tbl { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .kr-tbl th { text-align: left; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); }
+  .kr-tbl td { padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); }
+  .kr-pill { display: inline-block; padding: 2px 10px; border-radius: 99px; font-size: var(--cds-font-size-caption); border: 1px solid currentColor; }
+  .kr-recs { margin: 0; padding-left: 1.2em; display: grid; gap: var(--cds-gap-sm); max-width: 70ch; }
+  .kr-recs li { line-height: 1.5; }
+</style>
+
+<div class="kr" data-read lang="tr">
+  <header class="kr-head" id="baslik">
+    <h1>Murat Yüksel | Futbol — Kanal Raporu</h1>
+    <p class="kr-sub">@mrtyksl · Rapor tarihi: 2 Aralık 2026 · Futbol formatına geçiş: 30 Kasım 2026</p>
+    <p class="kr-lead">Toplam izlenme 17 Kasım'dan bu yana <b data-draw="artis" data-source="izlenme_artisi" class="dash-skeleton">—</b> arttı; ilk iki futbol Shorts'u yayına girdi. Abone sayısı <b data-draw="abone_cumle" data-source="olcum" data-field="abone" data-row="1" class="dash-skeleton">—</b> ile henüz yerinde sayıyor, yani izlenmeler aboneye dönüşmüyor.</p>
+  </header>
+
+  <section class="kr-tiles" id="ozet">
+    <div class="kr-card" id="kart-abone">
+      <h3>Abone</h3>
+      <div class="kr-big" data-draw="abone" data-source="olcum" data-field="abone" data-row="1">—</div>
+      <p class="kr-note">17 Kasım'dan beri değişmedi</p>
+    </div>
+    <div class="kr-card" id="kart-izlenme">
+      <h3>Toplam izlenme (tüm zamanlar)</h3>
+      <div class="kr-big" data-draw="izlenme" data-source="olcum" data-field="toplam_izlenme" data-row="1">—</div>
+      <p class="kr-note kr-good">17 Kasım: <span data-draw="izlenme_once" data-source="olcum" data-field="toplam_izlenme" data-row="0">—</span></p>
+    </div>
+    <div class="kr-card" id="kart-yayinda">
+      <h3>Yayındaki futbol videosu</h3>
+      <div class="kr-big" data-draw="yayinda" data-source="takvim_ozet" data-field="adet" data-where="durum=Yayında">—</div>
+      <p class="kr-note">Her gün 19:00'da yeni video</p>
+    </div>
+    <div class="kr-card" id="kart-programli">
+      <h3>Programlanmış video</h3>
+      <div class="kr-big" data-draw="programli" data-source="takvim_ozet" data-field="adet" data-where="durum=Programlandı">—</div>
+      <p class="kr-note">9 Aralık'a kadar takvim dolu</p>
+    </div>
+  </section>
+
+  <div class="kr-grid2">
+    <section class="kr-sec kr-card" id="izlenme-grafik">
+      <h2>Toplam izlenme: 17 Kasım → 2 Aralık</h2>
+      <p>İlk iki futbol Shorts'u (Hagi ve Sergen Yalçın) yayına girdikten sonra kanalın toplam izlenmesi dört katından fazla arttı.</p>
+      <div class="kr-chart" data-draw="izlenme_bar" data-source="olcum"></div>
+    </section>
+    <section class="kr-sec kr-card" id="takvim-grafik">
+      <h2>Video durumu</h2>
+      <p>12 videonun durumu: yayında, YouTube'a yüklenip programlanmış ya da taslakta bekliyor.</p>
+      <div class="kr-chart" data-draw="durum_bar" data-source="takvim_ozet"></div>
+    </section>
+  </div>
+
+  <section class="kr-sec kr-card" id="para-kazanma">
+    <h2>Para kazanma (YouTube İş Ortağı Programı) yolunda</h2>
+    <p>Reklam geliri için 1.000 abone ve ya 4.000 saat uzun video izlenmesi ya da 90 günde 10 milyon Shorts izlenmesi gerekiyor. Shorts izlenmesi, 17 Kasım'dan bu yana artan toplam izlenmeden tahmin edildi.</p>
+    <div class="kr-prog" data-draw="ypp" data-source="ypp_yuzde"></div>
+  </section>
+
+  <section class="kr-sec kr-card" id="takvim">
+    <h2>Yayın takvimi</h2>
+    <p>Her video Türkiye saatiyle 19:00'da herkese açılıyor.</p>
+    <div class="kr-tblwrap">
+      <table class="kr-tbl" data-source="takvim" data-row-key="tarih,video">
+        <thead><tr><th data-field="tarih">Tarih</th><th data-field="video">Video</th><th data-field="tur">Tür</th><th data-field="durum">Durum</th><th data-field="ses">Ses</th></tr></thead>
+        <tbody data-draw="takvim_tablo"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="kr-sec kr-card" id="uretim">
+    <h2>Üretim ve kaynaklar</h2>
+    <div class="kr-tblwrap">
+      <table class="kr-tbl" data-source="uretim" data-row-key="kalem">
+        <thead><tr><th data-field="kalem">Kalem</th><th data-field="deger">Değer</th><th data-field="birim">Birim</th></tr></thead>
+        <tbody data-draw="uretim_tablo"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="kr-sec" id="oneriler">
+    <h2>Gidişat ve öneriler</h2>
+    <ol class="kr-recs">
+      <li><b>İzlenme var, abone yok.</b> İzleyiciyi aboneye çevirmek için Shorts'ların sonuna "Bir sonraki efsane yarın 19:00'da, abone ol" çağrısı ekleyelim; yeni videolarda bunu yapacağım.</li>
+      <li><b>Cevapları sabitleyin.</b> Videolar "cevap sabitlenmiş yorumda" diyor. Her video açıldığında cevap yorumunu yazıp sabitlemek yorum ve etkileşimi artırır.</li>
+      <li><b>Uzun video şart.</b> Shorts izlenme saati üretmiyor. 7 Aralık'taki Metin-Ali-Feyyaz videosundan sonra her pazartesi bir uzun video hedefleyelim.</li>
+      <li><b>Telefon doğrulaması ve küçük resim.</b> Uzun videonun küçük resmi için doğrulama bekleniyor.</li>
+      <li><b>vidIQ kredisi bitti.</b> Video başına istatistikleri 29 Aralık'taki kredi yenilemesine kadar ölçemiyorum; o tarihte ayrıntılı rapor hazırlarım.</li>
+    </ol>
+  </section>
+</div>
+
+<script>
+  const tr = new Intl.NumberFormat('tr-TR');
+  const num = (v) => +String(v).replace(',', '.');
+  const fmtDate = d3.utcFormat('%d.%m.%Y');
+
+  dash.calc('izlenme_artisi', {
+    inputs: ['olcum'],
+    title: 'İzlenme artışı',
+    description: 'Son ölçümdeki toplam izlenme eksi ilk ölçümdeki toplam izlenme.',
+    fn: (olcum) => olcum.length < 2 ? null : num(olcum[olcum.length - 1].toplam_izlenme) - num(olcum[0].toplam_izlenme),
+  });
+
+  dash.calc('takvim_ozet', {
+    inputs: ['takvim'],
+    title: 'Durumlara göre video sayısı',
+    description: 'Yayın takvimindeki videoların durumlarına göre sayısı.',
+    fn: (takvim) => ['Yayında', 'Programlandı', 'Taslak'].map((durum) => ({ durum, adet: takvim.filter((r) => r.durum === durum).length })),
+  });
+
+  dash.calc('ypp_yuzde', {
+    inputs: ['ypp'],
+    title: 'Para kazanma şartlarında ilerleme',
+    description: 'Her şart için mevcut değerin gereken değere oranı (yüzde).',
+    fn: (ypp) => ypp.map((r) => ({ sart: r.sart, mevcut: num(r.mevcut), gereken: num(r.gereken), yuzde: num(r.gereken) ? (100 * num(r.mevcut)) / num(r.gereken) : 0 })),
+  });
+
+  function setText(el, src, get) {
+    const d = dash.data(src);
+    if (d.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    el.textContent = d.status === 'ok' && d.data != null ? get(d.data) : '—';
+  }
+
+  dash.draw('artis', (el) => setText(el, 'izlenme_artisi', (v) => '+' + tr.format(v)));
+  dash.draw('abone_cumle', (el) => setText(el, 'olcum', (rows) => rows[1] ? tr.format(num(rows[1].abone)) : '—'));
+  dash.draw('abone', (el) => setText(el, 'olcum', (rows) => rows[1] ? tr.format(num(rows[1].abone)) : '—'));
+  dash.draw('izlenme', (el) => setText(el, 'olcum', (rows) => rows[1] ? tr.format(num(rows[1].toplam_izlenme)) : '—'));
+  dash.draw('izlenme_once', (el) => setText(el, 'olcum', (rows) => rows[0] ? tr.format(num(rows[0].toplam_izlenme)) : '—'));
+  const durumAdet = (durum) => (rows) => { const r = rows.find((x) => x.durum === durum); return r ? tr.format(r.adet) : '—'; };
+  dash.draw('yayinda', (el) => setText(el, 'takvim_ozet', durumAdet('Yayında')));
+  dash.draw('programli', (el) => setText(el, 'takvim_ozet', durumAdet('Programlandı')));
+
+  function barChart(el, rows, labelOf, valueOf, colorOf, ariaLabel) {
+    el.replaceChildren();
+    const w = Math.max(260, el.clientWidth || 300), h = 220, m = { t: 28, r: 12, b: 34, l: 12 };
+    const x = d3.scaleBand().domain(rows.map(labelOf)).range([m.l, w - m.r]).padding(0.35);
+    const y = d3.scaleLinear().domain([0, d3.max(rows, valueOf) || 1]).nice().range([h - m.b, m.t]);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img').attr('aria-label', ariaLabel);
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', h - m.b).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-axis)');
+    const tip = d3.select(el).append('div').attr('class', 'kr-tip').style('display', 'none');
+    const g = svg.selectAll('g.b').data(rows).join('g').attr('class', 'b');
+    g.append('rect').attr('x', (d) => x(labelOf(d))).attr('width', x.bandwidth()).attr('y', (d) => y(valueOf(d))).attr('height', (d) => y(0) - y(valueOf(d))).attr('rx', 4).style('fill', colorOf)
+      .on('pointerenter pointermove', (ev, d) => { const [px, py] = d3.pointer(ev, el); tip.style('display', null).style('left', Math.min(px + 10, el.clientWidth - 140) + 'px').style('top', py - 30 + 'px').text(labelOf(d) + ': ' + tr.format(valueOf(d))); })
+      .on('pointerleave', () => tip.style('display', 'none'));
+    g.append('text').attr('x', (d) => x(labelOf(d)) + x.bandwidth() / 2).attr('y', (d) => y(valueOf(d)) - 8).attr('text-anchor', 'middle').style('fill', 'var(--color-fg)').style('font-weight', 600).text((d) => tr.format(valueOf(d)));
+    g.append('text').attr('x', (d) => x(labelOf(d)) + x.bandwidth() / 2).attr('y', h - m.b + 20).attr('text-anchor', 'middle').text(labelOf);
+  }
+
+  dash.draw('izlenme_bar', (el) => {
+    const d = dash.data('olcum');
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Veri yüklenemedi.' : '—'; return; }
+    barChart(el, d.data, (r) => fmtDate(new Date(r.tarih)), (r) => num(r.toplam_izlenme), (r, i) => i === 0 ? 'var(--cds-chart-muted)' : dash.colors[0], 'Toplam izlenme: 17 Kasım ve 2 Aralık 2026 karşılaştırması');
+  });
+
+  dash.draw('durum_bar', (el) => {
+    const d = dash.data('takvim_ozet');
+    if (d.status !== 'ok' || !d.data) { el.textContent = d.status === 'error' ? 'Veri yüklenemedi.' : '—'; return; }
+    const col = { 'Yayında': 'var(--color-ok)', 'Programlandı': dash.colors[0], 'Taslak': 'var(--cds-chart-muted)' };
+    barChart(el, d.data, (r) => r.durum, (r) => r.adet, (r) => col[r.durum], 'Videoların durumlarına göre sayısı');
+  });
+
+  dash.draw('ypp', (el) => {
+    const d = dash.data('ypp_yuzde');
+    if (d.status !== 'ok' || !d.data) { el.textContent = d.status === 'error' ? 'Veri yüklenemedi.' : '—'; return; }
+    el.replaceChildren();
+    for (const r of d.data) {
+      const row = document.createElement('div'); row.className = 'kr-prow';
+      row.setAttribute('data-source', 'ypp_yuzde'); row.setAttribute('data-field', 'yuzde'); row.setAttribute('data-where', 'sart=' + encodeURIComponent(r.sart));
+      const top = document.createElement('div'); top.className = 'kr-prow-top';
+      const a = document.createElement('span'); a.textContent = r.sart;
+      const b = document.createElement('span'); b.textContent = tr.format(r.mevcut) + ' / ' + tr.format(r.gereken) + ' · %' + (r.yuzde < 1 ? r.yuzde.toLocaleString('tr-TR', { maximumFractionDigits: 3 }) : r.yuzde.toLocaleString('tr-TR', { maximumFractionDigits: 1 }));
+      top.append(a, b);
+      const bar = document.createElement('div'); bar.className = 'kr-bar';
+      const fill = document.createElement('i'); fill.style.width = Math.min(100, r.yuzde) + '%'; fill.style.background = r.yuzde >= 100 ? 'var(--color-ok)' : 'var(--color-warn)';
+      bar.append(fill); row.append(top, bar); el.append(row);
+    }
+  });
+
+  dash.draw('takvim_tablo', (tb) => {
+    const d = dash.data('takvim');
+    tb.replaceChildren();
+    if (d.status !== 'ok') { const tr0 = tb.insertRow(); const c = tr0.insertCell(); c.colSpan = 5; c.textContent = d.status === 'error' ? 'Takvim yüklenemedi.' : '—'; return; }
+    const col = { 'Yayında': 'var(--color-ok)', 'Programlandı': 'var(--color-fg)', 'Taslak': 'var(--color-fg-muted)' };
+    for (const r of d.data) {
+      const row = tb.insertRow(); row.setAttribute('data-key', encodeURIComponent(r.tarih) + ',' + encodeURIComponent(r.video));
+      row.insertCell().textContent = fmtDate(new Date(r.tarih));
+      row.insertCell().textContent = r.video;
+      row.insertCell().textContent = r.tur;
+      const c = row.insertCell(); const p = document.createElement('span'); p.className = 'kr-pill'; p.style.color = col[r.durum] || 'var(--color-fg)'; p.textContent = r.durum; c.append(p);
+      row.insertCell().textContent = r.ses;
+    }
+  });
+
+  dash.draw('uretim_tablo', (tb) => {
+    const d = dash.data('uretim');
+    tb.replaceChildren();
+    if (d.status !== 'ok') { const r0 = tb.insertRow(); const c = r0.insertCell(); c.colSpan = 3; c.textContent = d.status === 'error' ? 'Veri yüklenemedi.' : '—'; return; }
+    for (const r of d.data) {
+      const row = tb.insertRow();
+      row.insertCell().textContent = r.kalem;
+      row.insertCell().textContent = tr.format(num(r.deger));
+      row.insertCell().textContent = r.birim;
+    }
+  });
+</script>
