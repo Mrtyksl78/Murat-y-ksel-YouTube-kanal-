@@ -37,7 +37,9 @@
 | 8 Aralık | Süleyman Seba | Yüklendi | https://www.youtube.com/watch?v=EJHPXPpQBhM |
 | 7 Aralık | **Uzun video: Metin-Ali-Feyyaz** | Yüklendi | https://www.youtube.com/watch?v=Qmxd367KRyM |
 | 3 Aralık 12:50 | **Uzun video 2: Rekor Adamları Bölüm 1 (GS-BJK)** | Yayında | https://www.youtube.com/watch?v=huquGQmDd7g |
-| 9 Aralık | Cevad Prekazi | 2 Aralık 11:10'da yüklenecek | – |
+| 3 Aralık 13:55 | Tanıtım Short'u: GS mi BJK mi? | Yayında | https://www.youtube.com/watch?v=Fes3O-7sS2Y |
+| 9 Aralık | Cevad Prekazi | Yüklendi (9 Aralık 19:00'a programlı) | https://www.youtube.com/watch?v=UpI4uwoKRIU |
+| 10 Aralık | Pascal Nouma | 4 Aralık'ta yüklenecek | – |
 
 Videolar yayın saatine kadar **gizli** durur, saat gelince YouTube otomatik açar.
 
