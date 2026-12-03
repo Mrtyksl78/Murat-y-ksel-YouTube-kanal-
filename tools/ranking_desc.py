@@ -12,7 +12,7 @@ lines += ["", "1 numarayı bildin mi? Yoruma yaz! 🔔 Abone ol, diğer kulüple
 for it in items:
     p = it.get("photo")
     c = credits.get(it["name"])
-    if p and c and (spec_path.parent / p).exists():
+    if p and c and p == f"foto/{it['name']}.jpg" and (spec_path.parent / p).exists():
         raw = c.get("artist") or ""
         user = re.search(r"User:([^&\"/]+)", raw)
         artist = html.unescape(re.sub(r"<[^>]*(>|$)", "", raw)).strip(" ,")
