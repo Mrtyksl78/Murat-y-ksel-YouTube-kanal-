@@ -84,10 +84,15 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(txt)
     if scene.get("stat"):
-        ctext(d, 300, scene["stat"], font(FONT_BLACK, scene.get("stat_size", 260)), YELLOW, 8)
+        cx = None if card_x is None else card_x / 2 + 20
+        ssize = scene.get("stat_size", 260)
+        if card_x is not None:  # fotoğraf kartı varsa rakam soldaki alana sığsın
+            while d.textlength(scene["stat"], font=font(FONT_BLACK, ssize)) > card_x - 140 and ssize > 80:
+                ssize -= 6
+        ctext(d, 300 + (260 - ssize) * 0.5, scene["stat"], font(FONT_BLACK, ssize), YELLOW, 8, cx=cx)
         y = 640
-        for ln in textwrap.wrap(scene.get("big", ""), 34):
-            ctext(d, y, ln, font(FONT_BLACK, 64), (255, 255, 255), 5)
+        for ln in textwrap.wrap(scene.get("big", ""), 34 if card_x is None else 26):
+            ctext(d, y, ln, font(FONT_BLACK, 64), (255, 255, 255), 5, cx=cx)
             y += 80
     elif card_x is not None:
         size = min(scene.get("size", 74), 74)

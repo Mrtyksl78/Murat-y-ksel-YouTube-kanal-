@@ -1,0 +1,163 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "",
+ "handle": "@mrtyksl",
+ "music": "../../shorts/_assets/music.mp3",
+ "music_volume": 0.22,
+ "output": "rekor-adamlari.mp4",
+ "voice_volume": 1.0,
+ "chapters": [
+  {
+   "title": "Giriş",
+   "label": "REKORLARIN ADAMLARI",
+   "scenes": [
+    {
+     "say": "Galatasaray ve Beşiktaş. Yüz yılı aşan tarih, binlerce maç, yüzlerce futbolcu. Ama bazı isimler var ki, rakamlarla bile ölümsüzleşti.",
+     "big": "Galatasaray & Beşiktaş: Rekorların Adamları"
+    },
+    {
+     "say": "Bu videoda iki kulübün en çok forma giyen ve en çok gol atan efsanelerini rakamlarla karşılaştırıyoruz. Videonun sonunda sana bir soru soracağım, sakın kaçırma.",
+     "big": "En çok forma · En çok gol"
+    }
+   ]
+  },
+  {
+   "title": "Beşiktaş'ın en sadık isimleri",
+   "label": "BEŞİKTAŞ • FORMA",
+   "scenes": [
+    {
+     "say": "Beşiktaş ile başlayalım. Resmî maçlarda en çok forma giyen isim, tartışmasız Rıza Çalımbay. Bin dokuz yüz seksenden doksan altıya kadar, tam altı yüz beş maç.",
+     "big": "Rıza Çalımbay: 1980-1996",
+     "image": "../../shorts/_assets/foto/Rıza Çalımbay.jpg",
+     "stat": "605 MAÇ"
+    },
+    {
+     "say": "Listede altı yüzü geçen tek Beşiktaşlı o. Ondan sonra gelen Mehmet Özdilek dört yüz doksan beş maçta kaldı. Arada yüzden fazla maç fark var.",
+     "big": "Mehmet Özdilek: 495 maç",
+     "image": "../../shorts/_assets/foto/Mehmet Özdilek.jpg"
+    },
+    {
+     "say": "Üçüncü sırada dört yüz doksan dört maçla Ulvi Güveneroğlu var. Dördüncü sırada ise yakın tarihin ismi: Necip Uysal, dört yüz altmış yedi maç.",
+     "big": "Necip Uysal: 467 maç",
+     "image": "../../shorts/_assets/foto/Necip Uysal.jpg"
+    },
+    {
+     "say": "Beşinci sırada dört yüz elli bir maçla Metin Tekin. Yani seksenlerin ve doksanların Beşiktaşı, bu listenin neredeyse tamamını oluşturuyor.",
+     "big": "Metin Tekin: 451 maç",
+     "image": "../../shorts/_assets/foto/Metin Tekin.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Galatasaray'ın en sadık isimleri",
+   "label": "GALATASARAY • FORMA",
+   "scenes": [
+    {
+     "say": "Galatasaray'da zirve Bülent Korkmaz'ın. Bin dokuz yüz seksen yediden iki bin beşe kadar, resmî maçlarda beş yüz doksan üç maç.",
+     "big": "Bülent Korkmaz: 1987-2005",
+     "image": "../../shorts/_assets/foto/Bülent Korkmaz.jpg",
+     "stat": "593 MAÇ"
+    },
+    {
+     "say": "İkinci sırada bir yabancı var: Fernando Muslera. Beş yüz elli bir maçla, Galatasaray tarihinde en çok forma giyen yabancı oyuncu.",
+     "big": "Muslera: en çok oynayan yabancı",
+     "image": "../../shorts/_assets/foto/Fernando Muslera.jpg",
+     "stat": "551 MAÇ"
+    },
+    {
+     "say": "Üçüncü sırada beş yüz otuz altı maçla Hakan Şükür. Onu birazdan gol listesinde tekrar göreceğiz.",
+     "big": "Hakan Şükür: 536 maç",
+     "image": "../../shorts/_assets/foto/Hakan Şükür.jpg"
+    },
+    {
+     "say": "Ve ilk ona girenler arasında Fatih Terim de var. Dört yüz iki maç. Yani sadece teknik direktör olarak değil, futbolcu olarak da tam bir Galatasaray efsanesi.",
+     "big": "Fatih Terim: 402 maç (futbolcu olarak)"
+    }
+   ]
+  },
+  {
+   "title": "Beşiktaş'ın golcüleri",
+   "label": "BEŞİKTAŞ • GOL",
+   "scenes": [
+    {
+     "say": "Gelelim gollere. Beşiktaş'ın en golcüsü, bugün bile ulaşılması zor bir rakama sahip: Hakkı Yeten. Baba Hakkı. Resmî maçlarda üç yüz seksen iki gol.",
+     "big": "Hakkı Yeten: 1931-1948",
+     "image": "../../shorts/_assets/foto/Hakkı Yeten.jpg",
+     "stat": "382 GOL"
+    },
+    {
+     "say": "Hakkı Yeten bu golleri Süper Lig öncesi dönemde attı. İkinci sıradaki Şeref Görkey de aynı dönemin yıldızı: iki yüz kırk iki gol.",
+     "big": "Şeref Görkey: 242 gol"
+    },
+    {
+     "say": "Üçüncü sırada Feyyaz Uçar var. Resmî maçlarda yüz doksan altı gol. Üstelik Süper Lig'de Beşiktaş formasıyla en çok gol atan isim de o: yüz yetmiş gol.",
+     "big": "Feyyaz Uçar: Süper Lig'de 170 gol"
+    },
+    {
+     "say": "Dördüncü sırada yüz elli altı golle Mehmet Özdilek. Hem forma listesinde hem gol listesinde ilk beşte olan nadir isimlerden.",
+     "big": "Mehmet Özdilek: 156 gol",
+     "image": "../../shorts/_assets/foto/Mehmet Özdilek.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Galatasaray'ın golcüleri",
+   "label": "GALATASARAY • GOL",
+   "scenes": [
+    {
+     "say": "Galatasaray'da Süper Lig'in gol kralı Hakan Şükür. İki yüz yirmi sekiz lig golüyle zirvede.",
+     "big": "Hakan Şükür: Süper Lig'de 228 gol",
+     "image": "../../shorts/_assets/foto/Hakan Şükür.jpg",
+     "stat": "228 GOL"
+    },
+    {
+     "say": "Hemen arkasında Taçsız Kral: Metin Oktay. Süper Lig'de iki yüz gol. Bin dokuz yüz altmış iki altmış üç sezonunda resmî maçlarda kırk yedi gol attı. Bu, kulübün tek sezon rekoru.",
+     "big": "Metin Oktay: bir sezonda 47 gol",
+     "image": "../../shorts/_assets/foto/Metin Oktay.jpg"
+    },
+    {
+     "say": "Üçüncü sırada Tanju Çolak. Sadece dört sezonda yüz on altı lig golü. Bin dokuz yüz seksen yedi seksen sekiz sezonunda attığı otuz dokuz golle Süper Lig rekorunu kırdı ve Avrupa Altın Ayakkabı'yı kazandı.",
+     "big": "Tanju Çolak: 39 gol, Altın Ayakkabı",
+     "stat": "39 GOL"
+    },
+    {
+     "say": "Yakın tarihte ise Mauro Icardi var. Altmış beş lig golü ve iki bin yirmi üç yirmi dört sezonunda üst üste on üç maçta gol atarak Süper Lig rekoru kırdı.",
+     "big": "Icardi: 13 maç üst üste gol",
+     "image": "../../shorts/_assets/foto/Mauro Icardi.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Karşılaştırma",
+   "label": "KİM DAHA BÜYÜK?",
+   "scenes": [
+    {
+     "say": "Peki karşılaştıralım. Forma rekorunda Beşiktaş'tan Rıza Çalımbay altı yüz beş maçla, Galatasaray'dan Bülent Korkmaz'ı on iki maç geçiyor.",
+     "big": "Rıza 605 · Bülent 593"
+    },
+    {
+     "say": "Bir not düşelim: iki kulübün listeleri farklı kaynaklardan geliyor ve maç sayma yöntemleri birebir aynı olmayabilir. Yani bu fark, kesin bir hüküm değil.",
+     "big": "Not: kaynaklar ve sayım yöntemleri farklı"
+    },
+    {
+     "say": "Golde ise iki farklı dönem var. Hakkı Yeten'in üç yüz seksen iki golü Süper Lig öncesine ait. Süper Lig döneminde ise Hakan Şükür'ün iki yüz yirmi sekiz golü, Feyyaz Uçar'ın yüz yetmiş golünün açık ara önünde.",
+     "big": "Süper Lig: Hakan 228 · Feyyaz 170"
+    }
+   ]
+  },
+  {
+   "title": "Sıra sende",
+   "label": "SIRA SENDE",
+   "scenes": [
+    {
+     "say": "İşte sorum: Sence bu isimlerin arasında en büyük efsane kim? Rıza mı, Bülent mi, Hakkı Yeten mi, Metin Oktay mı, Hakan Şükür mü? Cevabını yoruma yaz.",
+     "big": "Sence en büyük efsane kim? Yoruma yaz!"
+    },
+    {
+     "say": "Video hoşuna gittiyse beğenmeyi ve abone olmayı unutma. Başka hangi kulübün rekor adamlarını görmek istersin? Onu da yoruma yaz. Görüşmek üzere!",
+     "big": "Abone ol • Hangi kulüp gelsin? Yoruma yaz"
+    }
+   ]
+  }
+ ]
+}
