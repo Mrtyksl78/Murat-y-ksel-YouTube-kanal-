@@ -1,0 +1,74 @@
+{
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.12,
+ "tone_tag": "[excited]",
+ "club": "tr",
+ "title1": "GALATASARAY vs BEŞİKTAŞ",
+ "title2": "REKORLARIN ADAMLARI",
+ "subtitle": "Resmî maçlar • Veri: Wikipedia",
+ "unit": "MAÇ",
+ "unit_word": "maç",
+ "intro_big": [
+  "GS vs BJK",
+  "KİM DAHA",
+  "BÜYÜK?"
+ ],
+ "intro_question": "Tahminini yoruma yaz!",
+ "intro_say": "Galatasaray mı, Beşiktaş mı? İki kulübün rekor adamlarını karşı karşıya getirdik!",
+ "outro_say": "Sence en büyük efsane kim? Tamamı kanalımızdaki uzun videoda. Hemen izle, yorumunu yaz!",
+ "outro_question": "Tamamı kanaldaki uzun videoda!",
+ "source_note": "Veri: Wikipedia • Tamamı kanalda",
+ "output": "rekor-adamlari-tanitim.mp4",
+ "items": [
+  {
+   "rank": 4,
+   "label": "GS",
+   "club": "gs",
+   "name": "Bülent Korkmaz",
+   "years": "1987-2005",
+   "stat": 593,
+   "unit": "MAÇ",
+   "photo": "foto/Bülent Korkmaz (gönderilen).jpg",
+   "caption": "Galatasaray'da en çok forma giyen",
+   "say": "Galatasaray'da en çok forma giyen isim: Bülent Korkmaz. Beş yüz doksan üç maç!"
+  },
+  {
+   "rank": 3,
+   "label": "BJK",
+   "club": "bjk",
+   "name": "Rıza Çalımbay",
+   "years": "1980-1996",
+   "stat": 605,
+   "unit": "MAÇ",
+   "photo": "foto/Rıza Çalımbay.jpg",
+   "caption": "Beşiktaş'ta en çok forma giyen",
+   "say": "Beşiktaş'ta ise Rıza Çalımbay. Altı yüz beş maç!"
+  },
+  {
+   "rank": 2,
+   "label": "GS",
+   "club": "gs",
+   "name": "Metin Oktay",
+   "years": "1955-1969",
+   "stat": 200,
+   "unit": "GOL",
+   "photo": "foto/Metin Oktay.jpg",
+   "caption": "Süper Lig'de 200 gol",
+   "say": "Gollerde Taçsız Kral Metin Oktay. Süper Lig'de iki yüz gol!"
+  },
+  {
+   "rank": 1,
+   "label": "BJK",
+   "club": "bjk",
+   "name": "Hakkı Yeten",
+   "years": "1931-1948",
+   "stat": 382,
+   "unit": "GOL",
+   "photo": "foto/Hakkı Yeten.jpg",
+   "caption": "Resmî maçlarda 382 gol",
+   "say": "Ve Baba Hakkı. Resmî maçlarda tam üç yüz seksen iki gol!"
+  }
+ ],
+ "outro_desc": true
+}

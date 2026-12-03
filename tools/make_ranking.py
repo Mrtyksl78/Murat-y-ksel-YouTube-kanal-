@@ -20,7 +20,8 @@ F_BLACK = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 F_BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 F_SEMI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 
-CLUBS = {  # (koyu, açık/vurgu, metin rengi vurgusu)
+CLUBS = {
+    "tr": {"a": (14, 16, 24), "b": (40, 44, 60), "accent": (255, 204, 0), "badge": (255, 204, 0)},  # (koyu, açık/vurgu, metin rengi vurgusu)
     "bjk": {"a": (12, 12, 14), "b": (58, 58, 64), "accent": (255, 255, 255), "badge": (230, 30, 40)},
     "gs": {"a": (120, 8, 24), "b": (168, 22, 38), "accent": (253, 185, 19), "badge": (253, 185, 19)},
     "fb": {"a": (10, 22, 64), "b": (24, 44, 110), "accent": (255, 221, 0), "badge": (255, 221, 0)},
@@ -144,7 +145,7 @@ def photo_panel(base, item, size, color):
 
 
 def card(spec, item, base):
-    c = CLUBS[spec["club"]]
+    c = CLUBS[item.get("club", spec["club"])]
     cw, chh = 960, 1110
     img = Image.new("RGBA", (cw, chh), (0, 0, 0, 0))
     mask = Image.new("L", (cw, chh), 0)
@@ -184,7 +185,7 @@ def card(spec, item, base):
     nfnt = fit_font(d, num, F_BLACK, 150, bx1 - bx0 - 30)
     nw = d.textlength(num, font=nfnt)
     d.text((bx0 + (bx1 - bx0 - nw) / 2, by0 + 40), num, font=nfnt, fill=tc)
-    unit = spec["unit"]
+    unit = item.get("unit", spec["unit"])
     uw = d.textlength(unit, font=f(F_BLACK, 54))
     d.text((bx0 + (bx1 - bx0 - uw) / 2, by1 - 100), unit, font=f(F_BLACK, 54), fill=tc)
     if item.get("caption"):
@@ -216,16 +217,19 @@ def outro_card(spec):
     img = Image.new("RGBA", (960, 1110), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([0, 0, 960, 1110], radius=46, fill=(18, 18, 22, 235), outline=c["badge"], width=6)
-    items = sorted(spec["items"], key=lambda i: i["rank"])
+    items = sorted(spec["items"], key=lambda i: i["rank"], reverse=spec.get("outro_desc", False))
     rowh = min(92, 900 // len(items))
-    y = 40
-    for it in items:
-        top = it["rank"] == 1
-        d.text((40, y), it.get("label", f"#{it['rank']}").lstrip("#") + ".", font=f(F_BLACK, 52), fill=c["badge"])
+    y = 40 + max(0, (900 - rowh * len(items)) / 2)
+    labels = [it.get("label", f"#{it['rank']}").lstrip("#") + ("." if "label" not in it else "") for it in items]
+    lx = 40 + max(d.textlength(lb, font=f(F_BLACK, 52)) for lb in labels) + 30
+    for it, lb in zip(items, labels):
+        top = it["rank"] == 1 and "label" not in it
+        d.text((40, y), lb, font=f(F_BLACK, 52), fill=CLUBS[it.get("club", spec["club"])]["badge"])
         nm = it["name"]
-        d.text((140, y), nm, font=fit_font(d, nm, F_BOLD, 52, 560), fill=(255, 255, 255) if not top else c["accent"])
-        s = f"{it['stat']}"
+        s = f"{it['stat']} {it.get('unit', '')}".strip()
         sw = d.textlength(s, font=f(F_BLACK, 52))
+        d.text((lx, y), nm, font=fit_font(d, nm, F_BOLD, 52, 920 - sw - lx - 20),
+               fill=(255, 255, 255) if not top else c["accent"])
         d.text((920 - sw, y), s, font=f(F_BLACK, 52), fill=(255, 255, 255))
         y += rowh
     q = spec.get("outro_question", "Listede eksik var mı? Yoruma yaz!")
