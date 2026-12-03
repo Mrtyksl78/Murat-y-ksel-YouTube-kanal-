@@ -36,6 +36,7 @@
 | 7 Aralık | Hakkı Yeten | Yüklendi | https://www.youtube.com/watch?v=lRB5DCgF6rE |
 | 8 Aralık | Süleyman Seba | Yüklendi | https://www.youtube.com/watch?v=EJHPXPpQBhM |
 | 7 Aralık | **Uzun video: Metin-Ali-Feyyaz** | Yüklendi | https://www.youtube.com/watch?v=Qmxd367KRyM |
+| 3 Aralık 12:50 | **Uzun video 2: Rekor Adamları Bölüm 1 (GS-BJK)** | Yayında | https://www.youtube.com/watch?v=huquGQmDd7g |
 | 9 Aralık | Cevad Prekazi | 2 Aralık 11:10'da yüklenecek | – |
 
 Videolar yayın saatine kadar **gizli** durur, saat gelince YouTube otomatik açar.
@@ -105,6 +106,7 @@ Videoların sonunda "Cevap sabitlenmiş yorumda" deniyor. Video yayına girince 
 | Hakkı Yeten | Cevap: Hakkı Yeten — Baba Hakkı ⚫⚪ Kaçıncı ipucunda bildin? |
 | Süleyman Seba | Cevap: Süleyman Seba ⚫⚪ Kaçıncı ipucunda bildin? |
 | Cevad Prekazi | Cevap: Cevad Prekazi 🟡🔴 Huzur içinde uyu, efsane. |
+| Rekor Adamları Bölüm 1 | Sence en büyük efsane kim? Rıza mı, Bülent mi, Hakkı Yeten mi, Metin Oktay mı, Feyyaz mı? 👇 |
 
 (Cevap ayrıca her videonun açıklamasının en altında da yazılı.)
 
