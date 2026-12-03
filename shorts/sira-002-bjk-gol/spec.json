@@ -1,0 +1,98 @@
+{
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.12,
+ "tone_tag": "[excited]",
+ "club": "bjk",
+ "title1": "BEŞİKTAŞ TARİHİNİN",
+ "title2": "EN GOLCÜLERİ",
+ "subtitle": "Resmî maçlar • 1911'den bugüne",
+ "unit": "GOL",
+ "unit_word": "gol",
+ "intro_big": [
+  "TOP 10",
+  "EN GOLCÜ",
+  "KARTALLAR"
+ ],
+ "intro_say": "Beşiktaş tarihinin en golcü on futbolcusu! Bir numarayı biliyor musun? Yoruma yaz.",
+ "outro_say": "İşte Beşiktaş'ın gol makineleri! Sence listede kim eksik? Yoruma yaz, abone ol.",
+ "output": "bjk-en-golculer.mp4",
+ "title": "Beşiktaş Tarihinin En Golcüleri ⚽🦅 #beşiktaş #shorts",
+ "items": [
+  {
+   "rank": 10,
+   "name": "Bobô",
+   "years": "2005-2011",
+   "stat": 94,
+   "photo": "foto/Bobô.jpg",
+   "flag": "Brezilya"
+  },
+  {
+   "rank": 9,
+   "name": "Cenk Tosun",
+   "years": "2014-2024",
+   "stat": 96,
+   "photo": "foto/Cenk Tosun.jpg"
+  },
+  {
+   "rank": 8,
+   "name": "Ertuğrul Sağlam",
+   "years": "1994-2000",
+   "stat": 98,
+   "photo": "foto/Ertuğrul Sağlam.jpg"
+  },
+  {
+   "rank": 7,
+   "name": "Ali Gültiken",
+   "years": "1984-1995",
+   "stat": 105,
+   "photo": "foto/Ali Gültiken.jpg"
+  },
+  {
+   "rank": 6,
+   "name": "Metin Tekin",
+   "years": "1982-1997",
+   "stat": 106,
+   "photo": "foto/Metin Tekin.jpg"
+  },
+  {
+   "rank": 5,
+   "name": "Ahmet Özacar",
+   "years": "1955-1971",
+   "stat": 109,
+   "photo": "foto/Ahmet Özacar.jpg"
+  },
+  {
+   "rank": 4,
+   "name": "Mehmet Özdilek",
+   "years": "1988-2001",
+   "stat": 156,
+   "photo": "foto/Mehmet Özdilek.jpg"
+  },
+  {
+   "rank": 3,
+   "name": "Feyyaz Uçar",
+   "years": "1982-1994",
+   "stat": 196,
+   "photo": "foto/Feyyaz Uçar.jpg"
+  },
+  {
+   "rank": 2,
+   "name": "Şeref Görkey",
+   "years": "1930-1950",
+   "stat": 242,
+   "photo": "foto/Şeref Görkey.jpg"
+  },
+  {
+   "rank": 1,
+   "name": "Hakkı Yeten",
+   "years": "1931-1948",
+   "stat": 382,
+   "photo": "foto/Hakkı Yeten.jpg",
+   "caption": "Baba Hakkı"
+  }
+ ],
+ "desc_intro": "Beşiktaş tarihinde resmî maçlarda en çok gol atan 10 futbolcu ⚽🦅",
+ "data_source": "Türkçe Wikipedia, Beşiktaş JK (futbol takımı) sayfası, istatistikler bölümü (resmî maçlar)",
+ "hashtags": "#beşiktaş #bjk #futbol #shorts #golcü"
+}

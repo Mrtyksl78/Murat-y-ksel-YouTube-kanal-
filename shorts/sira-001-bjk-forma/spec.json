@@ -1,0 +1,96 @@
+{
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.12,
+ "tone_tag": "[excited]",
+ "club": "bjk",
+ "title1": "BEŞİKTAŞ TARİHİNİN",
+ "title2": "EN ÇOK FORMA GİYENLERİ",
+ "subtitle": "Resmî maçlar • 1911'den bugüne",
+ "unit": "MAÇ",
+ "unit_word": "maç",
+ "intro_big": [
+  "TOP 10",
+  "EN ÇOK",
+  "FORMA GİYEN"
+ ],
+ "intro_say": "Beşiktaş tarihinde en çok forma giyen on futbolcu! Sence bir numara kim? Tahminini yoruma yaz.",
+ "outro_say": "İşte Beşiktaş'ın en sadık on ismi! Listede seni şaşırtan oldu mu? Yoruma yaz, abone olmayı unutma.",
+ "output": "bjk-en-cok-forma.mp4",
+ "title": "Beşiktaş Tarihinin En Çok Forma Giyenleri 🦅 #beşiktaş #shorts",
+ "items": [
+  {
+   "rank": 10,
+   "name": "Feyyaz Uçar",
+   "years": "1982-1994",
+   "stat": 390,
+   "photo": "foto/Feyyaz Uçar.jpg"
+  },
+  {
+   "rank": 9,
+   "name": "Samet Aybaba",
+   "years": "1977-1988",
+   "stat": 400,
+   "photo": "foto/Samet Aybaba.jpg"
+  },
+  {
+   "rank": 8,
+   "name": "Gökhan Keskin",
+   "years": "1984-1996",
+   "stat": 413
+  },
+  {
+   "rank": 7,
+   "name": "Kadir Akbulut",
+   "years": "1980-1994",
+   "stat": 432,
+   "photo": "foto/Kadir Akbulut.jpg"
+  },
+  {
+   "rank": 6,
+   "name": "Hakkı Yeten",
+   "years": "1931-1948",
+   "stat": 439,
+   "photo": "foto/Hakkı Yeten.jpg",
+   "caption": "Aynı zamanda kulübün en golcüsü"
+  },
+  {
+   "rank": 5,
+   "name": "Metin Tekin",
+   "years": "1982-1997",
+   "stat": 451,
+   "photo": "foto/Metin Tekin.jpg"
+  },
+  {
+   "rank": 4,
+   "name": "Necip Uysal",
+   "years": "2009-2026",
+   "stat": 467,
+   "photo": "foto/Necip Uysal.jpg"
+  },
+  {
+   "rank": 3,
+   "name": "Ulvi Güveneroğlu",
+   "years": "1979-1994",
+   "stat": 494
+  },
+  {
+   "rank": 2,
+   "name": "Mehmet Özdilek",
+   "years": "1988-2001",
+   "stat": 495,
+   "photo": "foto/Mehmet Özdilek.jpg"
+  },
+  {
+   "rank": 1,
+   "name": "Rıza Çalımbay",
+   "years": "1980-1996",
+   "stat": 605,
+   "photo": "foto/Rıza Çalımbay.jpg",
+   "caption": "600'ü geçen tek isim"
+  }
+ ],
+ "desc_intro": "Beşiktaş tarihinde resmî maçlarda en çok forma giyen 10 futbolcu 🦅",
+ "data_source": "Türkçe Wikipedia, Beşiktaş JK (futbol takımı) sayfası, istatistikler bölümü (resmî maçlar)",
+ "hashtags": "#beşiktaş #bjk #futbol #shorts #süperlig"
+}
