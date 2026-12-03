@@ -65,11 +65,6 @@
      "stat": "551 MAÇ"
     },
     {
-     "say": "Üçüncü sırada beş yüz otuz altı maçla Hakan Şükür. Onu birazdan gol listesinde tekrar göreceğiz.",
-     "big": "Hakan Şükür: 536 maç",
-     "image": "../../shorts/_assets/foto/Hakan Şükür.jpg"
-    },
-    {
      "say": "Ve ilk ona girenler arasında Fatih Terim de var. Dört yüz iki maç. Yani sadece teknik direktör olarak değil, futbolcu olarak da tam bir Galatasaray efsanesi.",
      "big": "Fatih Terim: 402 maç (futbolcu olarak)",
      "image": "../../shorts/_assets/foto/Fatih Terim (gönderilen).jpg"
@@ -107,18 +102,13 @@
    "label": "GALATASARAY • GOL",
    "scenes": [
     {
-     "say": "Galatasaray'da Süper Lig'in gol kralı Hakan Şükür. İki yüz yirmi sekiz lig golüyle zirvede.",
-     "big": "Hakan Şükür: Süper Lig'de 228 gol",
-     "image": "../../shorts/_assets/foto/Hakan Şükür.jpg",
-     "stat": "228 GOL"
+     "say": "Galatasaray'da gol denince akla gelen ilk isim: Taçsız Kral, Metin Oktay. Süper Lig'de iki yüz gol. Bin dokuz yüz altmış iki altmış üç sezonunda resmî maçlarda kırk yedi gol attı. Bu, kulübün tek sezon rekoru.",
+     "big": "Metin Oktay: Süper Lig'de 200 gol",
+     "image": "../../shorts/_assets/foto/Metin Oktay.jpg",
+     "stat": "200 GOL"
     },
     {
-     "say": "Hemen arkasında Taçsız Kral: Metin Oktay. Süper Lig'de iki yüz gol. Bin dokuz yüz altmış iki altmış üç sezonunda resmî maçlarda kırk yedi gol attı. Bu, kulübün tek sezon rekoru.",
-     "big": "Metin Oktay: bir sezonda 47 gol",
-     "image": "../../shorts/_assets/foto/Metin Oktay.jpg"
-    },
-    {
-     "say": "Üçüncü sırada Tanju Çolak. Sadece dört sezonda yüz on altı lig golü. Bin dokuz yüz seksen yedi seksen sekiz sezonunda attığı otuz dokuz golle Süper Lig rekorunu kırdı ve Avrupa Altın Ayakkabı'yı kazandı.",
+     "say": "Bir başka efsane Tanju Çolak. Sadece dört sezonda yüz on altı lig golü. Bin dokuz yüz seksen yedi seksen sekiz sezonunda attığı otuz dokuz golle Süper Lig rekorunu kırdı ve Avrupa Altın Ayakkabı'yı kazandı.",
      "big": "Tanju Çolak: 39 gol, Altın Ayakkabı",
      "stat": "39 GOL"
     },
@@ -142,8 +132,8 @@
      "big": "Not: kaynaklar ve sayım yöntemleri farklı"
     },
     {
-     "say": "Golde ise iki farklı dönem var. Hakkı Yeten'in üç yüz seksen iki golü Süper Lig öncesine ait. Süper Lig döneminde ise Hakan Şükür'ün iki yüz yirmi sekiz golü, Feyyaz Uçar'ın yüz yetmiş golünün açık ara önünde.",
-     "big": "Süper Lig: Hakan 228 · Feyyaz 170"
+     "say": "Golde ise iki farklı dönem var. Hakkı Yeten'in üç yüz seksen iki golü Süper Lig öncesine ait. Süper Lig döneminde ise Galatasaray'dan Metin Oktay iki yüz, Beşiktaş'tan Feyyaz Uçar yüz yetmiş golle iki kulübün simge isimleri.",
+     "big": "Süper Lig: Metin Oktay 200 · Feyyaz 170"
     }
    ]
   },
@@ -152,7 +142,7 @@
    "label": "SIRA SENDE",
    "scenes": [
     {
-     "say": "İşte sorum: Sence bu isimlerin arasında en büyük efsane kim? Rıza mı, Bülent mi, Hakkı Yeten mi, Metin Oktay mı, Hakan Şükür mü? Cevabını yoruma yaz.",
+     "say": "İşte sorum: Sence bu isimlerin arasında en büyük efsane kim? Rıza mı, Bülent mi, Hakkı Yeten mi, Metin Oktay mı, Feyyaz mı? Cevabını yoruma yaz.",
      "big": "Sence en büyük efsane kim? Yoruma yaz!"
     },
     {
