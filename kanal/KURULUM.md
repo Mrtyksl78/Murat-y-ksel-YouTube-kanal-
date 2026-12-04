@@ -126,3 +126,19 @@ Videoların sonunda "Cevap sabitlenmiş yorumda" deniyor. Video yayına girince 
 | Bu proje deposu | Videolar, metinler, üretim aracı | `shorts/`, `uzun-videolar/`, `tools/` |
 
 **Güvenlik:** Sohbete yazılan eski ElevenLabs anahtarını ElevenLabs'tan silin. Şu an çalışan anahtar güvenli formdan girildi.
+
+---
+
+## 🛠️ 4 Aralık kanal incelemesi — Studio'dan yapılacaklar
+
+vidIQ kredisi 29 Aralık'a kadar 0 olduğu için bu değişiklikler şimdilik sadece Studio'dan yapılabiliyor.
+
+| # | Ne | Nerede | Değer |
+|---|---|---|---|
+| 1 | Uzun videonun küçük resmi | İçerik → Rekor Adamları → Küçük resim | `uzun-videolar/002-rekor-adamlari/kucuk-resim-1280x720.jpg` |
+| 2 | Uzun videonun başlığı | Aynı ekran → Başlık | `Rıza mı Bülent mi? GS ve BJK'nın Rekor Adamları ⚽ Bölüm 1` |
+| 3 | Kanal ana sayfası: öne çıkan video | Özelleştirme → Düzen → "Geri gelen aboneler için öne çıkan video" | Rekor Adamları Bölüm 1 |
+| 4 | Ana sayfa bölümleri | Özelleştirme → Düzen → Bölüm ekle | 1) Shorts 2) Oynatma listesi: Ben Hangi Futbolcuyum? 3) Videolar |
+| 5 | Oynatma listeleri | İçerik → Oynatma listeleri → Yeni | Ben Hangi Futbolcuyum? · Beşiktaş Efsaneleri · Galatasaray Efsaneleri · Fenerbahçe Efsaneleri (Alex) · Rekor Adamları |
+| 6 | Kanal açıklaması | Özelleştirme → Profil | "Her pazartesi uzun video" → "Her hafta uzun video" |
+| 7 | Tanıtım Short'u | İçerik → GS mi BJK mi? → İlgili video | Rekor Adamları Bölüm 1 |
