@@ -8,7 +8,7 @@ Görsel: kare görsel. İsterseniz "Anket" ekleyin.
 ```
 ⚽ Türk futbolunun efsanelerini kaç ipucunda tanıyorsun?
 
-Galatasaray, Beşiktaş, Fenerbahçe, Trabzonspor... Her gün yeni bir "Ben Hangi Futbolcuyum?" quiz'i: 3 ipucu, 1 efsane!
+Galatasaray, Beşiktaş, Fenerbahçe, Trabzonspor... Her hafta yeni "Ben Hangi Futbolcuyum?" quiz'leri: 3 ipucu, 1 efsane!
 
 Bu hafta sırada Karadeniz'in efsaneleri var 🔴🔵
 
@@ -36,7 +36,7 @@ Kaçıncı ipucunda bildiğini yorumlara yaz! 👇
 3 ipucu, 1 efsane ⚽
 Türk futbolunun unutulmaz isimlerini kaçıncı ipucunda bilirsin?
 
-GS · BJK · FB · TS efsaneleri, rekorlar ve maç önü analizler her gün YouTube'da 👇
+GS · BJK · FB · TS efsaneleri, rekorlar ve maç önü analizler YouTube'da 👇
 youtube.com/@mrtyksl
 
 #SüperLig #futbol
