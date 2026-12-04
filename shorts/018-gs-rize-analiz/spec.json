@@ -1,0 +1,30 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "MAÇ ÖNCESİ ANALİZ",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.12,
+ "output": "018-gs-rize-analiz.mp4",
+ "home": {"name": "GALATASARAY", "short": "GS", "colors": [[169, 4, 50], [253, 185, 19], [253, 185, 19]]},
+ "away": {"name": "ÇAYKUR RİZESPOR", "short": "RİZE", "colors": [[0, 122, 61], [0, 82, 155], [255, 255, 255]]},
+ "scenes": [
+  {"type": "title", "lines": ["Bu akşam 20:00", "RAMS Park · 14. hafta"],
+   "say": "Galatasaray, bu akşam saat yirmide RAMS Park'ta Çaykur Rizespor'u ağırlıyor. Rakamlarla bakalım!"},
+  {"type": "rows", "heading": "PUAN DURUMU (13 MAÇ)",
+   "rows": [["SIRA", "1.", "9.", "a"], ["PUAN", 32, 20, "a"], ["GALİBİYET", 10, 6, "a"], ["ATTIĞI GOL", 30, 18, "a"], ["YEDİĞİ GOL", 17, 18, "a"]],
+   "say": "Galatasaray otuz iki puanla lider, Rizespor yirmi puanla dokuzuncu. On üç maçta Galatasaray otuz gol attı, Rizespor on sekiz."},
+  {"type": "h2h", "heading": "SÜPER LİG'DE 48 MAÇ",
+   "boxes": [["34", "GALATASARAY KAZANDI", [169, 4, 50]], ["7", "BERABERE", [70, 70, 70]], ["7", "RİZESPOR KAZANDI", [0, 122, 61]]],
+   "lines": ["Geçen sezon: 3-1 ve 3-0 GS"],
+   "say": "İki takım Süper Lig'de kırk sekiz kez karşılaştı. Galatasaray otuz dört, Rizespor yedi kez kazandı, yedi maç berabere bitti. Geçen sezon iki maçı da Galatasaray aldı: üç bir ve üç sıfır."},
+  {"type": "facts", "heading": "AMA DİKKAT!",
+   "facts": [["42 MAÇ", "Galatasaray evinde 42 lig maçıdır yenilmiyor", [169, 4, 50]], ["3 GALİBİYET", "Rizespor üst üste 3 galibiyetle geliyor", [0, 122, 61]]],
+   "say": "Ama dikkat! Galatasaray evinde kırk iki lig maçıdır yenilmiyor. Rizespor ise üst üste üç galibiyetle geliyor."},
+  {"type": "facts", "heading": "EKSİKLER",
+   "facts": [["GALATASARAY", "Leao ve Osimhen yok", [169, 4, 50]], ["RİZESPOR", "Fofana, Mihaila, Taha Şahin, Can Bozdoğan sakat", [0, 122, 61]]],
+   "say": "Galatasaray'da Leao ve Osimhen yok. Rizespor'da Fofana, Mihaila, Taha Şahin ve Can Bozdoğan sakat."},
+  {"type": "outro", "lines": ["SKOR", "TAHMİNİN?", "Yoruma yaz!"],
+   "say": "Senin skor tahminin ne? Hemen yoruma yaz!"}
+ ]
+}
