@@ -1,0 +1,8 @@
+# vidIQ yayın kuyruğu (kullanıcı onayı: 4 Aralık 2026)
+
+| Video | Yayın (TR) | publishAt (UTC) | postId | revision | Ne zaman gönderilecek |
+|---|---|---|---|---|---|
+| Şenol Güneş | 5 Ara 19:00 | 2026-12-05T16:00Z | 42a56ce4-3a4d-47cb-8085-5cb3f04c877a | a5af8cd2 | 5 Ara 08:00Z sonrası |
+| Fatih Tekke | 6 Ara 19:00 | 2026-12-06T16:00Z | 50ea4c07-7dff-4392-bee7-737b93d5113a | 223dc0eb | 5 Ara 08:00Z sonrası |
+| Gökdeniz Karadeniz | 7 Ara 19:00 | 2026-12-07T16:00Z | a0831879-0774-48ab-adf0-41627a055a4d | cd174ec3 | 5 Ara 08:00Z sonrası |
+| Hami Mandıralı | 8 Ara 19:00 | 2026-12-08T16:00Z | 8a56cb38-f61b-45f0-a257-eb2955a1c082 | f6bcd39d | 6 Ara 08:00Z sonrası |
