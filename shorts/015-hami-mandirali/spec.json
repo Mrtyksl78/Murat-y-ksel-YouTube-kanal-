@@ -1,0 +1,53 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "BEN HANGİ FUTBOLCUYUM?",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "photo": "photo.jpg",
+ "photo_top": 380,
+ "output": "015-hami-mandirali.mp4",
+ "title": "Ben hangi futbolcuyum? Serbest vuruşların ustası! 🔴🔵 #shorts",
+ "pinned_comment": "Cevap: Hami Mandıralı 🔴🔵 Kaçıncı ipucunda bildin?",
+ "scenes": [
+  {
+   "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+   "big": "Sadece gerçek taraftarlar bilir!",
+   "size": 100,
+   "wrap": 14,
+   "mosaic": 70
+  },
+  {
+   "say": "Birinci ipucu: Bin dokuz yüz altmış sekizde Trabzon'un Arsin ilçesinde doğdum. Serbest vuruşlarımla ünlüydüm.",
+   "label": "İPUCU 1",
+   "big": "1968'de Arsin'de doğdum, serbest vuruşlarımla ünlüydüm",
+   "size": 82,
+   "wrap": 18,
+   "mosaic": 48
+  },
+  {
+   "say": "İkinci ipucu: Kulübümle iki Türkiye Kupası kazandım. Bin dokuz yüz doksan sekizde Almanya'ya gidip Schalke forması giydim, sonra yuvama döndüm.",
+   "label": "İPUCU 2",
+   "big": "2 Türkiye Kupası, 1998'de Schalke, sonra yuvama dönüş",
+   "size": 82,
+   "wrap": 18,
+   "mosaic": 30
+  },
+  {
+   "say": "Üçüncü ipucu: Avrupa kupalarında yirmi üç golle Trabzonspor tarihinin en golcü oyuncusuyum.",
+   "label": "İPUCU 3",
+   "big": "Avrupa kupalarında 23 golle Trabzonspor'un en golcüsü",
+   "size": 82,
+   "wrap": 18,
+   "mosaic": 16
+  },
+  {
+   "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+   "big": "Bildiysen yoruma yaz!",
+   "size": 110,
+   "wrap": 12,
+   "mosaic": 16
+  }
+ ]
+}

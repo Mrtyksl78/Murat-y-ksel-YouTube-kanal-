@@ -1,0 +1,53 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "BEN HANGİ FUTBOLCUYUM?",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "photo": "photo.jpg",
+ "photo_top": 380,
+ "output": "017-gokdeniz-karadeniz.mp4",
+ "title": "Ben hangi futbolcuyum? Kazan'da efsane olan Karadenizli! 🔴🔵 #shorts",
+ "pinned_comment": "Cevap: Gökdeniz Karadeniz 🔴🔵 Kaçıncı ipucunda bildin?",
+ "scenes": [
+  {
+   "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+   "big": "Sadece gerçek taraftarlar bilir!",
+   "size": 100,
+   "wrap": 14,
+   "mosaic": 70
+  },
+  {
+   "say": "Birinci ipucu: Bin dokuz yüz sekseninde Giresun'da doğdum. İki bin üç Konfederasyonlar Kupası'nda Brezilya'ya ve Fransa'ya gol attım.",
+   "label": "İPUCU 1",
+   "big": "1980 Giresun doğumluyum, 2003'te Brezilya ve Fransa'ya gol",
+   "size": 80,
+   "wrap": 18,
+   "mosaic": 48
+  },
+  {
+   "say": "İkinci ipucu: Trabzonspor'la iki Türkiye Kupası kazandım, sonra Rusya'ya gidip Rubin Kazan'la iki lig şampiyonluğu yaşadım.",
+   "label": "İPUCU 2",
+   "big": "Trabzonspor'la 2 kupa, Rubin Kazan'la 2 şampiyonluk",
+   "size": 82,
+   "wrap": 18,
+   "mosaic": 30
+  },
+  {
+   "say": "Üçüncü ipucu: İki bin dokuzda Camp Nou'da Barcelona'ya galibiyet golünü attım. Rubin, altmış bir numaralı formamı emekliye ayırdı.",
+   "label": "İPUCU 3",
+   "big": "Camp Nou'da Barcelona'yı yıktım, 61 numaram emekli",
+   "size": 80,
+   "wrap": 18,
+   "mosaic": 16
+  },
+  {
+   "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+   "big": "Bildiysen yoruma yaz!",
+   "size": 110,
+   "wrap": 12,
+   "mosaic": 16
+  }
+ ]
+}

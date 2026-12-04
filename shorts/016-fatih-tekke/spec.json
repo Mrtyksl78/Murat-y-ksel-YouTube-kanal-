@@ -1,0 +1,53 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "BEN HANGİ FUTBOLCUYUM?",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "photo": "photo.jpg",
+ "photo_top": 380,
+ "output": "016-fatih-tekke.mp4",
+ "title": "Ben hangi futbolcuyum? 31 gollük gol kralı! 🔴🔵 #shorts",
+ "pinned_comment": "Cevap: Fatih Tekke 🔴🔵 Kaçıncı ipucunda bildin?",
+ "scenes": [
+  {
+   "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+   "big": "Sadece gerçek taraftarlar bilir!",
+   "size": 100,
+   "wrap": 14,
+   "mosaic": 70
+  },
+  {
+   "say": "Birinci ipucu: Bin dokuz yüz yetmiş yedide Trabzon'da doğdum. Bin dokuz yüz doksan dörtte on altı yaş altı milli takımla Avrupa şampiyonu oldum.",
+   "label": "İPUCU 1",
+   "big": "1977'de Trabzon'da doğdum, 1994'te U16 Avrupa şampiyonu",
+   "size": 80,
+   "wrap": 18,
+   "mosaic": 48
+  },
+  {
+   "say": "İkinci ipucu: İki bin dört, iki bin beş sezonunda otuz bir golle Süper Lig gol kralı oldum.",
+   "label": "İPUCU 2",
+   "big": "2004-05'te 31 golle Süper Lig gol kralı",
+   "size": 86,
+   "wrap": 18,
+   "mosaic": 30
+  },
+  {
+   "say": "Üçüncü ipucu: Rusya'da Zenit ile UEFA Kupası'nı kazandım. Taraftarlar bana Sultan der.",
+   "label": "İPUCU 3",
+   "big": "Zenit ile UEFA Kupası, lakabım Sultan",
+   "size": 86,
+   "wrap": 18,
+   "mosaic": 16
+  },
+  {
+   "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+   "big": "Bildiysen yoruma yaz!",
+   "size": 110,
+   "wrap": 12,
+   "mosaic": 16
+  }
+ ]
+}
