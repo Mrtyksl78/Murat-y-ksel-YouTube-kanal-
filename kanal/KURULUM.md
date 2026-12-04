@@ -140,5 +140,5 @@ vidIQ kredisi 29 Aralık'a kadar 0 olduğu için bu değişiklikler şimdilik sa
 | 3 | Kanal ana sayfası: öne çıkan video | Özelleştirme → Düzen → "Geri gelen aboneler için öne çıkan video" | Rekor Adamları Bölüm 1 |
 | 4 | Ana sayfa bölümleri | Özelleştirme → Düzen → Bölüm ekle | 1) Shorts 2) Oynatma listesi: Ben Hangi Futbolcuyum? 3) Videolar |
 | 5 | Oynatma listeleri | İçerik → Oynatma listeleri → Yeni | Ben Hangi Futbolcuyum? · Beşiktaş Efsaneleri · Galatasaray Efsaneleri · Fenerbahçe Efsaneleri (Alex) · Rekor Adamları |
-| 6 | Kanal açıklaması | Özelleştirme → Profil | "Her pazartesi uzun video" → "Her hafta uzun video" |
+| 6 | Kanal açıklaması ve etiketler | Özelleştirme → Profil; Ayarlar → Kanal | `kanal/KANAL-ACIKLAMA-ETIKET.md` |
 | 7 | Tanıtım Short'u | İçerik → GS mi BJK mi? → İlgili video | Rekor Adamları Bölüm 1 |
