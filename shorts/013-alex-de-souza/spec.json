@@ -1,0 +1,53 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "BEN HANGİ FUTBOLCUYUM?",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "photo": "photo.jpg",
+ "photo_top": 380,
+ "output": "013-alex-de-souza.mp4",
+ "title": "Ben hangi futbolcuyum? Kadıköy'ün efsane 10 numarası! 💛💙 #shorts",
+ "pinned_comment": "Cevap: Alex de Souza 💛💙 Kaçıncı ipucunda bildin?",
+ "scenes": [
+  {
+   "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+   "big": "Sadece gerçek taraftarlar bilir!",
+   "size": 100,
+   "wrap": 14,
+   "mosaic": 70
+  },
+  {
+   "say": "Birinci ipucu: Brezilyalıyım. Bin dokuz yüz doksan dokuzda Palmeiras ile Copa Libertadores'i kazandım.",
+   "label": "İPUCU 1",
+   "big": "Brezilyalıyım, 1999'da Palmeiras ile Libertadores'i kazandım",
+   "size": 82,
+   "wrap": 18,
+   "mosaic": 48
+  },
+  {
+   "say": "İkinci ipucu: İki bin üçte Cruzeiro'nun kaptanı olarak, Brezilya Ligi dahil tek sezonda üç kupa kaldırdım.",
+   "label": "İPUCU 2",
+   "big": "2003'te Cruzeiro'nun kaptanıyken tek sezonda 3 kupa",
+   "size": 84,
+   "wrap": 18,
+   "mosaic": 30
+  },
+  {
+   "say": "Üçüncü ipucu: İki bin dörtte Türkiye'ye geldim, takımımın kaptanı oldum ve iki bin on, on bir sezonunda Süper Lig gol kralı oldum.",
+   "label": "İPUCU 3",
+   "big": "2004'te geldim, kaptan oldum, 2010-11'de gol kralı",
+   "size": 84,
+   "wrap": 18,
+   "mosaic": 16
+  },
+  {
+   "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+   "big": "Bildiysen yoruma yaz!",
+   "size": 110,
+   "wrap": 12,
+   "mosaic": 16
+  }
+ ]
+}
