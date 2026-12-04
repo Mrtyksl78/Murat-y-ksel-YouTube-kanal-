@@ -1,0 +1,20 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "BEN HANGİ FUTBOLCUYUM?",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "photo": "photo.jpg",
+ "photo_top": 380,
+ "output": "014-senol-gunes.mp4",
+ "title": "Ben hangi futbolcuyum? Karadeniz'in efsane kalecisi! 🔴🔵 #shorts",
+ "pinned_comment": "Cevap: Şenol Güneş 🔴🔵 Kaçıncı ipucunda bildin?",
+ "scenes": [
+  {"say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.", "big": "Sadece gerçek taraftarlar bilir!", "size": 100, "wrap": 14, "mosaic": 70},
+  {"say": "Birinci ipucu: Kaleciydim. Bin dokuz yüz yetmiş sekiz, yetmiş dokuz sezonunda bin yüz on dakika gol yemeyerek lig rekoru kırdım.", "label": "İPUCU 1", "big": "Kaleciydim, 1978-79'da 1110 dakika gol yemedim", "size": 84, "wrap": 18, "mosaic": 48},
+  {"say": "İkinci ipucu: Doğduğum şehrin takımında on iki yıl oynadım, altı lig şampiyonluğu kazandım. Milli takımda otuz bir kez forma giydim.", "label": "İPUCU 2", "big": "Memleketimin takımıyla 6 şampiyonluk, milli takımda 31 maç", "size": 80, "wrap": 18, "mosaic": 30},
+  {"say": "Üçüncü ipucu: Teknik direktör olarak iki bin iki Dünya Kupası'nda Türkiye'yi üçüncü yaptım.", "label": "İPUCU 3", "big": "2002 Dünya Kupası'nda Türkiye'yi 3. yaptım", "size": 88, "wrap": 16, "mosaic": 16},
+  {"say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!", "big": "Bildiysen yoruma yaz!", "size": 110, "wrap": 12, "mosaic": 16}
+ ]
+}
