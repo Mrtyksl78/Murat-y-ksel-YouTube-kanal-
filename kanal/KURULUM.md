@@ -39,7 +39,8 @@
 | 3 Aralık 12:50 | **Uzun video 2: Rekor Adamları Bölüm 1 (GS-BJK)** | Yayında | https://www.youtube.com/watch?v=huquGQmDd7g |
 | 3 Aralık 13:55 | Tanıtım Short'u: GS mi BJK mi? | Yayında | https://www.youtube.com/watch?v=Fes3O-7sS2Y |
 | 9 Aralık | Cevad Prekazi | Yüklendi (9 Aralık 19:00'a programlı) | https://www.youtube.com/watch?v=UpI4uwoKRIU |
-| 10 Aralık | Pascal Nouma | 4 Aralık'ta yüklenecek | – |
+| 4 Aralık 13:00 | Alex de Souza | Yüklendi (4 Aralık 13:00'e programlı) | https://www.youtube.com/watch?v=cW7dWM-WOl0 |
+| 10 Aralık | Pascal Nouma | Yüklendi (10 Aralık 19:00'a programlı) | https://www.youtube.com/watch?v=n4lxpJbOoPw |
 
 Videolar yayın saatine kadar **gizli** durur, saat gelince YouTube otomatik açar.
 
@@ -108,6 +109,8 @@ Videoların sonunda "Cevap sabitlenmiş yorumda" deniyor. Video yayına girince 
 | Hakkı Yeten | Cevap: Hakkı Yeten — Baba Hakkı ⚫⚪ Kaçıncı ipucunda bildin? |
 | Süleyman Seba | Cevap: Süleyman Seba ⚫⚪ Kaçıncı ipucunda bildin? |
 | Cevad Prekazi | Cevap: Cevad Prekazi 🟡🔴 Huzur içinde uyu, efsane. |
+| Pascal Nouma | Cevap: Pascal Nouma ⚫⚪ Kaçıncı ipucunda bildin? |
+| Alex de Souza | Cevap: Alex de Souza 💛💙 Kaçıncı ipucunda bildin? |
 | Rekor Adamları Bölüm 1 | Sence en büyük efsane kim? Rıza mı, Bülent mi, Hakkı Yeten mi, Metin Oktay mı, Feyyaz mı? 👇 |
 
 (Cevap ayrıca her videonun açıklamasının en altında da yazılı.)
