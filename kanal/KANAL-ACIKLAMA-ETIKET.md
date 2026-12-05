@@ -43,3 +43,9 @@ Yer: Studio → Ayarlar → Yükleme varsayılanları
 ```
 futbol, süper lig, türk futbolu, futbol efsaneleri, futbol quiz, ben hangi futbolcuyum, beşiktaş, galatasaray, fenerbahçe, trabzonspor
 ```
+
+## 4. Kanal adı (5 Aralık 2026 kararı)
+- **Ad:** Futbol Hafızası (kullanıcı adı @mrtyksl aynı kalıyor)
+- **Profil resmi:** `kanal/profil-futbol-hafizasi-800x800.png`
+- **Banner:** `kanal/banner-futbol-hafizasi-2560x1440.png`
+- Yer: Studio → Özelleştirme → Profil → Ad / Resim / Banner → Yayınla
