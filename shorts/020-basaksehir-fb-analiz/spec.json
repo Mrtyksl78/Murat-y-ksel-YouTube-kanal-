@@ -1,0 +1,26 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "MAÇ ÖNCESİ ANALİZ",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.12,
+ "output": "020-basaksehir-fb-analiz.mp4",
+ "home": {"name": "BAŞAKŞEHİR", "short": "BAŞAKŞEHİR", "colors": [[233, 90, 20], [20, 40, 90], [255, 255, 255]]},
+ "away": {"name": "FENERBAHÇE", "short": "FB", "colors": [[255, 230, 0], [0, 33, 99], [0, 33, 99]]},
+ "scenes": [
+  {"type": "title", "lines": ["Bu akşam 19:00", "Fatih Terim Stadyumu"],
+   "say": "Başakşehir bu akşam saat on dokuzda Fenerbahçe'yi ağırlıyor. Rakamlarla bakalım!"},
+  {"type": "rows", "heading": "PUAN DURUMU (13 MAÇ)",
+   "rows": [["SIRA", "6.", "5.", "b"], ["PUAN", 23, 23, ""], ["GALİBİYET", 7, 7, ""], ["ATTIĞI GOL", 28, 34, "b"], ["YEDİĞİ GOL", 20, 12, "b"]],
+   "say": "İki takım da yirmi üç puanda, averajla Fenerbahçe beşinci, Başakşehir altıncı. Fenerbahçe otuz dört gol attı ve sadece on iki gol yedi."},
+  {"type": "facts", "heading": "FORM DURUMU",
+   "facts": [["4 GALİBİYET", "Başakşehir üst üste 4 maç kazandı, son maçta Eyüpspor'u 5-1 yendi", [233, 90, 20]], ["3-0", "Fenerbahçe son maçında Erzurumspor'u 3-0 geçti", [0, 33, 99]]],
+   "say": "Başakşehir üst üste dört maç kazandı, son maçta Eyüpspor'u deplasmanda beş bir yendi. Fenerbahçe ise son maçında Erzurumspor'u üç sıfır geçti."},
+  {"type": "facts", "heading": "KİM KAZANIRSA ÖNE GEÇER",
+   "facts": [["EKSİK", "Fenerbahçe'de sakat Asensio yok", [0, 33, 99]], ["KRİTİK", "Kazanan, rakibini geride bırakıp 26 puana çıkacak", [40, 40, 40]]],
+   "say": "Fenerbahçe'de sakatlığı süren Asensio yok. Bu maçı kazanan, yirmi altı puana çıkıp rakibini geride bırakacak."},
+  {"type": "outro", "lines": ["SKOR", "TAHMİNİN?", "Yoruma yaz!"],
+   "say": "Senin skor tahminin ne? Hemen yoruma yaz!"}
+ ]
+}
