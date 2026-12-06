@@ -1,0 +1,21 @@
+{
+ "model_id": "eleven_v3", "tone_tag": "[excited]", "banner": "MAÇ ÖNCESİ ANALİZ", "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3", "music_volume": 0.12, "output": "022-ts-corum-analiz.mp4",
+ "home": {"name": "TRABZONSPOR", "short": "TS", "colors": [[128, 0, 32], [100, 170, 230], [255, 255, 255]]},
+ "away": {"name": "ÇORUM FK", "short": "ÇORUM", "colors": [[200, 16, 46], [20, 20, 20], [255, 255, 255]]},
+ "scenes": [
+  {"type": "title", "lines": ["Bugün 19:00", "Papara Park"],
+   "say": "Trabzonspor bugün saat on dokuzda Papara Park'ta Çorum'u ağırlıyor. Rakamlarla bakalım!"},
+  {"type": "rows", "heading": "PUAN DURUMU (13 MAÇ)",
+   "rows": [["SIRA", "2.", "11.", "a"], ["PUAN", 31, 16, "a"], ["GALİBİYET", 10, 5, "a"], ["ATTIĞI GOL", 28, 23, "a"], ["YEDİĞİ GOL", 8, 26, "a"]],
+   "say": "Trabzonspor otuz bir puanla ikinci, Çorum on altı puanla on birinci. Trabzonspor on üç maçta sadece sekiz gol yedi."},
+  {"type": "facts", "heading": "FORM DURUMU",
+   "facts": [["6 GALİBİYET", "Trabzonspor son 6 lig maçının hepsini kazandı", [128, 0, 32]], ["3 YENİLGİ", "Çorum son 3 maçını kaybetti", [200, 16, 46]]],
+   "say": "Trabzonspor son altı lig maçının hepsini kazandı. Çorum ise son üç maçını kaybetti."},
+  {"type": "facts", "heading": "EKSİKLER",
+   "facts": [["TRABZONSPOR", "Okay, Aral, Batagov sakat, Savic cezalı", [128, 0, 32]], ["ÇORUM", "Emircan, Cengiz Ünder, Smolcic, Gökhan Sazdağı sakat", [200, 16, 46]]],
+   "say": "Trabzonspor'da Okay, Aral ve Batagov sakat, Savic cezalı. Çorum'da Emircan, Cengiz Ünder, Smolcic ve Gökhan Sazdağı yok."},
+  {"type": "outro", "lines": ["SKOR", "TAHMİNİN?", "Yoruma yaz!"],
+   "say": "Senin skor tahminin ne? Hemen yoruma yaz!"}
+ ]
+}

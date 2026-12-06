@@ -1,0 +1,21 @@
+{
+ "model_id": "eleven_v3", "tone_tag": "[excited]", "banner": "MAÇ ÖNCESİ ANALİZ", "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3", "music_volume": 0.12, "output": "021-bjk-samsun-analiz.mp4",
+ "home": {"name": "BEŞİKTAŞ", "short": "BJK", "colors": [[20, 20, 20], [255, 255, 255], [255, 255, 255]]},
+ "away": {"name": "SAMSUNSPOR", "short": "SAMSUN", "colors": [[204, 0, 0], [255, 255, 255], [255, 255, 255]]},
+ "scenes": [
+  {"type": "title", "lines": ["Bugün 16:00", "Tüpraş Stadyumu"],
+   "say": "Beşiktaş bugün saat on altıda Tüpraş Stadyumu'nda Samsunspor'u ağırlıyor. Rakamlarla bakalım!"},
+  {"type": "rows", "heading": "PUAN DURUMU (13 MAÇ)",
+   "rows": [["SIRA", "4.", "16.", "a"], ["PUAN", 26, 10, "a"], ["GALİBİYET", 8, 3, "a"], ["ATTIĞI GOL", 28, 15, "a"], ["YEDİĞİ GOL", 15, 29, "a"]],
+   "say": "Beşiktaş yirmi altı puanla dördüncü, Samsunspor on puanla on altıncı. Samsunspor on üç maçta yirmi dokuz gol yedi."},
+  {"type": "h2h", "heading": "SÜPER LİG'DE 66 MAÇ",
+   "boxes": [["35", "BEŞİKTAŞ KAZANDI", [20, 20, 20]], ["19", "BERABERE", [90, 90, 90]], ["12", "SAMSUNSPOR KAZANDI", [204, 0, 0]]],
+   "say": "Süper Lig'de altmış altı maç oynandı. Beşiktaş otuz beş, Samsunspor on iki kez kazandı, on dokuz maç berabere bitti."},
+  {"type": "facts", "heading": "21 YILLIK HASRET!",
+   "facts": [["2 EKİM 2005", "Beşiktaş, Samsunspor'u evinde en son bu tarihte yendi: 3-2", [20, 20, 20]], ["EKSİK", "Samsunspor'da Celil Yüksel sakat", [204, 0, 0]]],
+   "say": "Ama ilginç bir seri var: Beşiktaş, Samsunspor'u kendi evinde en son iki bin beşte, üç ikiyle yendi. Samsunspor'da Celil Yüksel sakat."},
+  {"type": "outro", "lines": ["HASRET BİTER Mİ?", "Skor tahminin?", "Yoruma yaz!"],
+   "say": "Yirmi bir yıllık hasret bugün biter mi? Skor tahminini yoruma yaz!"}
+ ]
+}
