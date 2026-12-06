@@ -10,3 +10,4 @@
 | BJK-Samsun analiz | kullanıcı elle yükledi | – | cecba9b3-c573-4074-b1d9-04c14018a77f | 7e8786d9 | ✅ Kullanıcı yükledi (vidIQ taslağı kullanılmayacak) |
 | TS-Çorum analiz | kullanıcı elle yükledi | – | 8a8402b8-3082-4843-9509-fadc9854b86e | 93decd6b | ✅ Kullanıcı yükledi (vidIQ taslağı kullanılmayacak) |
 | Arda Turan quiz | onay bekliyor | – | – | – | takipçi isteği |
+| Kaldırım derbi golü (CC klip) | onay bekliyor | – | – | – | ilk gerçek görüntülü Short |

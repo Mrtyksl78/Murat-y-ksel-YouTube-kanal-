@@ -1,0 +1,21 @@
+{
+ "clip": "klip.webm",
+ "timeline": [[0, 14.0, 1], [0.5, 4.6, 0.5]],
+ "title": "3-0'DAN 3-3'E!",
+ "subtitle": "Beşiktaş - Fenerbahçe · 25 Şubat 2019",
+ "credit": "Görüntü: beIN SPORTS Türkiye · CC BY 3.0",
+ "clip_volume": 0.22,
+ "output": "024-kaldirim-derbi-golu.mp4",
+ "scenes": [
+  {"say": "Üç sıfırdan üç üçe! Derbi tarihinin en akılda kalan geri dönüşlerinden biri.",
+   "cap": "Derbide inanılmaz\ngeri dönüş!"},
+  {"say": "Yirmi beş Şubat iki bin on dokuz, Vodafone Park. Beşiktaş, Gökhan Gönül ve Burak Yılmaz'ın iki golüyle ilk yarıyı üç sıfır önde kapattı.",
+   "cap": "İlk yarı\nBJK 3-0 FB"},
+  {"say": "İkinci yarıda Zajc ve Sadık Çiftpınar farkı bire indirdi.",
+   "cap": "55' Zajc  3-1\n61' Sadık  3-2"},
+  {"say": "Ve altmış yedinci dakika: Hasan Ali Kaldırım'ın müthiş vuruşu ağlarda. Üç üç!",
+   "cap": "67' Hasan Ali Kaldırım\n3-3!"},
+  {"say": "Sence derbilerin en güzel golü hangisi? Yoruma yaz!",
+   "cap": "En güzel derbi golü\nhangisi? Yoruma yaz!"}
+ ]
+}
