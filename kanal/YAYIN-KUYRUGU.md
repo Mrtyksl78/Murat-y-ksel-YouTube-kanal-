@@ -9,5 +9,5 @@
 | Hakim Ziyech (izleyici isteği) | 6 Ara 13:00 | 2026-12-06T10:00Z | c474994d-a3aa-4c08-bfd9-2cd1011f3eb6 | 45ffed58 | YÜKLENDİ: bt6EFGvC1_s (13:00 yayında) |
 | BJK-Samsun analiz | kullanıcı elle yükledi | – | cecba9b3-c573-4074-b1d9-04c14018a77f | 7e8786d9 | ✅ Kullanıcı yükledi (vidIQ taslağı kullanılmayacak) |
 | TS-Çorum analiz | kullanıcı elle yükledi | – | 8a8402b8-3082-4843-9509-fadc9854b86e | 93decd6b | ✅ Kullanıcı yükledi (vidIQ taslağı kullanılmayacak) |
-| Arda Turan quiz | onay bekliyor | – | – | – | takipçi isteği |
+| Arda Turan quiz | kullanıcı planladı | – | – | – | ✅ Kullanıcı yükledi ve planladı |
 | Kaldırım derbi golü (CC klip) | onay bekliyor | – | – | – | ilk gerçek görüntülü Short |
