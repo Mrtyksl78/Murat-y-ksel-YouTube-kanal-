@@ -40,5 +40,17 @@
   "license": "CC BY 2.0",
   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/199283147@N05\">Beşiktaş JK</a>",
   "file": "Tüpraş_Stadyumu_20231011_2.jpg"
+ },
+ "Old Trafford": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg/960px-2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/55962976@N07\">Arne Müseler</a> from Salzburg, AT",
+  "file": "2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg"
+ },
+ "Stamford Bridge": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/960px-London_Stamford_Bridge.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Arne_mueseler\" class=\"mw-redirect\" title=\"User:Arne mueseler\">Arne Müseler</a>",
+  "file": "London_Stamford_Bridge.jpg"
  }
 }
