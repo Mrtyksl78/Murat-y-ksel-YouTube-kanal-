@@ -80,6 +80,11 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     d.text((110, 92), chapter["label"], font=lf, fill=(20, 20, 20))
     hf = font(FONT_BOLD, 36)
     d.text((80, H - 110), spec["handle"], font=hf, fill=(255, 255, 255))
+    if scene.get("note"):  # örn. görüntü kaynağı / "temsili görüntü"
+        nf = font(FONT_BOLD, 28)
+        nw = d.textlength(scene["note"], font=nf)
+        d.rounded_rectangle([W - 80 - nw - 30, H - 118, W - 80, H - 68], radius=12, fill=(0, 0, 0, 160))
+        d.text((W - 80 - nw - 15, H - 110), scene["note"], font=nf, fill=(230, 230, 230))
     lab.save(label_png)
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(txt)
@@ -152,14 +157,28 @@ def mix(spec, spec_path, work, clock):
     vvol = spec.get("voice_volume", 1.0)
     echo = spec.get("voice_echo", "")  # örn. "aecho=0.9:0.9:35|70:0.12|0.06," (out_gain 0.9: ses kısılmasın)
     fx = spec.get("voice_fx", SETTINGS["voice_fx"])
+    amb_path = work / "amb.json"
+    amb = json.loads(amb_path.read_text()) if amb_path.exists() else []
+    amb_in, amb_fc, labels = [], "", []
+    for i, (st, du, path, bs, vol) in enumerate(amb):
+        amb_in += ["-stream_loop", "-1", "-ss", f"{bs:.2f}", "-i", path]
+        fo = max(0.0, du - 0.4)
+        amb_fc += (f"[{3 + i}:a]atrim=0:{du:.3f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,"
+                   f"volume={vol},afade=t=in:st=0:d=0.4,afade=t=out:st={fo:.3f}:d=0.4,"
+                   f"adelay={int(st * 1000)}|{int(st * 1000)}[am{i}];")
+        labels.append(f"[am{i}]")
+    if labels:
+        amb_fc += "".join(labels) + f"amix=inputs={len(labels)}:duration=longest:normalize=0[amb];"
+    final = ("[v][md][amb]amix=inputs=3:duration=first:normalize=0" if labels
+             else "[v][md]amix=inputs=2:duration=first:normalize=0")
     run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
-         "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]),
-         "-filter_complex",
+         "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]), *amb_in,
+         "-filter_complex", (amb_fc +
          f"[1:a]{fx},acompressor=threshold=0.1:ratio=3:attack=10:release=200:makeup=2,{echo}"
          f"volume={vvol},asplit=2[v][key];"
          f"[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
          "[m][key]sidechaincompress=threshold=0.03:ratio=10:attack=20:release=400[md];"
-         "[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+         + final + ",loudnorm=I=-14:TP=-1.5:LRA=11[a]"),
          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-t", f"{clock:.2f}", str(out)])
 
@@ -181,6 +200,7 @@ def main(spec_path):
     work.mkdir(exist_ok=True)
     tag = spec.get("tone_tag", "")
     segs, audios, chapters_out, clock = [], [], [], 0.0
+    amb = []  # (başlangıç, süre, dosya, klip_başı, ses) — b-roll'un kendi stadyum sesi
     for ci, ch in enumerate(spec["chapters"]):
         offsets, parts, pos = [], [], 0
         for sc in ch["scenes"]:
@@ -214,6 +234,10 @@ def main(spec_path):
                          (spec_path.parent / spec.get("broll_dir", ".") / br) if br else None,
                          sc.get("broll_start", 0.0))
             segs.append(mp4)
+            if br and sc.get("broll_volume", spec.get("broll_volume", 0)) > 0:
+                amb.append((clock + times[si], frames / FPS,
+                            str(spec_path.parent / spec.get("broll_dir", ".") / br),
+                            sc.get("broll_start", 0.0), sc.get("broll_volume", spec.get("broll_volume", 0))))
         # bölüm sesi + sondaki kısa sessizlik
         padded = work / f"ch{ci:02d}_pad.wav"
         run(["ffmpeg", "-y", "-i", str(mp3), "-af", f"apad=pad_dur={pad}", "-ar", "44100", "-ac", "2", str(padded)])
@@ -225,6 +249,7 @@ def main(spec_path):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "v.txt"), "-c", "copy", str(work / "video.mp4")])
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "a.txt"), "-c", "pcm_s16le", str(work / "voice.wav")])
     out = spec_path.parent / spec["output"]
+    (work / "amb.json").write_text(json.dumps(amb))
     mix(spec, spec_path, work, clock)
     chap = "\n".join(f"{t} {title}" for t, title in chapters_out)
     (spec_path.parent / "bolumler.txt").write_text(chap + "\n", encoding="utf-8")

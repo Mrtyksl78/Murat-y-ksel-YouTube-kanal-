@@ -13,7 +13,11 @@
    "scenes": [
     {
      "say": "Barcelona'yı üç golle yıkan, Old Trafford'da sessizlik yaratan, Stamford Bridge'de iki golle kazanan bir Beşiktaş. Bu gecelerin hepsi gerçek.",
-     "big": "Beşiktaş'ın Avrupa'yı Titrettiği 9 Gece"
+     "big": "Beşiktaş'ın Avrupa'yı Titrettiği 9 Gece",
+     "broll": "vodafone-park-bein.webm",
+     "broll_start": 0,
+     "broll_volume": 0.45,
+     "note": "Vodafone Park · temsili · beIN SPORTS (CC BY)"
     },
     {
      "say": "Bu videoda Beşiktaş'ın Avrupa kupalarındaki en unutulmaz dokuz gecesini, skorları ve golcüleriyle tek tek anlatıyoruz. Sonunda sana bir soru soracağım, yorumlarda cevabını bekliyorum.",
@@ -158,7 +162,10 @@
     {
      "say": "Dördüncü gece belki de en çılgını. Yirmi üç Kasım iki bin on altı, Vodafone Park. Otuz birinci dakikada skor: Beşiktaş sıfır, Benfica üç.",
      "big": "31. dakika: 0-3",
-     "image": "foto/Vodafone Park.jpg"
+     "broll": "benfica-taraftar.mp4",
+     "broll_start": 18,
+     "broll_volume": 0.5,
+     "note": "Taraftar çekimi · 23.11.2016"
     },
     {
      "say": "Elli sekizde Cenk Tosun bir golle umudu yakıyor. Seksen üçte Quaresma penaltıdan iki üç yapıyor.",
@@ -168,7 +175,11 @@
     {
      "say": "Ve seksen dokuzuncu dakika. Aboubakar! Üç üç. Sıfır üçten dönülen, stadın yıkıldığı bir gece.",
      "stat": "3-3",
-     "big": "0-3'ten geri dönüş"
+     "big": "0-3'ten geri dönüş",
+     "broll": "benfica-taraftar.mp4",
+     "broll_start": 3,
+     "broll_volume": 0.95,
+     "note": "Taraftar çekimi · Aboubakar 89'"
     },
     {
      "say": "Beşiktaş o grubu yedi puanla üçüncü bitirdi ve Avrupa Ligi'ne geçti. Ama o Avrupa Ligi yolculuğu, listemizdeki bir sonraki geceyi getirecekti.",
@@ -183,7 +194,10 @@
     {
      "say": "Üçüncü gece, on altı Mart iki bin on yedi. Avrupa Ligi son on altı turu. Pire'deki ilk maç bir birde bitmiş.",
      "big": "Avrupa Ligi · Son 16",
-     "image": "foto/Vodafone Park.jpg"
+     "broll": "vodafone-park-bein.webm",
+     "broll_start": 0,
+     "broll_volume": 0.45,
+     "note": "Vodafone Park · temsili · beIN SPORTS (CC BY)"
     },
     {
      "say": "Rövanşta Aboubakar onuncu dakikada açıyor. Ryan Babel yirmi ikide ve yetmiş beşte iki gol atıyor. Seksen dörtte Cenk Tosun son sözü söylüyor.",
@@ -243,7 +257,11 @@
    "scenes": [
     {
      "say": "Barcelona'ya üç gol, Stamford Bridge, Old Trafford, sıfır üçten üç üç ve yenilmeden lider biten bir grup. Sence Beşiktaş'ın en büyük Avrupa gecesi hangisi?",
-     "big": "Sence en büyük gece hangisi?"
+     "big": "Sence en büyük gece hangisi?",
+     "broll": "benfica-taraftar.mp4",
+     "broll_start": 8,
+     "broll_volume": 0.55,
+     "note": "Beşiktaş - Benfica · 23.11.2016"
     },
     {
      "say": "Cevabını yorumlara yaz. Listede olmayan bir maç varsa onu da yaz, bir sonraki videoda biz anlatalım. Beğenmeyi ve abone olmayı unutma.",
@@ -251,5 +269,6 @@
     }
    ]
   }
- ]
+ ],
+ "broll_dir": "klipler"
 }
