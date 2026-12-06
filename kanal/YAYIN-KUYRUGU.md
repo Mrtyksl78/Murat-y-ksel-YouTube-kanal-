@@ -16,3 +16,4 @@
 | GS en çok forma giyenler (sira-003, Top 8) | kullanıcıya gönderildi | – | – | – | Hakan/Arif çıkarıldı |
 | GS Süper Lig en golcüler (sira-004, Top 8) | kullanıcıya gönderildi | – | – | – | Hakan/Arif çıkarıldı |
 | FB en çok forma giyenler (sira-005) | kullanıcıya gönderildi | – | – | – | 4 oyuncu siluet |
+| BJK-Benfica 3-3 (kullanıcı videosu) | kullanıcıya gönderildi | – | – | – | kullanıcı yükleyecek |

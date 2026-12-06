@@ -1,0 +1,38 @@
+{
+ "clip": "klip.mp4",
+ "timeline": [
+  [
+   0,
+   47.5,
+   1
+  ]
+ ],
+ "title": "0-3'TEN 3-3'E!",
+ "subtitle": "Beşiktaş - Benfica · 23 Kasım 2016",
+ "credit": "UEFA Şampiyonlar Ligi · Vodafone Arena",
+ "clip_volume": 0.5,
+ "output": "025-bjk-benfica-3-3.mp4",
+ "scenes": [
+  {
+   "say": "Yirmi üç Kasım iki bin on altı, Vodafone Arena. Şampiyonlar Ligi'nde Benfica, otuz birinci dakikada üç sıfır öndeydi.",
+   "cap": "31. dakika\nBJK 0-3 Benfica"
+  },
+  {
+   "say": "Elli sekizde Cenk Tosun umudu yaktı.",
+   "cap": "58' Cenk Tosun\n1-3"
+  },
+  {
+   "say": "Seksen üçte Quaresma penaltıdan farkı bire indirdi.",
+   "cap": "83' Quaresma (pen.)\n2-3"
+  },
+  {
+   "say": "Ve seksen dokuzuncu dakika... Aboubakar! Üç üç! Vodafone Arena yıkıldı!",
+   "cap": "89' Aboubakar\n3-3!"
+  },
+  {
+   "say": "Sence Beşiktaş'ın en büyük geri dönüşü bu mu? Yoruma yaz!",
+   "cap": "En büyük geri dönüş\nbu mu? Yoruma yaz!"
+  }
+ ],
+ "tail": 11
+}

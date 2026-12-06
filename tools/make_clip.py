@@ -91,7 +91,7 @@ def main(spec_path):
     starts = align["character_start_times_seconds"]
     dur = float(subprocess.check_output(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp3)]))
-    total = dur + 0.8
+    total = dur + spec.get("tail", 0.8)
     times = [0.0] + [starts[o] for o in offsets[1:]] + [total]
 
     # 2) Grafikler
