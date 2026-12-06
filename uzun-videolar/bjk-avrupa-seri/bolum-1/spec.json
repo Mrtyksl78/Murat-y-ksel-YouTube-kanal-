@@ -1,0 +1,231 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "",
+ "handle": "@mrtyksl",
+ "music": "../../../shorts/_assets/music.mp3",
+ "music_volume": 0.2,
+ "output": "bolum-1-inonu-geceleri.mp4",
+ "voice_volume": 1.0,
+ "broll_dir": "../klipler",
+ "broll_fit": true,
+ "broll_volume": 0.35,
+ "chapters": [
+  {
+   "title": "Giriş",
+   "label": "BEŞİKTAŞ AVRUPA GECELERİ • BÖLÜM 1",
+   "scenes": [
+    {
+     "say": "Paris Saint-Germain, Barcelona, Liverpool. Üç dev, üç gece ve aynı stat: İnönü.",
+     "big": "İnönü'nün Büyük Geceleri",
+     "broll": "barcelona.mp4",
+     "broll_start": 186
+    },
+    {
+     "say": "Beşiktaş'ın Avrupa geceleri serisinin ilk bölümüne hoş geldin. Bu bölümde İnönü'de yaşanan üç büyük zaferi, gol gol izliyoruz.",
+     "big": "Bölüm 1 · 3 maç",
+     "broll": "psg.mp4",
+     "broll_start": 18
+    }
+   ]
+  },
+  {
+   "title": "Beşiktaş 3-1 PSG (1997)",
+   "label": "1 EKİM 1997 • BEŞİKTAŞ - PSG",
+   "scenes": [
+    {
+     "say": "Bir Ekim bin dokuz yüz doksan yedi. Şampiyonlar Ligi grup maçı. Rakip Fransa'nın Paris Saint-Germain'i.",
+     "big": "Şampiyonlar Ligi · Grup maçı",
+     "broll": "psg.mp4",
+     "broll_start": 0
+    },
+    {
+     "say": "Daha beşinci dakika. Oktay Derelioğlu sahneye çıkıyor.",
+     "big": "5' Oktay Derelioğlu",
+     "broll": "psg.mp4",
+     "broll_start": 1
+    },
+    {
+     "hold": 7,
+     "broll": "psg.mp4",
+     "broll_start": "cont",
+     "note": "5' Oktay Derelioğlu · 1-0",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Kırk ikinci dakikada yine Oktay. İlk yarı bitmeden skor iki sıfır.",
+     "big": "42' Oktay Derelioğlu",
+     "broll": "psg.mp4",
+     "broll_start": 11
+    },
+    {
+     "hold": 8,
+     "broll": "psg.mp4",
+     "broll_start": "cont",
+     "note": "42' Oktay Derelioğlu · 2-0",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Altmış altıda Simone bir gol buluyor ve PSG maça ortak oluyor.",
+     "big": "66' Simone · 2-1",
+     "broll": "psg.mp4",
+     "broll_start": 23
+    },
+    {
+     "hold": 8,
+     "broll": "psg.mp4",
+     "broll_start": "cont",
+     "note": "66' Simone · 2-1",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Ama seksen üçüncü dakikada Ertuğrul Sağlam son sözü söylüyor.",
+     "big": "83' Ertuğrul Sağlam",
+     "broll": "psg.mp4",
+     "broll_start": 38
+    },
+    {
+     "hold": 9,
+     "broll": "psg.mp4",
+     "broll_start": "cont",
+     "note": "83' Ertuğrul Sağlam · 3-1",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Beşiktaş üç, PSG bir. On iki bin elli altı seyircinin önünde unutulmaz bir gece.",
+     "big": "Beşiktaş - PSG",
+     "stat": "3-1",
+     "broll": "psg.mp4",
+     "broll_start": 44
+    }
+   ]
+  },
+  {
+   "title": "Beşiktaş 3-0 Barcelona (2000)",
+   "label": "19 EYLÜL 2000 • BEŞİKTAŞ - BARCELONA",
+   "scenes": [
+    {
+     "say": "Üç yıl sonra, on dokuz Eylül iki bin. İnönü'ye bu kez Barcelona geliyor. Kadrolarında Rivaldo, Kluivert, Guardiola var.",
+     "big": "Rivaldo · Kluivert · Guardiola",
+     "broll": "barcelona.mp4",
+     "broll_start": 2
+    },
+    {
+     "say": "Otuz sekizinci dakika. Ahmet Dursun!",
+     "big": "38' Ahmet Dursun",
+     "broll": "barcelona.mp4",
+     "broll_start": 22
+    },
+    {
+     "hold": 12,
+     "broll": "barcelona.mp4",
+     "broll_start": "cont",
+     "note": "38' Ahmet Dursun · 1-0",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Yetmiş beşinci dakikada yine Ahmet Dursun. Barcelona'nın filelerini ikinci kez sarsıyor.",
+     "big": "75' Ahmet Dursun",
+     "broll": "barcelona.mp4",
+     "broll_start": 84
+    },
+    {
+     "hold": 14,
+     "broll": "barcelona.mp4",
+     "broll_start": "cont",
+     "note": "75' Ahmet Dursun · 2-0",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Ve seksen yedide Pascal Nouma. Üç sıfır!",
+     "big": "87' Pascal Nouma",
+     "broll": "barcelona.mp4",
+     "broll_start": 129
+    },
+    {
+     "hold": 14,
+     "broll": "barcelona.mp4",
+     "broll_start": "cont",
+     "note": "87' Pascal Nouma · 3-0",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Son düdük. Beşiktaş üç, Barcelona sıfır. İnönü yerinden oynuyor.",
+     "big": "Beşiktaş - Barcelona",
+     "broll": "barcelona.mp4",
+     "broll_start": 184,
+     "stat": "3-0"
+    },
+    {
+     "hold": 6,
+     "broll": "barcelona.mp4",
+     "broll_start": "cont",
+     "note": "Beşiktaş 3-0 Barcelona · 19.09.2000",
+     "broll_volume": 1.0
+    }
+   ]
+  },
+  {
+   "title": "Beşiktaş 2-1 Liverpool (2007)",
+   "label": "24 EKİM 2007 • BEŞİKTAŞ - LIVERPOOL",
+   "scenes": [
+    {
+     "say": "Yirmi dört Ekim iki bin yedi. Rakip, iki yıl önce Avrupa şampiyonu olan Liverpool. Gerrard'lı Liverpool İnönü'de.",
+     "big": "Rakip: Liverpool",
+     "broll": "liverpool.mp4",
+     "broll_start": 80
+    },
+    {
+     "say": "On üçüncü dakikada Hyypiä topu kendi ağlarına gönderiyor. Beşiktaş bir sıfır önde.",
+     "big": "13' Hyypiä (k.k.) · 1-0",
+     "broll": "liverpool.mp4",
+     "broll_start": 0
+    },
+    {
+     "say": "Ve seksen ikinci dakika. Bobô! İnönü patlıyor.",
+     "big": "82' Bobô · 2-0",
+     "broll": "liverpool.mp4",
+     "broll_start": 9
+    },
+    {
+     "hold": 20,
+     "broll": "liverpool.mp4",
+     "broll_start": "cont",
+     "note": "Beşiktaş - Liverpool · 24.10.2007",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Gerrard seksen beşte bir gol atsa da yetmiyor. Beşiktaş iki, Liverpool bir.",
+     "big": "Beşiktaş - Liverpool",
+     "stat": "2-1",
+     "broll": "liverpool.mp4",
+     "broll_start": 40
+    },
+    {
+     "hold": 12,
+     "broll": "liverpool.mp4",
+     "broll_start": 76.0,
+     "note": "İnönü · 24.10.2007",
+     "broll_volume": 1.0
+    }
+   ]
+  },
+  {
+   "title": "Sence hangisi?",
+   "label": "SIRA SENDE",
+   "scenes": [
+    {
+     "say": "PSG'ye üç, Barcelona'ya üç, Liverpool'a iki gol. Sence İnönü'nün en büyük gecesi hangisiydi? Yorumlara yaz.",
+     "big": "Sence hangisi?",
+     "broll": "barcelona.mp4",
+     "broll_start": 186
+    },
+    {
+     "say": "Bir sonraki bölümde İngiltere'ye gidiyoruz: Stamford Bridge ve Old Trafford. Abone ol, kaçırma.",
+     "big": "Bölüm 2: İngiltere'de iki zafer",
+     "broll": "manutd.mp4",
+     "broll_start": 14
+    }
+   ]
+  }
+ ]
+}

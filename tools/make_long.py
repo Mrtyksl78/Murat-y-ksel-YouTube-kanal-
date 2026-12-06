@@ -116,7 +116,8 @@ def layers(spec, chapter, scene, base_png, label_png, text_png):
     txt.save(text_png)
 
 
-def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, out, broll=None, broll_start=0.0):
+def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, out, broll=None, broll_start=0.0,
+                 fit=False, dim=0.35):
     """Zemin: yavaş yakınlaşma. Etiket: soldan kayarak girer. Yazı: aşağıdan kayıp belirir;
     rakam kartı: büyüyerek belirir."""
     dur = frames / FPS
@@ -129,9 +130,17 @@ def render_scene(base_png, label_png, text_png, frames, is_stat, animate_label, 
         txt = "[2:v]format=rgba,fade=t=in:st=0.1:d=0.4:alpha=1[t];"
         place = "x=0:y='if(lt(t,0.5),70*(1-t/0.5),0)'"
     if broll:
-        bg = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,"
-              "eq=brightness=-0.12:saturation=0.85,"
-              f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.35:t=fill[bg];")
+        shade = (f"eq=brightness=-0.12:saturation=0.85,drawbox=x=0:y=0:w=iw:h=ih:color=black@{dim}:t=fill"
+                 if dim > 0 else "null")
+        if fit:  # görüntüyü kırpmadan ortala, kenarları aynı görüntünün bulanık hali doldursun
+            bg = (f"[0:v]fps={FPS},setsar=1,split[a][b];"
+                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=30,"
+                  "eq=brightness=-0.25[ba];"
+                  f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fb];"
+                  f"[ba][fb]overlay=x=(W-w)/2:y=(H-h)/2,{shade}[bg];")
+        else:
+            bg = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,"
+                  f"{shade}[bg];")
     else:
         bg = (f"[0:v]scale=2112:1188,zoompan=z='min(zoom+0.0004,1.06)':d={frames}"
               f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS}[bg];")
@@ -167,15 +176,17 @@ def mix(spec, spec_path, work, clock):
                    f"volume={vol},afade=t=in:st=0:d=0.4,afade=t=out:st={fo:.3f}:d=0.4,"
                    f"adelay={int(st * 1000)}|{int(st * 1000)}[am{i}];")
         labels.append(f"[am{i}]")
-    if labels:
-        amb_fc += "".join(labels) + f"amix=inputs={len(labels)}:duration=longest:normalize=0[amb];"
+    if labels:  # stadyum sesi de müziği kıssın: anahtar = anlatım + stadyum
+        amb_fc += ("".join(labels) + f"amix=inputs={len(labels)}:duration=longest:normalize=0,"
+                   "apad,asplit=2[amb][akey];")
     final = ("[v][md][amb]amix=inputs=3:duration=first:normalize=0" if labels
              else "[v][md]amix=inputs=2:duration=first:normalize=0")
     run(["ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "voice.wav"),
          "-stream_loop", "-1", "-i", str(spec_path.parent / spec["music"]), *amb_in,
          "-filter_complex", (amb_fc +
          f"[1:a]{fx},acompressor=threshold=0.1:ratio=3:attack=10:release=200:makeup=2,{echo}"
-         f"volume={vvol},asplit=2[v][key];"
+         f"volume={vvol},asplit=2[v][key0];"
+         + ("[key0][akey]amix=inputs=2:duration=first:normalize=0[key];" if labels else "[key0]anull[key];") +
          f"[2:a]volume={mvol},afade=t=out:st={clock - 2:.2f}:d=2[m];"
          "[m][key]sidechaincompress=threshold=0.03:ratio=10:attack=20:release=400[md];"
          + final + ",loudnorm=I=-14:TP=-1.5:LRA=11[a]"),
@@ -202,8 +213,11 @@ def main(spec_path):
     segs, audios, chapters_out, clock = [], [], [], 0.0
     amb = []  # (başlangıç, süre, dosya, klip_başı, ses) — b-roll'un kendi stadyum sesi
     for ci, ch in enumerate(spec["chapters"]):
+        # "say" olan sahneler seslendirilir; "hold" (saniye) olan sahnelerde anlatım susar,
+        # yalnız görüntü ve stadyum sesi oynar (gol anı vb.)
+        narr = [sc for sc in ch["scenes"] if sc.get("say")]
         offsets, parts, pos = [], [], 0
-        for sc in ch["scenes"]:
+        for sc in narr:
             say = f"{tag} {sc['say']}".strip() if tag else sc["say"]
             offsets.append(pos)
             parts.append(say)
@@ -222,27 +236,54 @@ def main(spec_path):
         pad = 0.7
         times = [0.0] + [starts[o] for o in offsets[1:]] + [dur + pad]
         chapters_out.append((fmt(clock), ch["title"]))
+        pieces, ni, ch_clock, last_end = [], 0, 0.0, 0.0
         for si, sc in enumerate(ch["scenes"]):
             base, lab, txt = (work / f"c{ci:02d}s{si:02d}_{k}.png" for k in ("bg", "lab", "txt"))
             if sc.get("image"):
                 sc["_image_path"] = str(spec_path.parent / sc["image"])
+            if "big" not in sc:
+                sc["big"] = ""
             layers(spec, ch, sc, base, lab, txt)
-            frames = max(1, round((times[si + 1] - times[si]) * FPS))
+            if sc.get("say"):
+                a0, a1 = times[ni], times[ni + 1]
+                ni += 1
+                frames = max(1, round((a1 - a0) * FPS))
+                pieces.append(("say", a0, frames / FPS))
+            else:
+                frames = max(1, round(sc["hold"] * FPS))
+                pieces.append(("hold", 0, frames / FPS))
             mp4 = work / f"c{ci:02d}s{si:02d}.mp4"
             br = sc.get("broll")
+            hold = not sc.get("say")
+            if sc.get("broll_start") == "cont":  # bir önceki sahnenin klibi kaldığı yerden devam etsin
+                sc["broll_start"] = last_end
+            if br:
+                last_end = float(sc.get("broll_start", 0.0)) + frames / FPS
             render_scene(base, lab, txt, frames, bool(sc.get("stat")), si == 0, mp4,
                          (spec_path.parent / spec.get("broll_dir", ".") / br) if br else None,
-                         sc.get("broll_start", 0.0))
+                         sc.get("broll_start", 0.0), sc.get("fit", spec.get("broll_fit", False)),
+                         sc.get("dim", 0.0 if hold else 0.35))
             segs.append(mp4)
-            if br and sc.get("broll_volume", spec.get("broll_volume", 0)) > 0:
-                amb.append((clock + times[si], frames / FPS,
+            vol = sc.get("broll_volume", 1.0 if hold else spec.get("broll_volume", 0))
+            if br and vol > 0:
+                amb.append((clock + ch_clock, frames / FPS,
                             str(spec_path.parent / spec.get("broll_dir", ".") / br),
-                            sc.get("broll_start", 0.0), sc.get("broll_volume", spec.get("broll_volume", 0))))
-        # bölüm sesi + sondaki kısa sessizlik
-        padded = work / f"ch{ci:02d}_pad.wav"
-        run(["ffmpeg", "-y", "-i", str(mp3), "-af", f"apad=pad_dur={pad}", "-ar", "44100", "-ac", "2", str(padded)])
-        audios.append(padded)
-        clock += dur + pad
+                            sc.get("broll_start", 0.0), vol))
+            ch_clock += frames / FPS
+        # bölüm sesi: anlatım parçaları + gol anlarında sessizlik (sahne sürelerine birebir)
+        chw = work / f"ch{ci:02d}_pad.wav"
+        fc, ins = "", []
+        for k, (kind, a0, d) in enumerate(pieces):
+            if kind == "say":
+                fc += (f"[0:a]atrim=start={a0:.3f}:end={a0 + d:.3f},asetpts=PTS-STARTPTS,"
+                       f"aformat=sample_rates=44100:channel_layouts=stereo,apad,atrim=0:{d:.3f}[p{k}];")
+            else:
+                fc += (f"anullsrc=r=44100:cl=stereo,atrim=0:{d:.3f}[p{k}];")
+            ins.append(f"[p{k}]")
+        fc += "".join(ins) + f"concat=n={len(ins)}:v=0:a=1[out]"
+        run(["ffmpeg", "-y", "-i", str(mp3), "-filter_complex", fc, "-map", "[out]", "-ar", "44100", "-ac", "2", str(chw)])
+        audios.append(chw)
+        clock += ch_clock
 
     (work / "v.txt").write_text("".join(f"file '{p.name}'\n" for p in segs))
     (work / "a.txt").write_text("".join(f"file '{p.name}'\n" for p in audios))

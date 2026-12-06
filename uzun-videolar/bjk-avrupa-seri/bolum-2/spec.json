@@ -1,0 +1,151 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "",
+ "handle": "@mrtyksl",
+ "music": "../../../shorts/_assets/music.mp3",
+ "music_volume": 0.2,
+ "output": "bolum-2-ingiltere.mp4",
+ "voice_volume": 1.0,
+ "broll_dir": "../klipler",
+ "broll_fit": true,
+ "broll_volume": 0.35,
+ "chapters": [
+  {
+   "title": "Giriş",
+   "label": "BEŞİKTAŞ AVRUPA GECELERİ • BÖLÜM 2",
+   "scenes": [
+    {
+     "say": "Futbolun anavatanı İngiltere. Stamford Bridge ve Old Trafford. Pek çok takım buralardan eli boş döner. Beşiktaş ise iki kez galibiyetle döndü.",
+     "big": "İngiltere'de İki Zafer",
+     "broll": "manutd.mp4",
+     "broll_start": 14
+    },
+    {
+     "say": "Serinin ikinci bölümüne hoş geldin. Bu bölümde Londra'da ve Manchester'da yazılan iki tarihi geceyi izliyoruz.",
+     "big": "Bölüm 2 · 2 maç",
+     "broll": "chelsea.mp4",
+     "broll_start": 8
+    }
+   ]
+  },
+  {
+   "title": "Chelsea 0-2 Beşiktaş (2003)",
+   "label": "1 EKİM 2003 • CHELSEA - BEŞİKTAŞ",
+   "scenes": [
+    {
+     "say": "Bir Ekim iki bin üç. Şampiyonlar Ligi grup maçı, Londra, Stamford Bridge. Bu, Abramoviç'in kulübü satın aldığı ilk sezon. Chelsea yıldızlarla dolu, favori açık ara Londra ekibi.",
+     "big": "Stamford Bridge · Londra",
+     "image": "../../003-bjk-avrupa-geceleri/foto/Stamford Bridge.jpg"
+    },
+    {
+     "say": "Ama gecenin adamı Sergen Yalçın. Yirmi dördüncü dakika.",
+     "big": "24' Sergen Yalçın",
+     "broll": "chelsea.mp4",
+     "broll_start": 0
+    },
+    {
+     "hold": 5,
+     "broll": "chelsea.mp4",
+     "broll_start": "cont",
+     "note": "24' Sergen Yalçın · 0-1",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Beş dakika sonra, yirmi dokuzuncu dakikada yine Sergen.",
+     "big": "29' Sergen Yalçın",
+     "broll": "chelsea.mp4",
+     "broll_start": 9
+    },
+    {
+     "hold": 5,
+     "broll": "chelsea.mp4",
+     "broll_start": "cont",
+     "note": "29' Sergen Yalçın · 0-2",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Beş dakikada iki gol. Otuz iki bin dokuz yüz elli yedi seyircinin önünde Chelsea sıfır, Beşiktaş iki.",
+     "big": "Chelsea - Beşiktaş",
+     "stat": "0-2",
+     "broll": "chelsea.mp4",
+     "broll_start": 0,
+     "dim": 0.55
+    },
+    {
+     "say": "Rövanş ise İstanbul'da oynanamadı. Kasım ayındaki bombalı saldırılar nedeniyle maç Almanya'da, Gelsenkirchen'de oynandı ve Chelsea iki sıfır kazandı. Ama Stamford Bridge'deki o gece, Beşiktaş tarihine çoktan yazılmıştı.",
+     "big": "Rövanş Gelsenkirchen'de: 0-2",
+     "image": "../../003-bjk-avrupa-geceleri/foto/Sergen Yalçın.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Manchester United 0-1 Beşiktaş (2009)",
+   "label": "25 KASIM 2009 • MAN. UNITED - BEŞİKTAŞ",
+   "scenes": [
+    {
+     "say": "Altı yıl sonra, bu kez Manchester. Eylül ayında İnönü'deki ilk maçı Manchester United bir sıfır kazanmıştı. Rövanş için Old Trafford'a giden Beşiktaş'a kimse şans vermiyordu.",
+     "big": "İlk maç: Beşiktaş 0-1 Man. United",
+     "image": "../../003-bjk-avrupa-geceleri/foto/Old Trafford.jpg"
+    },
+    {
+     "say": "Yirmi beş Kasım iki bin dokuz. Tribünlerde yetmiş dört bin iki yüz kırk iki kişi. Ve yirminci dakika.",
+     "big": "20' Rodrigo Tello",
+     "broll": "manutd.mp4",
+     "broll_start": 0
+    },
+    {
+     "hold": 14,
+     "broll": "manutd.mp4",
+     "broll_start": "cont",
+     "note": "20' Rodrigo Tello · 0-1",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Rodrigo Tello'nun golü. Deplasmandaki Beşiktaş taraftarı Old Trafford'da bayram ediyor.",
+     "big": "Rodrigo Tello",
+     "broll": "manutd.mp4",
+     "broll_start": 16
+    },
+    {
+     "say": "Kalan dakikalarda Manchester United bastırıyor, Beşiktaş savunması ve kalesi direniyor.",
+     "big": "Kalan dakikalar: direniş",
+     "broll": "manutd.mp4",
+     "broll_start": 27
+    },
+    {
+     "hold": 16,
+     "broll": "manutd.mp4",
+     "broll_start": 36.0,
+     "note": "Old Trafford · 25.11.2009",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Son düdük. Manchester United sıfır, Beşiktaş bir. Tiyatro Düşleri'nde bir Türk takımının imzası.",
+     "big": "Man. United - Beşiktaş",
+     "stat": "0-1",
+     "broll": "manutd.mp4",
+     "broll_start": 14,
+     "dim": 0.55
+    }
+   ]
+  },
+  {
+   "title": "Sence hangisi?",
+   "label": "SIRA SENDE",
+   "scenes": [
+    {
+     "say": "Stamford Bridge'de Sergen'in beş dakikada iki golü mü, Old Trafford'da Tello'nun golü mü? Sence hangisi daha büyük? Yorumlara yaz.",
+     "big": "Stamford Bridge mi, Old Trafford mu?",
+     "broll": "manutd.mp4",
+     "broll_start": 16
+    },
+    {
+     "say": "Bir sonraki bölümde iki bin on yedi, on sekiz Şampiyonlar Ligi'nin tüm maçlarını anlatacağız. Abone ol, kaçırma.",
+     "big": "Bölüm 3: 2017-18 Şampiyonlar Ligi",
+     "broll": "porto.mp4",
+     "broll_start": 28
+    }
+   ]
+  }
+ ]
+}
