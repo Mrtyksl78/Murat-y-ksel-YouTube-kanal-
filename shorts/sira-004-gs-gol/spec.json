@@ -10,17 +10,17 @@
  "unit": "GOL",
  "unit_word": "gol",
  "intro_big": [
-  "TOP 10",
+  "TOP 8",
   "SÜPER LİG'İN",
   "GOLCÜ ASLANLARI"
  ],
- "intro_say": "Galatasaray'ın Süper Lig tarihindeki en golcü on futbolcusu! Bir numara kim? Yoruma yaz.",
+ "intro_say": "Galatasaray'ın Süper Lig tarihindeki en golcü sekiz futbolcusu! Bir numara kim? Yoruma yaz.",
  "outro_say": "İşte Galatasaray'ın gol makineleri! Sence bu listeye kim girecek? Yoruma yaz, abone ol.",
  "output": "gs-super-lig-en-golculer.mp4",
  "title": "Galatasaray'ın Süper Lig'de En Golcüleri ⚽🦁 #galatasaray #shorts",
  "items": [
   {
-   "rank": 10,
+   "rank": 8,
    "name": "Gheorghe Hagi",
    "years": "1996-2001",
    "stat": 59,
@@ -28,13 +28,13 @@
    "flag": "Romanya"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "name": "Ayhan Elmastaşoğlu",
    "years": "1960-1972",
    "stat": 62
   },
   {
-   "rank": 8,
+   "rank": 6,
    "name": "Mauro Icardi",
    "years": "2022-2026",
    "stat": 65,
@@ -42,59 +42,45 @@
    "flag": "Arjantin",
    "caption": "Burak Yılmaz ile eşit",
    "say": "Burak Yılmaz ile eşit... Mauro Icardi! altmış beş gol.",
-   "label": "#7"
+   "label": "#5"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "name": "Burak Yılmaz",
    "years": "2012-2016",
    "stat": 65,
    "photo": "foto/Burak Yılmaz.jpg"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "name": "Ümit Karan",
    "years": "2001-2009",
    "stat": 71,
    "photo": "foto/Ümit Karan.jpg"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "name": "Gökmen Özdenak",
    "years": "1967-1980",
    "stat": 99
   },
   {
-   "rank": 4,
-   "name": "Arif Erdem",
-   "years": "1991-2005",
-   "stat": 105,
-   "photo": "foto/Arif Erdem.jpg"
-  },
-  {
-   "rank": 3,
+   "rank": 2,
    "name": "Tanju Çolak",
    "years": "1987-1991",
    "stat": 116,
    "caption": "1987-88'de Avrupa Altın Ayakkabı"
   },
   {
-   "rank": 2,
+   "rank": 1,
    "name": "Metin Oktay",
    "years": "1959-1969",
    "stat": 200,
    "photo": "foto/Metin Oktay.jpg",
    "caption": "Taçsız Kral"
-  },
-  {
-   "rank": 1,
-   "name": "Hakan Şükür",
-   "years": "1992-2008",
-   "stat": 228,
-   "photo": "foto/Hakan Şükür.jpg"
   }
  ],
- "desc_intro": "Galatasaray'ın Süper Lig tarihindeki en golcü 10 futbolcusu ⚽🦁",
+ "desc_intro": "Galatasaray'ın Süper Lig tarihindeki en golcü 8 futbolcusu ⚽🦁",
  "data_source": "İngilizce Wikipedia, List of Galatasaray S.K. records and statistics (Süper Lig, 24 Ağustos 2026 güncellemesi)",
  "hashtags": "#galatasaray #gs #futbol #shorts #golcü"
 }

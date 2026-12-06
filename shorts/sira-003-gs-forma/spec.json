@@ -10,31 +10,31 @@
  "unit": "MAÇ",
  "unit_word": "maç",
  "intro_big": [
-  "TOP 10",
+  "TOP 8",
   "EN ÇOK",
   "FORMA GİYEN"
  ],
- "intro_say": "Galatasaray tarihinde en çok forma giyen on futbolcu! Bir numarayı tahmin et, yoruma yaz.",
+ "intro_say": "Galatasaray tarihinde en çok forma giyen sekiz futbolcu! Bir numarayı tahmin et, yoruma yaz.",
  "outro_say": "İşte Galatasaray'ın en sadık on ismi! Seni şaşırtan oldu mu? Yoruma yaz, abone ol.",
  "output": "gs-en-cok-forma.mp4",
  "title": "Galatasaray Tarihinin En Çok Forma Giyenleri 🦁 #galatasaray #shorts",
  "items": [
   {
-   "rank": 10,
+   "rank": 8,
    "name": "Fatih Terim",
    "years": "1974-1985",
    "stat": 402,
    "photo": "foto/Fatih Terim (gönderilen).jpg"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "name": "Metin Oktay",
    "years": "1955-1969",
    "stat": 406,
    "photo": "foto/Metin Oktay.jpg"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "name": "Turgay Şeren",
    "years": "1947-1967",
    "stat": 407,
@@ -47,38 +47,24 @@
    ]
   },
   {
-   "rank": 7,
+   "rank": 5,
    "name": "Ergün Penbe",
    "years": "1994-2007",
    "stat": 428,
    "photo": "foto/Ergün Penbe.jpg"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "name": "Sabri Sarıoğlu",
    "years": "2002-2017",
    "stat": 475,
    "photo": "foto/Sabri Sarıoğlu.jpg"
   },
   {
-   "rank": 5,
-   "name": "Arif Erdem",
-   "years": "1991-2005",
-   "stat": 485,
-   "photo": "foto/Arif Erdem.jpg"
-  },
-  {
-   "rank": 4,
+   "rank": 3,
    "name": "Cüneyt Tanman",
    "years": "1973-1991",
    "stat": 504
-  },
-  {
-   "rank": 3,
-   "name": "Hakan Şükür",
-   "years": "1992-2008",
-   "stat": 536,
-   "photo": "foto/Hakan Şükür.jpg"
   },
   {
    "rank": 2,
@@ -97,7 +83,7 @@
    "photo": "foto/Bülent Korkmaz (gönderilen).jpg"
   }
  ],
- "desc_intro": "Galatasaray tarihinde resmî maçlarda en çok forma giyen 10 futbolcu 🦁",
+ "desc_intro": "Galatasaray tarihinde resmî maçlarda en çok forma giyen 8 futbolcu 🦁",
  "data_source": "İngilizce Wikipedia, List of Galatasaray S.K. records and statistics (resmî maçlar, 30 Mayıs 2025 güncellemesi)",
  "hashtags": "#galatasaray #gs #futbol #shorts #süperlig"
 }
