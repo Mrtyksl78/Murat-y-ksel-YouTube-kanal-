@@ -1,0 +1,274 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "",
+ "handle": "@mrtyksl",
+ "music": "../../../shorts/_assets/music.mp3",
+ "music_volume": 0.2,
+ "output": "bolum-3-yenilmez-grup.mp4",
+ "voice_volume": 1.0,
+ "broll_dir": "../klipler",
+ "broll_fit": true,
+ "broll_volume": 0.35,
+ "chapters": [
+  {
+   "title": "Giriş",
+   "label": "BEŞİKTAŞ'IN AVRUPA ZAFERLERİ • BÖLÜM 3",
+   "scenes": [
+    {
+     "say": "Porto, RB Leipzig, Monaco. Altı maç, sıfır yenilgi. İki bin on yedi, on sekiz sezonunda Beşiktaş, Şampiyonlar Ligi grubunu namağlup lider bitirdi.",
+     "big": "Yenilmez Grup: 2017-18",
+     "broll": "porto.mp4",
+     "broll_start": 28
+    },
+    {
+     "say": "Beşiktaş'ın Avrupa zaferleri serisinin üçüncü ve son bölümüne hoş geldin. G grubunun altı maçını sırayla anlatıyoruz.",
+     "big": "Grup G · 6 maç",
+     "broll": "leipzig.mp4",
+     "broll_start": 0
+    }
+   ]
+  },
+  {
+   "title": "1. Maç: Porto 1-3 Beşiktaş",
+   "label": "13 EYLÜL 2017 • PORTO - BEŞİKTAŞ",
+   "scenes": [
+    {
+     "say": "On üç Eylül iki bin on yedi. Grubun ilk maçı, deplasmanda Porto. On üçüncü dakikada Talisca.",
+     "big": "13' Talisca",
+     "broll": "porto.mp4",
+     "broll_start": 0
+    },
+    {
+     "hold": 6,
+     "broll": "porto.mp4",
+     "broll_start": "cont",
+     "note": "13' Talisca · 0-1",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Yirmi birde Tošić'in kendi kalesine attığı golle Porto eşitliyor. Ama yirmi sekizde Cenk Tosun.",
+     "big": "28' Cenk Tosun",
+     "broll": "porto.mp4",
+     "broll_start": 24
+    },
+    {
+     "hold": 8,
+     "broll": "porto.mp4",
+     "broll_start": "cont",
+     "note": "28' Cenk Tosun · 1-2",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Ve seksen altıda Ryan Babel son noktayı koyuyor.",
+     "big": "86' Ryan Babel",
+     "broll": "porto.mp4",
+     "broll_start": 40
+    },
+    {
+     "hold": 9,
+     "broll": "porto.mp4",
+     "broll_start": "cont",
+     "note": "86' Ryan Babel · 1-3",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Porto bir, Beşiktaş üç. Gruba üç puanla başlıyoruz.",
+     "big": "Porto - Beşiktaş",
+     "stat": "1-3",
+     "broll": "porto.mp4",
+     "broll_start": 48,
+     "dim": 0.55
+    }
+   ]
+  },
+  {
+   "title": "2. Maç: Beşiktaş 2-0 RB Leipzig",
+   "label": "26 EYLÜL 2017 • BEŞİKTAŞ - RB LEIPZIG",
+   "scenes": [
+    {
+     "say": "Yirmi altı Eylül, Vodafone Park. Rakip Alman ekibi RB Leipzig. Takımlar sahaya çıkıyor.",
+     "big": "Vodafone Park",
+     "broll": "leipzig.mp4",
+     "broll_start": 0
+    },
+    {
+     "say": "On birinci dakikada Ryan Babel ağları sarsıyor.",
+     "big": "11' Ryan Babel",
+     "broll": "leipzig.mp4",
+     "broll_start": 4
+    },
+    {
+     "hold": 8,
+     "broll": "leipzig.mp4",
+     "broll_start": "cont",
+     "note": "11' Ryan Babel · 1-0",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Kırk üçüncü dakikada Talisca farkı ikiye çıkarıyor.",
+     "big": "43' Talisca",
+     "broll": "leipzig.mp4",
+     "broll_start": 26
+    },
+    {
+     "hold": 12,
+     "broll": "leipzig.mp4",
+     "broll_start": "cont",
+     "note": "Beşiktaş - RB Leipzig · 26.09.2017",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Beşiktaş iki, Leipzig sıfır. İki maçta altı puan.",
+     "big": "Beşiktaş - RB Leipzig",
+     "stat": "2-0",
+     "image": "../kareler2/leipzig_8.0.jpg"
+    }
+   ]
+  },
+  {
+   "title": "3. Maç: Monaco 1-2 Beşiktaş",
+   "label": "17 EKİM 2017 • MONACO - BEŞİKTAŞ",
+   "scenes": [
+    {
+     "say": "On yedi Ekim, Monaco deplasmanı. Otuzuncu dakikada Falcao Monaco'yu öne geçiriyor. Ama dört dakika sonra Cenk Tosun.",
+     "big": "34' Cenk Tosun",
+     "broll": "monaco.mp4",
+     "broll_start": 0
+    },
+    {
+     "hold": 8,
+     "broll": "monaco.mp4",
+     "broll_start": "cont",
+     "note": "Monaco - Beşiktaş · 17.10.2017",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Elli dördüncü dakikada yine Cenk Tosun. Beşiktaş iki bir önde.",
+     "big": "54' Cenk Tosun",
+     "broll": "monaco.mp4",
+     "broll_start": 33
+    },
+    {
+     "hold": 9,
+     "broll": "monaco.mp4",
+     "broll_start": "cont",
+     "note": "Monaco - Beşiktaş · 17.10.2017",
+     "broll_volume": 1.0
+    },
+    {
+     "say": "Monaco bir, Beşiktaş iki. Üç maçta üç galibiyet, dokuz puan.",
+     "big": "Monaco - Beşiktaş",
+     "stat": "1-2",
+     "broll": "monaco.mp4",
+     "broll_start": 46,
+     "dim": 0.55
+    }
+   ]
+  },
+  {
+   "title": "4. Maç: Beşiktaş 1-1 Monaco",
+   "label": "1 KASIM 2017 • BEŞİKTAŞ - MONACO",
+   "scenes": [
+    {
+     "say": "Bir Kasım, rövanş Vodafone Park'ta. İlk yarının son anında Lopes Monaco'yu öne geçiriyor.",
+     "big": "45+1' Lopes · 0-1",
+     "image": "../../003-bjk-avrupa-geceleri/foto/Vodafone Park.jpg"
+    },
+    {
+     "say": "Elli dördüncü dakikada penaltı. Topun başında Cenk Tosun. Ve gol!",
+     "big": "54' Cenk Tosun (pen.)",
+     "image": "../kareler2/monaco_8.7.jpg",
+     "note": "temsili kare"
+    },
+    {
+     "say": "Beşiktaş bir, Monaco bir. Yenilmezlik serisi devam ediyor: dört maçta on puan.",
+     "big": "Beşiktaş - Monaco",
+     "stat": "1-1"
+    }
+   ]
+  },
+  {
+   "title": "5. Maç: Beşiktaş 1-1 Porto",
+   "label": "21 KASIM 2017 • BEŞİKTAŞ - PORTO",
+   "scenes": [
+    {
+     "say": "Yirmi bir Kasım, Porto İstanbul'da. Yirmi dokuzuncu dakikada Felipe Porto'yu öne geçiriyor.",
+     "big": "29' Felipe · 0-1",
+     "image": "../../003-bjk-avrupa-geceleri/foto/Vodafone Park.jpg"
+    },
+    {
+     "say": "Kırk birinci dakikada yine Talisca. Skor bir bir.",
+     "big": "41' Talisca · 1-1",
+     "image": "../kareler2/leipzig_2.0.jpg",
+     "note": "temsili kare"
+    },
+    {
+     "say": "Bu beraberlik Beşiktaş'a bir maç önceden grup birinciliğini getiriyor. Beş maçta on bir puan, hâlâ yenilgi yok.",
+     "big": "Bir maç önceden grup lideri",
+     "stat": "11 PUAN"
+    }
+   ]
+  },
+  {
+   "title": "6. Maç: RB Leipzig 1-2 Beşiktaş",
+   "label": "6 ARALIK 2017 • RB LEIPZIG - BEŞİKTAŞ",
+   "scenes": [
+    {
+     "say": "Son maç, altı Aralık, Almanya'da Leipzig. Onuncu dakikada Negredo penaltıdan golü atıyor.",
+     "big": "10' Negredo (pen.) · 0-1",
+     "image": "../kareler2/porto_49.4.jpg",
+     "note": "temsili kare"
+    },
+    {
+     "say": "Seksen yedide Keïta eşitliyor. Ama doksanıncı dakikada sahne yine Talisca'nın. İki bir!",
+     "big": "90' Talisca · 1-2",
+     "image": "../kareler2/monaco_46.4.jpg",
+     "note": "temsili kare"
+    },
+    {
+     "say": "Leipzig bir, Beşiktaş iki. Altıncı maçta da yenilgi yok.",
+     "big": "RB Leipzig - Beşiktaş",
+     "stat": "1-2"
+    }
+   ]
+  },
+  {
+   "title": "Tablo: Yenilmez lider",
+   "label": "GRUP G • 2017-18",
+   "scenes": [
+    {
+     "say": "Ve tablo. Altı maç, dört galibiyet, iki beraberlik, sıfır yenilgi. On bir gol attı, beş gol yedi. On dört puanla grup lideri.",
+     "big": "4G · 2B · 0M · Averaj 11-5",
+     "stat": "14 PUAN",
+     "broll": "porto.mp4",
+     "broll_start": 28,
+     "dim": 0.6
+    },
+    {
+     "say": "Porto, Leipzig ve Monaco'nun olduğu bir grupta, Türk futbolunun Avrupa'daki en güçlü grup performanslarından biri.",
+     "big": "Grup lideri: Beşiktaş",
+     "broll": "leipzig.mp4",
+     "broll_start": 6
+    }
+   ]
+  },
+  {
+   "title": "Sence hangisi?",
+   "label": "SIRA SENDE",
+   "scenes": [
+    {
+     "say": "Porto'da üç gol mü, Monaco'da Cenk Tosun'un iki golü mü, yoksa Leipzig'de Talisca'nın son dakika golü mü? Sence grubun en güzel gecesi hangisiydi? Yorumlara yaz.",
+     "big": "Sence hangisi?",
+     "broll": "monaco.mp4",
+     "broll_start": 0
+    },
+    {
+     "say": "Beşiktaş'ın Avrupa zaferleri serisini izlediğin için teşekkürler. Diğer bölümler açıklamada. Abone olmayı unutma.",
+     "big": "Serinin tamamı açıklamada",
+     "broll": "porto.mp4",
+     "broll_start": 28
+    }
+   ]
+  }
+ ]
+}

@@ -12,7 +12,7 @@
  "chapters": [
   {
    "title": "Giriş",
-   "label": "BEŞİKTAŞ AVRUPA GECELERİ • BÖLÜM 2",
+   "label": "BEŞİKTAŞ'IN AVRUPA ZAFERLERİ • BÖLÜM 2",
    "scenes": [
     {
      "say": "Futbolun anavatanı İngiltere. Stamford Bridge ve Old Trafford. Pek çok takım buralardan eli boş döner. Beşiktaş ise iki kez galibiyetle döndü.",
@@ -21,7 +21,7 @@
      "broll_start": 14
     },
     {
-     "say": "Serinin ikinci bölümüne hoş geldin. Bu bölümde Londra'da ve Manchester'da yazılan iki tarihi geceyi izliyoruz.",
+     "say": "Beşiktaş'ın Avrupa zaferleri serisinin ikinci bölümüne hoş geldin. Bu bölümde Londra'da ve Manchester'da yazılan iki tarihi geceyi izliyoruz.",
      "big": "Bölüm 2 · 2 maç",
      "broll": "chelsea.mp4",
      "broll_start": 8
@@ -140,7 +140,7 @@
      "broll_start": 16
     },
     {
-     "say": "Bir sonraki bölümde iki bin on yedi, on sekiz Şampiyonlar Ligi'nin tüm maçlarını anlatacağız. Abone ol, kaçırma.",
+     "say": "Bir sonraki bölümde iki bin on yedi, on sekiz Şampiyonlar Ligi'nde yenilmeden lider bitirilen grubu, altı maçıyla anlatacağız. Abone ol, kaçırma.",
      "big": "Bölüm 3: 2017-18 Şampiyonlar Ligi",
      "broll": "porto.mp4",
      "broll_start": 28
