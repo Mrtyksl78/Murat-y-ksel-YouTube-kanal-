@@ -1,0 +1,255 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "",
+ "handle": "@mrtyksl",
+ "music": "../../shorts/_assets/music.mp3",
+ "music_volume": 0.22,
+ "output": "bjk-avrupa-geceleri.mp4",
+ "voice_volume": 1.0,
+ "chapters": [
+  {
+   "title": "Giriş",
+   "label": "BEŞİKTAŞ • AVRUPA GECELERİ",
+   "scenes": [
+    {
+     "say": "Barcelona'yı üç golle yıkan, Old Trafford'da sessizlik yaratan, Stamford Bridge'de iki golle kazanan bir Beşiktaş. Bu gecelerin hepsi gerçek.",
+     "big": "Beşiktaş'ın Avrupa'yı Titrettiği 9 Gece"
+    },
+    {
+     "say": "Bu videoda Beşiktaş'ın Avrupa kupalarındaki en unutulmaz dokuz gecesini, skorları ve golcüleriyle tek tek anlatıyoruz. Sonunda sana bir soru soracağım, yorumlarda cevabını bekliyorum.",
+     "big": "Skorlar · Golcüler · Hikayeler"
+    }
+   ]
+  },
+  {
+   "title": "9. Gece: Beşiktaş 3-0 Barcelona (2000)",
+   "label": "9. GECE • 19 EYLÜL 2000",
+   "scenes": [
+    {
+     "say": "Dokuzuncu gece, on dokuz Eylül iki bin. Şampiyonlar Ligi grup maçı, İnönü Stadı. Rakip Barcelona.",
+     "big": "Şampiyonlar Ligi · İnönü Stadı",
+     "image": "foto/İnönü Stadyumu.jpg"
+    },
+    {
+     "say": "O dönemin Barcelona'sının kadrosunda Rivaldo, Kluivert, Guardiola gibi isimler var. Kağıt üzerinde favori açık ara Katalanlar.",
+     "big": "Rivaldo · Kluivert · Guardiola"
+    },
+    {
+     "say": "Otuz sekizinci dakikada Ahmet Dursun skoru açıyor. Yetmiş beşte bir kez daha Ahmet Dursun. Ve seksen yedide Pascal Nouma son noktayı koyuyor.",
+     "big": "Ahmet Dursun 38' 75' · Nouma 87'"
+    },
+    {
+     "say": "Sonuç: Beşiktaş üç, Barcelona sıfır. Bugün bile Beşiktaş taraftarının en çok andığı Avrupa gecelerinden biri.",
+     "stat": "3-0",
+     "big": "Beşiktaş - Barcelona"
+    },
+    {
+     "say": "Rövanşta Barcelona Camp Nou'da beş sıfır kazanacaktı. Ama İnönü'deki o gece, kimsenin aklından çıkmadı.",
+     "big": "Rövanş: Barcelona 5-0 Beşiktaş"
+    }
+   ]
+  },
+  {
+   "title": "8. Gece: Chelsea 0-2 Beşiktaş (2003)",
+   "label": "8. GECE • 1 EKİM 2003",
+   "scenes": [
+    {
+     "say": "Sekizinci gece, bir Ekim iki bin üç. Londra, Stamford Bridge. Şampiyonlar Ligi grup maçında Chelsea'nin konuğuyuz.",
+     "big": "Stamford Bridge · Londra",
+     "image": "foto/Stamford Bridge.jpg"
+    },
+    {
+     "say": "Bu, Abramoviç'in kulübü satın aldığı ilk sezon. Chelsea yıldızlarla dolu, Londra favori.",
+     "big": "Abramoviç'in ilk sezonu"
+    },
+    {
+     "say": "Gecenin adamı Sergen Yalçın. Yirmi dördüncü dakikada bir, yirmi dokuzuncu dakikada iki. Beş dakikada iki gol.",
+     "big": "Sergen Yalçın 24' 29'",
+     "image": "foto/Sergen Yalçın.jpg"
+    },
+    {
+     "say": "Otuz iki bin dokuz yüz elli yedi seyircinin önünde Beşiktaş, Londra'dan iki sıfırlık galibiyetle dönüyor.",
+     "stat": "0-2",
+     "big": "Chelsea - Beşiktaş"
+    },
+    {
+     "say": "Rövanş ise İstanbul'da oynanamadı. Kasım ayındaki bombalı saldırılar nedeniyle maç Almanya'da, Gelsenkirchen'de oynandı ve Chelsea iki sıfır kazandı.",
+     "big": "Rövanş Gelsenkirchen'de: 0-2"
+    }
+   ]
+  },
+  {
+   "title": "7. Gece: Beşiktaş 2-1 Liverpool (2007)",
+   "label": "7. GECE • 24 EKİM 2007",
+   "scenes": [
+    {
+     "say": "Yedinci gece, yirmi dört Ekim iki bin yedi. İnönü'de rakip, iki yıl önce Avrupa şampiyonu olan Liverpool.",
+     "big": "Rakip: Liverpool",
+     "image": "foto/İnönü Stadyumu.jpg"
+    },
+    {
+     "say": "On üçüncü dakikada Hyypiä'nın kendi kalesine attığı golle öne geçiyoruz. Seksen ikide Bobô farkı ikiye çıkarıyor. Gerrard seksen beşte bir gol atsa da yetmiyor.",
+     "big": "Hyypiä (k.k.) 13' · Bobô 82'",
+     "image": "foto/Bobô.jpg"
+    },
+    {
+     "say": "Beşiktaş iki, Liverpool bir. Gerrard'lı Liverpool İstanbul'dan eli boş dönüyor.",
+     "stat": "2-1",
+     "big": "Beşiktaş - Liverpool"
+    },
+    {
+     "say": "Ama hikâyenin bir de öteki yüzü var. İki hafta sonra Anfield'da Liverpool sekiz sıfır kazandı. Futbol bazen bu kadar acımasız.",
+     "big": "Rövanş: Liverpool 8-0 Beşiktaş"
+    }
+   ]
+  },
+  {
+   "title": "6. Gece: Manchester United 0-1 Beşiktaş (2009)",
+   "label": "6. GECE • 25 KASIM 2009",
+   "scenes": [
+    {
+     "say": "Altıncı gece için önce iki ay geriye gidelim. Eylül iki bin dokuz, İnönü'de Manchester United bir sıfır kazanıyor. Rövanş için kimse Beşiktaş'a şans vermiyor.",
+     "big": "İlk maç: Beşiktaş 0-1 Man. United"
+    },
+    {
+     "say": "Altıncı gece, yirmi beş Kasım iki bin dokuz. Old Trafford. Tribünlerde yetmiş dört bin iki yüz kırk iki kişi var.",
+     "big": "Old Trafford · 74.242 seyirci",
+     "image": "foto/Old Trafford.jpg"
+    },
+    {
+     "say": "Yirminci dakika. Rodrigo Tello'nun golü. Ve o gol, maçın tek golü oluyor.",
+     "big": "Rodrigo Tello 20'"
+    },
+    {
+     "say": "Manchester United sıfır, Beşiktaş bir. Tiyatro Düşleri'nde bir Türk takımının imzası.",
+     "stat": "0-1",
+     "big": "Manchester United - Beşiktaş"
+    }
+   ]
+  },
+  {
+   "title": "5. Gece: Napoli 2-3 Beşiktaş (2016)",
+   "label": "5. GECE • 19 EKİM 2016",
+   "scenes": [
+    {
+     "say": "Beşinci gece, on dokuz Ekim iki bin on altı. Napoli deplasmanı, San Paolo Stadı.",
+     "big": "Napoli deplasmanı"
+    },
+    {
+     "say": "Adriano on ikinci dakikada golü atıyor. Mertens eşitliyor. Ama sahnede Vincent Aboubakar var: otuz sekizde bir, seksen altıda bir gol daha.",
+     "big": "Adriano 12' · Aboubakar 38' 86'",
+     "image": "foto/Vincent Aboubakar.jpg"
+    },
+    {
+     "say": "Napoli iki, Beşiktaş üç. İtalya'da kazanılan, son dakikalara kadar nefes kesen bir galibiyet.",
+     "stat": "2-3",
+     "big": "Napoli - Beşiktaş"
+    },
+    {
+     "say": "Rövanşta Vodafone Park'ta Quaresma'nın penaltı golüyle bir bir berabere kalınacaktı. Grup ise zorlu geçecekti.",
+     "big": "Rövanş: Beşiktaş 1-1 Napoli"
+    }
+   ]
+  },
+  {
+   "title": "4. Gece: Beşiktaş 3-3 Benfica (2016)",
+   "label": "4. GECE • 23 KASIM 2016",
+   "scenes": [
+    {
+     "say": "Dördüncü gece belki de en çılgını. Yirmi üç Kasım iki bin on altı, Vodafone Park. Otuz birinci dakikada skor: Beşiktaş sıfır, Benfica üç.",
+     "big": "31. dakika: 0-3",
+     "image": "foto/Vodafone Park.jpg"
+    },
+    {
+     "say": "Elli sekizde Cenk Tosun bir golle umudu yakıyor. Seksen üçte Quaresma penaltıdan iki üç yapıyor.",
+     "big": "Cenk Tosun 58' · Quaresma (pen.) 83'",
+     "image": "foto/Ricardo Quaresma.jpg"
+    },
+    {
+     "say": "Ve seksen dokuzuncu dakika. Aboubakar! Üç üç. Sıfır üçten dönülen, stadın yıkıldığı bir gece.",
+     "stat": "3-3",
+     "big": "0-3'ten geri dönüş"
+    },
+    {
+     "say": "Beşiktaş o grubu yedi puanla üçüncü bitirdi ve Avrupa Ligi'ne geçti. Ama o Avrupa Ligi yolculuğu, listemizdeki bir sonraki geceyi getirecekti.",
+     "big": "Grup 3.'sü · Avrupa Ligi'ne"
+    }
+   ]
+  },
+  {
+   "title": "3. Gece: Beşiktaş 4-1 Olympiacos (2017)",
+   "label": "3. GECE • 16 MART 2017",
+   "scenes": [
+    {
+     "say": "Üçüncü gece, on altı Mart iki bin on yedi. Avrupa Ligi son on altı turu. Pire'deki ilk maç bir birde bitmiş.",
+     "big": "Avrupa Ligi · Son 16",
+     "image": "foto/Vodafone Park.jpg"
+    },
+    {
+     "say": "Rövanşta Aboubakar onuncu dakikada açıyor. Ryan Babel yirmi ikide ve yetmiş beşte iki gol atıyor. Seksen dörtte Cenk Tosun son sözü söylüyor.",
+     "big": "Aboubakar 10' · Babel 22' 75' · Tosun 84'",
+     "image": "foto/Ryan Babel.jpg"
+    },
+    {
+     "say": "Beşiktaş dört, Olympiacos bir. Çeyrek finalde Lyon'u İstanbul'da iki birle yenip penaltılara gidiyoruz. Ama penaltılarda yedi altı kaybediyoruz. Yine de unutulmaz bir yolculuk.",
+     "stat": "4-1",
+     "big": "Beşiktaş - Olympiacos"
+    }
+   ]
+  },
+  {
+   "title": "2. Gece: Porto 1-3 Beşiktaş (2017)",
+   "label": "2. GECE • 13 EYLÜL 2017",
+   "scenes": [
+    {
+     "say": "İkinci gece, on üç Eylül iki bin on yedi. Şampiyonlar Ligi'nin ilk maçı, deplasmanda Porto.",
+     "big": "Estádio do Dragão · Porto"
+    },
+    {
+     "say": "Talisca on üçte, Cenk Tosun yirmi sekizde atıyor. Porto bir gol buluyor ama seksen altıda Ryan Babel skoru üç bire getiriyor.",
+     "big": "Talisca 13' · Tosun 28' · Babel 86'",
+     "image": "foto/Anderson Talisca.jpg"
+    },
+    {
+     "say": "Porto bir, Beşiktaş üç. Ve bu galibiyet, efsane bir grup macerasının sadece başlangıcı.",
+     "stat": "1-3",
+     "big": "Porto - Beşiktaş"
+    }
+   ]
+  },
+  {
+   "title": "1. Gece: Monaco 1-2 Beşiktaş ve yenilmez grup (2017)",
+   "label": "1. GECE • 17 EKİM 2017",
+   "scenes": [
+    {
+     "say": "Ve birinci gece. On yedi Ekim iki bin on yedi, Monaco. Falcao otuzda öne geçiriyor ama Cenk Tosun otuz dörtte ve elli dörtte iki gol atıyor. Monaco bir, Beşiktaş iki.",
+     "big": "Cenk Tosun 34' 54'",
+     "image": "../../shorts/_assets/foto/Cenk Tosun.jpg"
+    },
+    {
+     "say": "Bu galibiyet bir zincirin halkası. Beşiktaş o grupta Porto, Leipzig ve Monaco'ya karşı altı maçta hiç yenilmedi: dört galibiyet, iki beraberlik, on dört puan.",
+     "stat": "14 PUAN",
+     "big": "4 galibiyet · 2 beraberlik · 0 yenilgi"
+    },
+    {
+     "say": "On bir gol attı, beş gol yedi ve grubu lider bitirdi. Leipzig deplasmanında son dakikada Talisca'nın golüyle iki bir kazanarak.",
+     "big": "Grup lideri · Atılan 11 · Yenilen 5"
+    }
+   ]
+  },
+  {
+   "title": "Sence hangisi?",
+   "label": "SIRA SENDE",
+   "scenes": [
+    {
+     "say": "Barcelona'ya üç gol, Stamford Bridge, Old Trafford, sıfır üçten üç üç ve yenilmeden lider biten bir grup. Sence Beşiktaş'ın en büyük Avrupa gecesi hangisi?",
+     "big": "Sence en büyük gece hangisi?"
+    },
+    {
+     "say": "Cevabını yorumlara yaz. Listede olmayan bir maç varsa onu da yaz, bir sonraki videoda biz anlatalım. Beğenmeyi ve abone olmayı unutma.",
+     "big": "Yorumlara yaz · Abone ol"
+    }
+   ]
+  }
+ ]
+}
