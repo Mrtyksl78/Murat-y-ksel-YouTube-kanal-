@@ -10,7 +10,7 @@
  "title": "0-3'TEN 3-3'E!",
  "subtitle": "Beşiktaş - Benfica · 23 Kasım 2016",
  "credit": "UEFA Şampiyonlar Ligi · Vodafone Arena",
- "clip_volume": 0.5,
+ "clip_volume": 0.07,
  "output": "025-bjk-benfica-3-3.mp4",
  "scenes": [
   {
@@ -34,5 +34,8 @@
    "cap": "En büyük geri dönüş\nbu mu? Yoruma yaz!"
   }
  ],
- "tail": 11
+ "tail": 11,
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "crowd_after": 0.75
 }

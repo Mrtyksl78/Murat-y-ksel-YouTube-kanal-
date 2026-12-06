@@ -7,7 +7,10 @@ spec:
   timeline        : [[başlangıç, bitiş, hız], ...] klipten parçalar (hız 0.5 = ağır çekim)
   title / subtitle: üst bant yazıları
   credit          : alt kaynak satırı (lisans gereği)
-  clip_volume     : klibin kendi sesi (0-1)
+  clip_volume     : klibin kendi sesi (0-1); music varsa anlatım sırasındaki seviye
+  music / music_volume : anlatım altı müzik (anlatım bitince söner)
+  crowd_after     : anlatım bittikten sonra saha sesinin seviyesi (varsayılan 1.0)
+  tail            : anlatım bittikten sonra videonun devam süresi (sn)
   scenes          : [{"say": ..., "cap": ...}]  cap = alttaki altyazı kutusu
 """
 import json
@@ -120,9 +123,22 @@ def main(spec_path):
     na = len(spec["scenes"]) + 2
     inputs += ["-i", str(mp3)]
     cv = spec.get("clip_volume", 0.25)
+    mix = ["[va]", "[ca]"]
+    if spec.get("music"):
+        # Anlatım boyunca müzik + kısık saha sesi; anlatım bitince müzik söner, saha sesi (gol gürültüsü) öne çıkar
+        T = dur + 0.1
+        up = spec.get("crowd_after", 1.0)
+        inputs += ["-stream_loop", "-1", "-i", str(base / spec["music"])]
+        clip_vol = (f"volume='if(lt(t,{T:.2f}),{cv},if(lt(t,{T + 0.8:.2f}),"
+                    f"{cv}+({up}-{cv})*(t-{T:.2f})/0.8,{up}))':eval=frame")
+        music = (f";[{na + 1}:a]volume={spec.get('music_volume', 0.14)},"
+                 f"afade=t=out:st={T:.2f}:d=1.2,atrim=0:{total:.2f}[ma]")
+        mix.append("[ma]")
+    else:
+        clip_vol, music = f"volume={cv}", ""
     fc += (f";[{last}]format=yuv420p[vout]"
            f";[{na}:a]{ms.SETTINGS['voice_fx']},apad[va]"
-           f";[0:a]volume={cv},apad[ca];[va][ca]amix=inputs=2:duration=first:normalize=0,"
+           f";[0:a]{clip_vol},apad[ca]{music};{''.join(mix)}amix=inputs={len(mix)}:duration=first:normalize=0,alimiter=limit=0.79:level=false,"
            f"afade=t=out:st={total - 1:.2f}:d=1[aout]")
     out = base / spec["output"]
     run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", "[vout]", "-map", "[aout]",
