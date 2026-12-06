@@ -38,6 +38,12 @@
      "image": "../../003-bjk-avrupa-geceleri/foto/Stamford Bridge.jpg"
     },
     {
+     "say": "Grup G'de rakipler Chelsea, Lazio ve Sparta Prag. Beşiktaş ilk maçta İnönü'de Lazio'ya iki sıfır kaybetmiş. Londra'ya puansız gidiliyor.",
+     "big": "Grup G: Chelsea · Lazio · Sparta Prag",
+     "broll": "chelsea.mp4",
+     "broll_start": 8
+    },
+    {
      "say": "Ama gecenin adamı Sergen Yalçın. Yirmi dördüncü dakika.",
      "big": "24' Sergen Yalçın",
      "broll": "chelsea.mp4",
@@ -72,6 +78,13 @@
      "dim": 0.55
     },
     {
+     "say": "İşin ilginç yanı şu: Chelsea o grupta altı maçta yalnızca bir kez kaybetti. O tek yenilgi, Beşiktaş'a karşı, kendi evindeydi. Chelsea o sezon Şampiyonlar Ligi'nde yarı finale kadar yükseldi.",
+     "big": "Chelsea'nin gruptaki tek yenilgisi",
+     "broll": "chelsea.mp4",
+     "broll_start": 0,
+     "dim": 0.55
+    },
+    {
      "say": "Rövanş ise İstanbul'da oynanamadı. Kasım ayındaki bombalı saldırılar nedeniyle maç Almanya'da, Gelsenkirchen'de oynandı ve Chelsea iki sıfır kazandı. Ama Stamford Bridge'deki o gece, Beşiktaş tarihine çoktan yazılmıştı.",
      "big": "Rövanş Gelsenkirchen'de: 0-2",
      "image": "../../003-bjk-avrupa-geceleri/foto/Sergen Yalçın.jpg"
@@ -86,6 +99,12 @@
      "say": "Altı yıl sonra, bu kez Manchester. Eylül ayında İnönü'deki ilk maçı Manchester United bir sıfır kazanmıştı. Rövanş için Old Trafford'a giden Beşiktaş'a kimse şans vermiyordu.",
      "big": "İlk maç: Beşiktaş 0-1 Man. United",
      "image": "../../003-bjk-avrupa-geceleri/foto/Old Trafford.jpg"
+    },
+    {
+     "say": "Grup B'de Manchester United, CSKA Moskova ve Wolfsburg var. Beşiktaş ilk dört maçta yalnızca bir puan toplayabilmiş, grupta zor durumda.",
+     "big": "Grup B: Man. United · CSKA · Wolfsburg",
+     "broll": "manutd.mp4",
+     "broll_start": 27
     },
     {
      "say": "Yirmi beş Kasım iki bin dokuz. Tribünlerde yetmiş dört bin iki yüz kırk iki kişi. Ve yirminci dakika.",
@@ -118,6 +137,13 @@
      "broll_start": 36.0,
      "note": "Old Trafford · 25.11.2009",
      "broll_volume": 1.0
+    },
+    {
+     "say": "Ve tıpkı Chelsea gibi, Manchester United da o grupta yalnızca bir maç kaybetti. O maç, Old Trafford'da Beşiktaş'a karşı oynanan maçtı. Golün sahibi Şilili Rodrigo Tello.",
+     "big": "Man. United'ın gruptaki tek yenilgisi",
+     "broll": "manutd.mp4",
+     "broll_start": 16,
+     "dim": 0.55
     },
     {
      "say": "Son düdük. Manchester United sıfır, Beşiktaş bir. Tiyatro Düşleri'nde bir Türk takımının imzası.",

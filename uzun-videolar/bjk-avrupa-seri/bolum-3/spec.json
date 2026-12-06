@@ -33,6 +33,12 @@
    "label": "13 EYLÜL 2017 • PORTO - BEŞİKTAŞ",
    "scenes": [
     {
+     "say": "Kura çekildiğinde Beşiktaş'ın grubunda Porto, Monaco ve ilk kez Şampiyonlar Ligi'ne katılan RB Leipzig vardı. Monaco, bir önceki sezon Fransa şampiyonu olmuş ve Şampiyonlar Ligi'nde yarı finale kadar çıkmıştı.",
+     "big": "Grup G: Porto · Monaco · RB Leipzig",
+     "broll": "porto.mp4",
+     "broll_start": 14
+    },
+    {
      "say": "On üç Eylül iki bin on yedi. Grubun ilk maçı, deplasmanda Porto. On üçüncü dakikada Talisca.",
      "big": "13' Talisca",
      "broll": "porto.mp4",
@@ -122,6 +128,12 @@
      "big": "Beşiktaş - RB Leipzig",
      "stat": "2-0",
      "image": "../kareler2/leipzig_8.0.jpg"
+    },
+    {
+     "say": "Leipzig için bu, Şampiyonlar Ligi tarihindeki ilk sezondu. Vodafone Park'ta öğrendikleri ders ağır oldu.",
+     "big": "Leipzig'in ilk Şampiyonlar Ligi sezonu",
+     "broll": "leipzig.mp4",
+     "broll_start": 30
     }
    ]
   },
@@ -162,6 +174,12 @@
      "broll": "monaco.mp4",
      "broll_start": 46,
      "dim": 0.55
+    },
+    {
+     "say": "Bir önceki sezonun yarı finalisti Monaco, kendi evinde Cenk Tosun'a boyun eğdi. Beşiktaş grupta tam puanla devam ediyor.",
+     "big": "Üç maçta dokuz puan",
+     "image": "../kareler2/monaco_46.4.jpg",
+     "note": "temsili kare"
     }
    ]
   },
@@ -243,6 +261,12 @@
      "broll": "porto.mp4",
      "broll_start": 28,
      "dim": 0.6
+    },
+    {
+     "say": "Gollerin dağılımı da dikkat çekici. Talisca dört, Cenk Tosun dört, Ryan Babel iki, Negredo bir gol. Talisca'nın dört golünün hepsi Porto ve Leipzig'e karşı geldi.",
+     "big": "Talisca 4 · Tosun 4 · Babel 2 · Negredo 1",
+     "broll": "porto.mp4",
+     "broll_start": 48
     },
     {
      "say": "Porto, Leipzig ve Monaco'nun olduğu bir grupta, Türk futbolunun Avrupa'daki en güçlü grup performanslarından biri.",
