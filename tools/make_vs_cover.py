@@ -4,18 +4,24 @@ L="/tmp/claude-0/-home-user-Murat-y-ksel-YouTube-kanal-/31e50ff2-16e8-5542-bd1f-
 F="/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 W,H=1080,1920
 def make(top,bot,tname,bname,tcol,bcol,out,date):
-    bg=Image.new("RGB",(W,H))
-    d=ImageDraw.Draw(bg)
-    for y in range(H):  # club colour gradient top -> bottom
-        t=y/H; c=tuple(int(tcol[i]*(1-t)+bcol[i]*t) for i in range(3))
-        d.line([(0,y),(W,y)],fill=c)
-    # pitch stripes overlay
+    # yeşil futbol sahası zemini (kanal stili)
+    bg=Image.new("RGB",(W,H),(34,120,52)); d=ImageDraw.Draw(bg)
+    for i in range(0,H,160): d.rectangle([0,i,W,i+80],fill=(44,140,62))
     st=Image.new("RGBA",(W,H),(0,0,0,0)); sd=ImageDraw.Draw(st)
-    for i in range(0,H,160): sd.rectangle([0,i,W,i+80],fill=(255,255,255,18))
-    sd.ellipse([W/2-300,H/2-300,W/2+300,H/2+300],outline=(255,255,255,60),width=8)
-    sd.line([0,H/2,W,H/2],fill=(255,255,255,60),width=8)
-    bg=Image.alpha_composite(bg.convert("RGBA"),st).filter(ImageFilter.GaussianBlur(6))
-    bg=Image.alpha_composite(bg,Image.new("RGBA",(W,H),(0,0,0,90)))
+    lw=(255,255,255,150)
+    sd.rectangle([40,40,W-40,H-40],outline=lw,width=8)
+    sd.line([40,H/2,W-40,H/2],fill=lw,width=8)
+    sd.ellipse([W/2-260,H/2-260,W/2+260,H/2+260],outline=lw,width=8)
+    sd.rectangle([W/2-330,40,W/2+330,340],outline=lw,width=8)
+    sd.rectangle([W/2-330,H-340,W/2+330,H-40],outline=lw,width=8)
+    tint=Image.new("RGBA",(W,H),(0,0,0,0)); td=ImageDraw.Draw(tint)
+    # üst yarı ev sahibi, alt yarı deplasman rengi hafif ışık
+    for y in range(H):
+        a=int(120*max(0,1-y/(H*0.55))); b=int(120*max(0,(y-H*0.45)/(H*0.55)))
+        if a: td.line([(0,y),(W,y)],fill=tcol+(a,))
+        if b: td.line([(0,y),(W,y)],fill=bcol+(b,))
+    bg=Image.alpha_composite(Image.alpha_composite(bg.convert("RGBA"),tint),st).filter(ImageFilter.GaussianBlur(4))
+    bg=Image.alpha_composite(bg,Image.new("RGBA",(W,H),(0,0,0,60)))
     def paste(fn,cy,maxh):
         im=Image.open(L+fn).convert("RGBA")
         s=min(560/im.width,maxh/im.height); im=im.resize((int(im.width*s),int(im.height*s)),Image.LANCZOS)
@@ -41,5 +47,5 @@ def make(top,bot,tname,bname,tcol,bcol,out,date):
     txt(date,1800,52,fill=(0,235,220))
     bg.convert("RGB").save(out,quality=92)
 a=sys.argv
-make("bjk.png","sam.png","BEŞİKTAŞ","SAMSUNSPOR",(20,20,20),(200,16,46),a[1],"6 ARALIK • 16:00")
-make("ts.png","cor.png","TRABZONSPOR","ÇORUM FK",(110,25,45),(150,0,20),a[2],"6 ARALIK • 19:00")
+make("bjk.png","sam.png","BEŞİKTAŞ","SAMSUNSPOR",(10,10,10),(220,20,40),a[1],"6 ARALIK • 16:00")
+make("ts.png","cor.png","TRABZONSPOR","ÇORUM FK",(120,20,50),(200,20,30),a[2],"6 ARALIK • 19:00")
