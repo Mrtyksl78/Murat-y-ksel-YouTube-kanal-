@@ -1,0 +1,43 @@
+{
+ "model_id": "eleven_v3",
+ "tone_tag": "[excited]",
+ "banner": "BEN HANGİ FUTBOLCUYUM?",
+ "handle": "@mrtyksl",
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "photo": "photo.jpg",
+ "photo_top": 380,
+ "output": "023-arda-turan.mp4",
+ "title": "Ben hangi futbolcuyum? Euro 2008'in son dakika kahramanı! 🇹🇷 #shorts",
+ "pinned_comment": "Cevap: Arda Turan 🇹🇷 Kaçıncı ipucunda bildin?",
+ "scenes": [
+  {
+   "say": "Üç ipucu veriyorum. İlk ipucunda bilen, gerçek taraftardır.",
+   "big": "Sadece gerçek taraftarlar bilir!",
+   "size": 100, "wrap": 14, "mosaic": 70
+  },
+  {
+   "say": "Birinci ipucu: İki bin sekiz Avrupa Şampiyonası'nda İsviçre'ye son dakikada galibiyet golünü attım. Çek Cumhuriyeti maçında da geri dönüşü başlatan gol benimdi.",
+   "label": "İPUCU 1",
+   "big": "Euro 2008'de İsviçre'ye son dakika golü, Çekya'ya geri dönüş golü",
+   "size": 76, "wrap": 19, "mosaic": 48
+  },
+  {
+   "say": "İkinci ipucu: Yirmi iki yaşında Galatasaray'ın kaptanı oldum, Metin Oktay ve Hagi'nin on numarasını giydim. Sonra Atletico Madrid'le Avrupa Ligi ve İspanya şampiyonluğu kazandım.",
+   "label": "İPUCU 2",
+   "big": "22 yaşında GS kaptanı, Atletico'yla Avrupa Ligi ve La Liga",
+   "size": 78, "wrap": 18, "mosaic": 30
+  },
+  {
+   "say": "Üçüncü ipucu: Barcelona formasıyla Şampiyonlar Ligi'nde hat-trick yaptım. Milli takımda yüz maça çıktım, teknik direktör olarak Eyüpspor'u Süper Lig'e taşıdım.",
+   "label": "İPUCU 3",
+   "big": "Barça'da hat-trick, milli takımda 100 maç, Eyüpspor'u Süper Lig'e çıkardım",
+   "size": 72, "wrap": 19, "mosaic": 16
+  },
+  {
+   "say": "Bildiysen hemen yoruma yaz. Cevap, sabitlenmiş yorumda!",
+   "big": "Bildiysen yoruma yaz!",
+   "size": 110, "wrap": 12, "mosaic": 16
+  }
+ ]
+}
