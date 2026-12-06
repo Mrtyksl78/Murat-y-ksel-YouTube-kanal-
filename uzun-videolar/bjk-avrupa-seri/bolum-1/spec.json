@@ -39,6 +39,12 @@
      "broll_start": 0
     },
     {
+     "say": "Bin dokuz yüz doksan yedi, doksan sekiz sezonu. Beşiktaş'ın grubunda Bayern Münih, Paris Saint-Germain ve İsveç'in Göteborg ekibi var. İlk maçta Münih'te iki sıfır kaybedilmiş. İnönü'de puan şart.",
+     "big": "Grup E: Bayern · PSG · Göteborg",
+     "broll": "psg.mp4",
+     "broll_start": 44
+    },
+    {
      "say": "Daha beşinci dakika. Oktay Derelioğlu sahneye çıkıyor.",
      "big": "5' Oktay Derelioğlu",
      "broll": "psg.mp4",
@@ -96,6 +102,19 @@
      "stat": "3-1",
      "broll": "psg.mp4",
      "broll_start": 44
+    },
+    {
+     "say": "Bu, Beşiktaş'ın o gruptaki ilk galibiyeti. Paris'teki rövanşı ise PSG iki bir kazanacaktı; Beşiktaş'ın golünü Mehmet Özdilek attı.",
+     "big": "Rövanş: PSG 2-1 Beşiktaş",
+     "broll": "psg.mp4",
+     "broll_start": 16
+    },
+    {
+     "say": "Grubu Bayern ve PSG on ikişer puanla bitirdi, Beşiktaş altı puanla üçüncü oldu. Ama İnönü'deki o gece, Oktay'ın iki golüyle hafızalara kazındı.",
+     "big": "Grup 3.'sü · 6 puan",
+     "broll": "psg.mp4",
+     "broll_start": 0,
+     "dim": 0.55
     }
    ]
   },
@@ -108,6 +127,18 @@
      "big": "Rivaldo · Kluivert · Guardiola",
      "broll": "barcelona.mp4",
      "broll_start": 2
+    },
+    {
+     "say": "Grup H. Beşiktaş'ın rakipleri AC Milan, Leeds United ve Barcelona. İlk maçta Milano'da dört bir kaybedilmiş. Şimdi sıra Barcelona'da.",
+     "big": "Grup H: Milan · Leeds · Barcelona",
+     "broll": "barcelona.mp4",
+     "broll_start": 60
+    },
+    {
+     "say": "İlk yarıda Beşiktaş baskılı oynuyor, Barcelona savunması zorlanıyor. Ve otuz sekizinci dakika geliyor.",
+     "big": "İnönü baskısı",
+     "broll": "barcelona.mp4",
+     "broll_start": 4
     },
     {
      "say": "Otuz sekizinci dakika. Ahmet Dursun!",
@@ -161,6 +192,19 @@
      "broll_start": "cont",
      "note": "Beşiktaş 3-0 Barcelona · 19.09.2000",
      "broll_volume": 1.0
+    },
+    {
+     "say": "Bu maç, Beşiktaş'ın o gruptaki tek galibiyeti oldu. Rövanşta Barcelona beş sıfır kazandı, Leeds'e de altı sıfır kaybedildi.",
+     "big": "Rövanş: Barcelona 5-0",
+     "broll": "barcelona.mp4",
+     "broll_start": 150
+    },
+    {
+     "say": "Ama şaşırtıcı bir detay var: o grupta Barcelona da üçüncü olup elendi. Gruptan çıkan Milan ve Leeds oldu. Yani İnönü'deki üç sıfır, Barcelona'nın elenmesinde de pay sahibiydi.",
+     "big": "Barcelona da elendi",
+     "broll": "barcelona.mp4",
+     "broll_start": 104,
+     "dim": 0.55
     }
    ]
   },
@@ -173,6 +217,12 @@
      "big": "Rakip: Liverpool",
      "broll": "liverpool.mp4",
      "broll_start": 80
+    },
+    {
+     "say": "Grup A. Porto, Liverpool, Marsilya ve Beşiktaş. Beşiktaş ilk iki maçta Porto'ya ve Marsilya'ya kaybetmiş, puanı yok. Liverpool maçı bir sınav.",
+     "big": "Grup A: Porto · Liverpool · Marsilya",
+     "broll": "liverpool.mp4",
+     "broll_start": 55
     },
     {
      "say": "On üçüncü dakikada Hyypiä topu kendi ağlarına gönderiyor. Beşiktaş bir sıfır önde.",
@@ -206,6 +256,19 @@
      "broll_start": 76.0,
      "note": "İnönü · 24.10.2007",
      "broll_volume": 1.0
+    },
+    {
+     "say": "Ama hikâyenin öteki yüzü de var. İki hafta sonra Anfield'da Liverpool sekiz sıfır kazandı. Bu skor, o güne kadar Şampiyonlar Ligi'nin en farklı sonucu olarak kayıtlara geçti.",
+     "big": "Rövanş: Liverpool 8-0",
+     "broll": "liverpool.mp4",
+     "broll_start": 86,
+     "dim": 0.55
+    },
+    {
+     "say": "Beşiktaş o grupta Marsilya'yı da İnönü'de iki bir yendi ve altı puanla dördüncü oldu. Ama Gerrard'lı Liverpool'u devirdiği gece, hâlâ en çok anılanlardan biri.",
+     "big": "Grup 4.'sü · 6 puan",
+     "broll": "liverpool.mp4",
+     "broll_start": 30
     }
    ]
   },
