@@ -132,6 +132,16 @@ def run(cmd):
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
 
 
+ABONE_SAY = "Kanala destek için abone olmayı unutmayın!"
+
+
+def abone_ekle(spec, say):
+    """Her Short'un son cümlesine abone çağrısı ekler (spec'te "abone_cagrisi": false ile kapanır)."""
+    if not spec.get("abone_cagrisi", True) or "abone olmayı unutma" in say.lower():
+        return say
+    return f"{say.rstrip()} {spec.get('abone_say', ABONE_SAY)}"
+
+
 def main(spec_path):
     spec_path = Path(spec_path)
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
@@ -142,8 +152,10 @@ def main(spec_path):
     model = spec.get("model_id", "eleven_v3")
     tag = spec.get("tone_tag", "[excited]") if model == "eleven_v3" else ""
     offsets, parts, pos = [], [], 0
-    for sc in spec["scenes"]:
-        say = f"{tag} {sc['say']}".strip() if tag else sc["say"]
+    last = len(spec["scenes"]) - 1
+    for i, sc in enumerate(spec["scenes"]):
+        raw = abone_ekle(spec, sc["say"]) if i == last else sc["say"]
+        say = f"{tag} {raw}".strip() if tag else raw
         offsets.append(pos)
         parts.append(say)
         pos += len(say) + 1

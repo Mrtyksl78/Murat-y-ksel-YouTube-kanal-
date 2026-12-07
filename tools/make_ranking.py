@@ -13,7 +13,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 sys.path.insert(0, str(Path(__file__).parent))
-from make_short import SETTINGS, tts  # noqa: E402
+from make_short import SETTINGS, tts, abone_ekle  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 F_BLACK = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
@@ -261,7 +261,7 @@ def main(spec_path):
     items = sorted(spec["items"], key=lambda i: -i["rank"])  # 10 -> 1
 
     tag = spec.get("tone_tag", "[excited]")
-    says = [spec["intro_say"]] + [item_say(spec, it) for it in items] + [spec["outro_say"]]
+    says = [spec["intro_say"]] + [item_say(spec, it) for it in items] + [abone_ekle(spec, spec["outro_say"])]
     offsets, parts, pos = [], [], 0
     for s in says:
         s = f"{tag} {s}".strip()

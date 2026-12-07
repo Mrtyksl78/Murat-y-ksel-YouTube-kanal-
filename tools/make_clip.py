@@ -79,8 +79,9 @@ def main(spec_path):
     # 1) Seslendirme (önbellekli)
     tag = spec.get("tone_tag", "[excited]")
     offsets, parts, pos = [], [], 0
-    for sc in spec["scenes"]:
-        s = f"{tag} {sc['say']}".strip()
+    last = len(spec["scenes"]) - 1
+    for i, sc in enumerate(spec["scenes"]):
+        s = f"{tag} {ms.abone_ekle(spec, sc['say']) if i == last else sc['say']}".strip()
         offsets.append(pos)
         parts.append(s)
         pos += len(s) + 1
