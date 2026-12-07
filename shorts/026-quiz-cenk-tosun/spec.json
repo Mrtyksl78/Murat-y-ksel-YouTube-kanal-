@@ -1,0 +1,30 @@
+{
+ "clip": "klip-tosun.mp4",
+ "timeline": [[0, 39.0, 1]],
+ "title": "CENK TOSUN QUIZ",
+ "subtitle": "4 soru · Kaç tanesini bileceksin?",
+ "credit": "Görüntüler: UEFA Şampiyonlar Ligi 2017-18 (Porto, Monaco)",
+ "clip_volume": 0.2,
+ "tail": 1.0,
+ "output": "026-quiz-cenk-tosun.mp4",
+ "scenes": [
+  {"say": "Cenk Tosun'u ne kadar tanıyorsun? Dört soru, cevaplar geliyor!",
+   "cap": "Cenk Tosun'u\nne kadar tanıyorsun?"},
+  {"say": "Birinci soru: Cenk Tosun hangi ülkede doğdu? Türkiye, Almanya, Hollanda?",
+   "cap": "1) Hangi ülkede doğdu?\nA) Türkiye  B) Almanya\nC) Hollanda"},
+  {"say": "Cevap: Almanya! Wetzlar'da doğdu, Eintracht Frankfurt altyapısında yetişti.",
+   "cap": "✔ B) ALMANYA\nWetzlar · 7 Haziran 1991"},
+  {"say": "İkinci soru: Beşiktaş'a hangi kulüpten geldi? Gaziantepspor, Kayserispor, Bursaspor?",
+   "cap": "2) Beşiktaş'a nereden geldi?\nA) Gaziantepspor  B) Kayseri\nC) Bursaspor"},
+  {"say": "Cevap: Gaziantepspor! İki bin on dörtte Beşiktaş'a imza attı.",
+   "cap": "✔ A) GAZİANTEPSPOR\n2014'te Beşiktaş'ta"},
+  {"say": "Üçüncü soru: İki bin on altı on yedi sezonunda Beşiktaş'ın gol kralıydı. Ligde kaç gol attı? On dört, yirmi, yirmi yedi?",
+   "cap": "3) 2016-17 lig golü?\nA) 14  B) 20  C) 27"},
+  {"say": "Cevap: Yirmi! Tüm kulvarlarda yirmi dört gole ulaştı.",
+   "cap": "✔ B) 20 LİG GOLÜ\nTüm kulvarlar: 24"},
+  {"say": "Son soru: Ocak iki bin on sekizde hangi kulübe transfer oldu? Everton, Crystal Palace, Fulham?",
+   "cap": "4) Ocak 2018'de nereye?\nA) Everton  B) C. Palace\nC) Fulham"},
+  {"say": "Cevap: Everton! Kaç tanesini bildin? Yoruma yaz!",
+   "cap": "✔ A) EVERTON\nKaç tane bildin? Yoruma yaz!"}
+ ]
+}
