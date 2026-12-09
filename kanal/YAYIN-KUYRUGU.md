@@ -13,6 +13,7 @@
 | Kaldırım derbi golü (CC klip) | onay bekliyor | – | – | – | ilk gerçek görüntülü Short |
 | BJK en çok forma giyenler (sira-001) | kullanıcıya gönderildi | – | – | – | kullanıcı yükleyecek |
 | BJK en golcüler (sira-002) | kullanıcıya gönderildi | – | – | – | kullanıcı yükleyecek |
+| Cenk Tosun quiz (026) | 9 Ara hemen | – | 1a5d9044-a8ff-420c-a898-19718e83cdbf | b0b2b158 | ✅ Yayında: https://youtu.be/oF7zzEX1hCc (cevaplar sabitlenmiş yoruma kullanıcı ekleyecek) |
 | GS en çok forma giyenler (sira-003, Top 8) | kullanıcıya gönderildi | – | – | – | Hakan/Arif çıkarıldı |
 | GS Süper Lig en golcüler (sira-004, Top 8) | kullanıcıya gönderildi | – | – | – | Hakan/Arif çıkarıldı |
 | FB en çok forma giyenler (sira-005) | kullanıcıya gönderildi | – | – | – | 4 oyuncu siluet |
