@@ -1,0 +1,11 @@
+{
+ "source": "kaynak.mp4",
+ "timeline": [[0, 14.0, 1], [5.0, 8.2, 0.5]],
+ "clip_volume": 0.35,
+ "output": "028-arda-guler-sevilla.mp4",
+ "scenes": [
+  {"say": "Arda Güler'den Bernabéu'da şaheser!", "cap": "ARDA GÜLER'DEN\nŞAHESER!"},
+  {"say": "Real Madrid, Sevilla'yı ağırlıyor. Otuzuncu dakika, Arda'nın vuruşu ağlarda: Bir sıfır!", "cap": "Real Madrid 1-0 Sevilla\n30' Arda Güler"},
+  {"say": "Real Madrid sahadan dört bir galip ayrıldı. Bu gole kaç puan verirsin? Yoruma yaz!", "cap": "Maç sonu: 4-1\nKaç puan verirsin?"}
+ ]
+}
