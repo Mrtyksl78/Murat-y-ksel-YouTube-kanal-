@@ -1,0 +1,27 @@
+{
+ "clip": "klip-gomis.mp4",
+ "timeline": [[0, 40.0, 1]],
+ "title": "GOMIS QUIZ",
+ "subtitle": "4 soru · Cevaplar sabitlenmiş yorumda!",
+ "credit": "Fotoğraflar: Wikimedia Commons (lisanslar açıklamada)",
+ "clip_volume": 0.0,
+ "music": "../_assets/music.mp3",
+ "music_volume": 0.14,
+ "crowd_after": 0.0,
+ "tail": 1.0,
+ "output": "027-quiz-gomis.mp4",
+ "scenes": [
+  {"say": "Kara Panter'i ne kadar tanıyorsun? Dört soru, cevapları sabitlenmiş yorumda!",
+   "cap": "Bafétimbi Gomis'i\nne kadar tanıyorsun?"},
+  {"say": "Birinci soru: Gomis, Galatasaray'a hangi kulüpten geldi? Marsilya, Swansea, yoksa Lyon?",
+   "cap": "1) Galatasaray'a nereden geldi?\nA) Marsilya  B) Swansea\nC) Lyon"},
+  {"say": "İkinci soru: İki bin on yedi on sekiz sezonunda ligde kaç gol attı? Yirmi iki, yirmi beş, yoksa yirmi dokuz?",
+   "cap": "2) 2017-18 lig golü?\nA) 22  B) 25  C) 29"},
+  {"say": "Üçüncü soru: Ünlü gol sevincinin adı ne? Kartal, Kara Panter, yoksa Aslan?",
+   "cap": "3) Gol sevincinin adı?\nA) Kartal  B) Kara Panter\nC) Aslan"},
+  {"say": "Son soru: İki bin on sekiz yazında hangi kulübe transfer oldu? Al-Hilal, Al-Nassr, yoksa Kawasaki Frontale?",
+   "cap": "4) 2018'de nereye gitti?\nA) Al-Hilal  B) Al-Nassr\nC) Kawasaki"},
+  {"say": "Cevaplarını yoruma yaz, doğru cevaplar sabitlenmiş yorumda!",
+   "cap": "Cevaplar\nsabitlenmiş yorumda!"}
+ ]
+}
