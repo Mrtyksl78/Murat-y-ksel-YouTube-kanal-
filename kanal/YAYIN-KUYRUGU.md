@@ -14,6 +14,7 @@
 | BJK en çok forma giyenler (sira-001) | kullanıcıya gönderildi | – | – | – | kullanıcı yükleyecek |
 | BJK en golcüler (sira-002) | kullanıcıya gönderildi | – | – | – | kullanıcı yükleyecek |
 | Cenk Tosun quiz (026) | 9 Ara hemen | – | 1a5d9044-a8ff-420c-a898-19718e83cdbf | b0b2b158 | ✅ Yayında: https://youtu.be/oF7zzEX1hCc (cevaplar sabitlenmiş yoruma kullanıcı ekleyecek) |
+| Gomis quiz (027) | 10 Ara hemen | – | f4541037-b062-439a-9d0c-fd5bb5a75fc9 | d2bbeba2 | ✅ Yayında: https://youtu.be/RoDcFAMu__o (cevaplar sabitlenmiş yoruma kullanıcı ekleyecek) |
 | GS en çok forma giyenler (sira-003, Top 8) | kullanıcıya gönderildi | – | – | – | Hakan/Arif çıkarıldı |
 | GS Süper Lig en golcüler (sira-004, Top 8) | kullanıcıya gönderildi | – | – | – | Hakan/Arif çıkarıldı |
 | FB en çok forma giyenler (sira-005) | kullanıcıya gönderildi | – | – | – | 4 oyuncu siluet |
